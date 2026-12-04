@@ -1,0 +1,37 @@
+# Independent statement-only review of the concordance comparison
+
+I began with the stated simplicial-group comparison and did not read the submitted argument, project files, or another referee's analysis. I interpret compact finite PL objects over the ordered field as finite polyhedra. Write X=B×I and A=(B×{0})∪(∂B×I). Each simplex is a homeomorphism over its entire parameter simplex. A PL simplex is jointly PL in the parameter and the point of X.
+
+## Findings
+
+For general B, I obtain bijectivity on components and surjectivity on the fundamental group. For a PL ball B, both simplicial groups have trivial homotopy groups in every degree. I do not have an all-degree proof for general B or a counterexample. The remaining point is already relevant to injectivity on the fundamental group.
+
+## Reduction to a relative parameter problem
+
+For P=Δ^k put W=P×X and C=(∂P×X)∪(P×A). Let F be a definable homeomorphism of W over P restricting to the identity on P×A and jointly PL on C. Consider the following assertion for each k.
+
+There is a definable path of homeomorphisms of W over P from F to a jointly PL homeomorphism, equal to F on C throughout.
+
+These assertions for all k imply the claimed equivalence. In a simplicial group a based n-class has a representative with all faces the identity. Apply the assertion in degree n to this representative for surjectivity. A PL class becoming trivial has a definable (n+1)-simplex with its distinguished boundary face the given PL simplex and the other faces the identity, by the Kan description of homotopy groups. The assertion in degree n+1 replaces this filler relative to its boundary. The corresponding statements for components use a vertex and an edge. A homotopy over P×I yields the required simplicial homotopy on a finite standard prism triangulation. These uses preserve the concordance boundary on every simplex.
+
+## A scalar parameter
+
+Shiota's preprint states the following comparison. Take a real-valued definable function f on a compact definable set and two definable triangulations π and π′ of f compatible with the same finite family of compact definable subsets. The change of triangulation π⁻¹π′ is definably isotopic to a PL homeomorphism through changes which preserve the *value* of f and carry the corresponding marked sets to one another. The reference here is the Complement to Theorem 2.2, pages 6–7, with its proof on page 21 of [M. Shiota, PL and differential topology in o-minimal structure, arXiv:1002.1508v3](https://arxiv.org/pdf/1002.1508). The numbering is that of the preprint. The bibliographically related journal paper is [M. Shiota, O-minimal Hauptvermutung for polyhedra I, Invent. Math. 196 (2014), 163–232](https://doi.org/10.1007/s00222-013-0467-y).
+
+For k=1 choose f:W→I to be parameter projection. For k=0 use the constant function instead. Both the identity and F are triangulations in the sense required, since f∘F=f is PL. Choose a finite triangulation of W making C a subcomplex and F affine on its simplices in C. Mark the images F(σ) of all simplices σ in C. They and their inverse images under both triangulations are subpolyhedra. The scalar result gives a definable isotopy U_s over P from F to a PL map, with U_s(σ)=F(σ) throughout. If the upper face is specified as an additional setwise condition it may also be marked.
+
+Here is the pointwise-relative correction. The maps d_s=U_s⁻¹F on C preserve the individual simplices, the base projection, and d_0=id. The map d_1 on C is PL. Extend d_1 to a PL automorphism D_1 of W by dimension induction, coning the previously constructed boundary map from each simplex barycenter. This preserves the base coordinate since it is affine on each simplex and equal before and after applying the boundary map. Put D_0=id. On each prism σ×I_s outside C its boundary map is given by D_0, D_1 and the track built on faces of σ. Extend it by coning from the prism barycenter. This works dimension by dimension, preserves both (p,s) since that vector is affine, and gives a definable homeomorphism of the prism with the specified boundary values. Thus U_sD_s agrees exactly with F on C, starts at F, and ends at a jointly PL map. Additional marked subpolyhedra are preserved by the correction if included as subcomplexes in the domain triangulation.
+
+This proves the relative assertions in degrees 0 and 1 and the low-degree claims above. In particular, an unrestricted total-space isotopy can be avoided for the one-parameter surjectivity result.
+
+## All degrees for a ball
+
+Suppose B is a PL ball. Conjugate by the product with a fixed PL homeomorphism from B to a convex simplex. For a based k-simplex F, Q=Δ^k×B×I is a convex polytope and F fixes every boundary facet other than T=Δ^k×B×{1}. Pick a point a in the relative interior of T and write S_u(z)=a+u(z−a). For u>0 define G_u=S_u F S_u⁻¹ on S_u(Q) and the identity outside S_u(Q). Set G_0=id. The relative frontier of S_u(Q) in Q where gluing is needed belongs to images of fixed facets, including the boundary of S_u(T). The image of the relative interior of the top facet stays on the ambient top facet. The pieces therefore fit. The inverse has the same construction from F⁻¹, and the displacement is bounded by u times the diameter of Q, proving continuity at u=0 over any real closed field. Every G_u fixes the parameter: S_u scales parameter and fiber about their respective components of a, and conjugation cancels the parameter scaling. The required fixed facets continue to be fixed.
+
+For PL F, on a simplex where F(z)=Mz+b the inner formula equals Mz+a−Ma+u(Ma+b−a). Its domain in (z,u) is the convex hull of that simplex at u=1 and (a,0). The finitely many cones and the complementary polyhedral pieces have a common subdivision. Thus this is a *jointly* PL track. It contracts each representative relative to its parameter boundary. In the definable case the same formula gives a definable track. This establishes weak contractibility in both categories. The proof works componentwise for a finite disjoint union of PL balls. A definable concordance fixes components because every component's bottom is fixed and its product with I is definably connected.
+
+## Remaining gap
+
+With k≥2, the scalar complement gives control of one affine coordinate at a time. Running it again need not preserve the previous coordinate. Finitely many marked faces do not force a homeomorphism to commute with projection throughout an open parameter simplex. For example, in a product of intervals the semialgebraic self-homeomorphism (p,x)↦(p+½p(1−p)x(1−x),x) fixes the boundary pointwise and changes the first coordinate in the interior. Making both domain and codomain polyhedra PL-homeomorphic or classifying unrestricted total-space isotopy classes does not supply the missing coordinate identity along a family. I have not found a reference proving the corresponding relative uniqueness of triangulations over a fixed vector-valued product projection in this generality.
+
+The absent assertion concerns deformation **over the parameter simplex**, including a jointly PL endpoint and its prescribed PL boundary, over arbitrary real closed fields. A proof for a field of real numbers that uses compactness for infinite collections of metric balls or subdivision to infinitesimal mesh cannot simply be transported to every field. I have not established that the unrestricted mathematical assertion is false.
