@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "name": "shapes-and-stratifications-workbench",
+ "title": "Shapes and stratifications",
+ "scope": "Stratified spaces and tame topology after Grothendieck's notes: definable families and their Lipschitz resolutions, concordances over real closed fields and Casson-Sullivan classes, collars, frontier partitions, singular fibres, tubes and support lattices.",
+ "msc": "57N80; 32S60; 03C64; 57Q99",
+ "index": "https://github.com/KokunoYumeto/mathematics-workbenches",
+ "licence": "CC0-1.0"
+}
