@@ -1,0 +1,5 @@
+interval [[0, 2], [1, 3, 4]]
+cusp [[0, 1, 2], [3, 4]]
+components of weak-filtration overlap graph: 1
+rank of cycle group for 2 edges on the two link vertices: 1
+rank of cycle group for 4 edges on the two link vertices: 3
