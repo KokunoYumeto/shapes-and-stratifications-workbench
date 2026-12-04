@@ -12,6 +12,7 @@ A research workbench on stratified spaces and Grothendieck's tame topology: fami
 | [WB-0143](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0143.md) | [Straightening definable families of concordances over a real closed field](https://hexagonmath.org/2612.00406) | deposited, version 1 | [`work/WB-0143/v1`](work/WB-0143/v1/README.md) |
 | [WB-0144](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0144.md) | [Casson-Sullivan classes of concordances with a moving end, after Galvin](https://hexagonmath.org/2612.00407) | deposited, version 1 | [`work/WB-0144/v1`](work/WB-0144/v1/README.md) |
 | [WB-0145](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0145.md) | [Grothendieck's coarsest frontier partition with prescribed local conditions](https://hexagonmath.org/2612.00409) | deposited, version 1 | [`work/WB-0145/v1`](work/WB-0145/v1/README.md) |
+| [WB-0146](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0146.md) | [A smooth Hurewicz fibration over the circle with one singular point, after Husch](https://hexagonmath.org/2612.00410) | deposited, version 1 | [`work/WB-0146/v1`](work/WB-0146/v1/README.md) |
 
 ## How this repository works
 

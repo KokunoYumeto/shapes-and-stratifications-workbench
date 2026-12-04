@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[margin=1.13in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{example}[theorem]{Example}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/shapes-and-stratifications-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\Sn}{S^n}
+\newcommand{\cir}{S^1}
+\newcommand{\bd}{\partial}
+\newcommand{\inter}{\operatorname{int}}
+\setlength{\emergencystretch}{2em}
+\title{A smooth Hurewicz fibration over the circle with one singular point, after Husch\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Husch disproved Raymond's local-triviality conjecture by collapsing a noncellular arc in one fibre of a product over the circle. For each $n\ge4$ we construct a smooth Hurewicz fibration of the standard $S^n\times S^1$ over $S^1$ with one critical point. Every regular fibre is a standard sphere. The exceptional fibre is a homology manifold with one point having nontrivial fundamental group in every sufficiently small punctured cone neighbourhood. The construction also gives a piecewise linear map of the standard product. Mazur's contractible manifold supplies the four-dimensional fibre construction. The mathematics and text were AI-produced and checked by GPT-6 Astra (OpenAI), ChatGPT Pro mode on 3 December 2026, with no human check.
+\end{abstract}
+
+\section{The singular fibre}
+A Hurewicz fibration has the covering homotopy property for maps from every topological space. This condition can make the fibres homotopy equivalent even when they have different local topology. Husch exhibited this phenomenon for a map of closed manifolds to the circle. He collapsed an arc in a single spherical fibre and proved the lifting property by stabilizing with the Hilbert cube \cite[pp.~155--156]{Husch}. We replace the arc by a collared manifold whose boundary becomes the link of the singularity.
+
+\begin{theorem}\label{thm-fibre-product}
+For every integer $n\ge4$ the standard smooth product $\Sn\times\cir$ admits a smooth surjective Hurewicz fibration to $\cir$ with exactly one critical point. All fibres over regular values are diffeomorphic to $\Sn$. The critical fibre is an integral homology $n$-manifold with a single nonmanifold point. A fundamental system of punctured neighbourhoods of this point has constant nontrivial fundamental group, with isomorphisms as transition maps. The standard PL product also admits a PL Hurewicz fibration with this exceptional fibre and all other fibres PL spheres.
+\end{theorem}
+
+A homology $n$-manifold here has local integral homology $\mathbb Z$ in degree $n$ and zero in all other degrees. Compactness makes both maps proper. The theorem refutes the assertion that a smooth map of closed manifolds having the Hurewicz lifting property must have manifold fibres. The opening paragraph of Husch's later paper \cite[p.~44]{HuschLater} is correct with the extra hypothesis of a smooth submersion. Theorem~1 of that paper concerns the homotopy type of fibres and is consistent with our examples.
+
+The local construction belongs to the same circle of ideas as the Po\'enaru--Mazur pages of Church and Lamotke discussed by Funar \cite[\S2.2]{Funar}. Po\'enaru and Mazur constructed four-dimensional pages, and Curtis established their higher-dimensional existence, as reviewed by Funar in that section. Such a page gives an isolated cone singularity. Our question asks for a global map over the circle with the full covering homotopy property. Cacciatori and Pigola derive restrictions on universal covers from the existence of a Hurewicz fibration \cite[Introduction]{CP}; that obstruction addresses a different global question. The example also supplies a proper source map for two-stratum incidence data: attach both boundary components of $E\times[0,1]$ to a bottom circle by $p$. The upper stratum in the quotient is $E\times(0,1)$ and its resolved closure is the manifold with boundary $E\times[0,1]$. Thus a proper fibrational source and a smooth boundary inclusion do not force manifold fibres. This is a test of the strength of a proposed axiom for the deployment spaces of Grothendieck's Montpellier notes (cote~150, scan~002).
+
+The theorem develops an earlier, unpublished six-dimensional construction of a singular fibre. Here the source has its standard product structure, the smallest fibre dimension reached is four, and the construction extends to every larger dimension. No priority is claimed for the topological example or for the local cone model.
+
+\section{Proof overview}
+First choose a compact contractible manifold $W$ for which $W\times I$ is a disk and $\pi_1(\bd W)$ is nontrivial. Its double is a sphere. Collapse $W$ in one level of the product of that sphere with the circle. In the fibre this makes a cone on $\bd W$. In the total space a neighbourhood of the collapsed set has spherical boundary. The extra dimension is responsible for the different local topologies.
+
+There are two further issues. The maps between nearby fibres must realize homotopy equivalences with uniformly small tracks in the total space. A contraction of $W$ extended across its collar gives the estimates in Ferry's fibration theorem. The height on the boundary of the neighbourhood must also extend across a disk as a smooth map with exactly one critical point. A flow gives a height-preserving cone chart, and a flat change of radius makes the height smooth at its vertex. Choosing the chart on the boundary by means of the original disk keeps the smooth structure of the source under control.
+
+\section{Contractible pages}
+The following construction keeps the boundary fundamental group as the dimension increases.
+\begin{lemma}\label{lem-fibre-pages}
+For each $n\ge4$ there is a compact contractible smooth $n$-manifold $W$ with connected boundary $H$, with $\pi_1 H\ne1$, and with rounded $W\times[-1,1]$ diffeomorphic to the standard $(n+1)$-disk. In particular the double $DW$ is diffeomorphic to $S^n$.
+\end{lemma}
+\begin{proof}
+Start with Mazur's four-manifold \cite[p.~221]{Mazur}; he also describes the handle and its attaching class in his later account \cite[p.~2 of the author manuscript]{MazurLater}. We recall why the disk factor here is a smooth disk. His four-dimensional handlebody consists of a zero-handle, a one-handle, and a two-handle whose attaching circle passes algebraically once through the one-handle. After taking a product with an interval this circle lies in the four-dimensional boundary of the five-dimensional one-handlebody. An embedded circle there representing a generator is isotopic to a circle crossing the belt sphere once: a homotopy of the circles can be perturbed relative to its ends to an isotopy, since the expected dimension of double points at equal time is $1+1+1-4<0$ and tangencies to the zero derivative are avoided as well. Isotopy extension carries the attaching neighbourhood with it. The handle cancellation theorem then cancels this pair independently of its framing (the transverse intersection with the belt sphere is one point). This is the usual cancellation criterion \cite[Theorem~5.4]{Milnor}. Mazur's boundary group computation is the essential four-dimensional input.
+
+Suppose that an example $A$ is known in dimension $m\ge4$. Choose a closed disk $D^{m-1}$ in $\bd A$ and attach $D^{m-1}\times D^2$ to $A\times S^1$ along $D^{m-1}\times S^1$, rounding corners. Denote the result by $W$. The inclusion of the attaching region in $A\times S^1$ is an isomorphism on fundamental groups and on homology. Van Kampen and Mayer--Vietoris make $W$ simply connected and acyclic. It has the homotopy type of a finite CW complex, so the Hurewicz and Whitehead theorems give contractibility.
+
+Writing $P=\bd A\setminus\inter D^{m-1}$ gives
+\[
+ \bd W=(P\times S^1)\mathop{\cup}_{S^{m-2}\times S^1}(S^{m-2}\times D^2).
+\]
+Since $m-2\ge2$, van Kampen first on $\bd A=P\cup D^{m-1}$ and then on this boundary shows $\pi_1(\bd W)\cong\pi_1(\bd A)$. The circle factor alone has been killed. The boundary of $W\times I$ is a double of $W$ with a collar inserted, and it is simply connected by van Kampen. The product is contractible and its dimension is now at least six. Milnor's disk criterion \cite[\S9, Proposition~A, pp.~108--109]{Milnor} identifies it with a smooth disk. Taking its boundary proves the last assertion.
+\end{proof}
+
+\section{A controlled collapse in one fibre}
+Let $W$ be as in Lemma~\ref{lem-fibre-pages}, let $M=DW$ and choose one of its two halves. Put
+\[
+ E=(M\times\cir)/(W\times\{0\}),\qquad p([x,t])=t.
+\]
+Here $0$ denotes a basepoint with a signed real coordinate nearby. Write $q$ for the quotient, $v$ for the collapsed point, and $f:M\to Y=M/W$ for its restriction at zero. The quotient by this single closed equivalence class is compact and metrizable.
+
+\begin{lemma}\label{lem-fibre-control}
+The map $p$ is a Hurewicz fibration. The space $Y$ is an integral homology manifold and has precisely one nonmanifold point.
+\end{lemma}
+\begin{proof}
+Use an exterior collar $H\times[0,b]$ of $W$, with $H\times\{0\}=H$. The images of $W\cup(H\times[0,a))$ for $0<a<b$ form a basis at $v$ in $Y$. Each is an open cone on $H$. Poincar\'e--Lefschetz duality for the contractible orientable manifold $W$ makes $H$ an integral homology sphere. The cone link therefore gives the indicated local homology. Its punctured neighbourhoods retract to $H$, and all their transition maps induce isomorphisms on $\pi_1$. If $v$ were an interior Euclidean point, a punctured chart fitting between two such cone neighbourhoods would factor the nontrivial isomorphism through the trivial group. Local homology also excludes a boundary point. Away from $v$ the fibre is an open part of a smooth manifold.
+
+Write $A_a=W\cup (H\times[0,a])$. The inclusions of $W$ and of the outer boundary into $A_a$ together form a cofibration, as is seen by triangulating this compact smooth manifold with its two collared submanifolds. Prescribe a contraction of $W$ inside itself and the stationary homotopy on the outer boundary. Extend these prescriptions to a homotopy $J$ of $A_a$ starting at the identity. At time one $J_1$ factors through $A_a/W$. Extend the resulting map by $f^{-1}$ outside $A_a/W$ to obtain $s:Y\to M$. On $M$, $sf$ is homotopic to the identity with support in $A_a$. Since $J_t$ preserves $W$, quotienting the entire homotopy gives a homotopy from the identity on $Y$ to $fs$, supported in $A_a/W$.
+
+Fix a compatible metric on $E$ and $\varepsilon>0$. The nested compact sets $q(A_a\times[-a,a])$ shrink to $v$, so one has diameter less than $\varepsilon$. By uniform continuity of $q$, shrink $\delta\le a$ so that $d(q(x,t),q(x,0))<\varepsilon$ for every $x\in M$ and $|t|<\delta$. Identify the fibre at any $0<|t|<\delta$ with $M$. Use $f$ and $s$ between it and the central fibre. Over the chosen collar enlargement both maps and the tracks of both inverse homotopies remain in the small set just specified. Outside it the maps only change height and the tracks are constant. This is strong regularity at $0$ in Ferry's definition. Local products and uniform continuity give strong regularity over every nonzero point. Each fibre is a compact ANR: $Y$ can be expressed as a compact triangulated manifold with a cone on its collared boundary attached. The base circle is complete and finite dimensional. Ferry's Theorem~1 \cite[pp.~373--374]{Ferry} gives the lifting property for every test space.
+\end{proof}
+
+\section{Keeping the height under replacement by a cone}
+We now identify the collapsed neighbourhood with a disk by coordinates in which the height is explicit. Write $C(L)$ for the cone on a compact space $L$ and $r\in[0,1]$ for its radial coordinate.
+
+\begin{proof}[Proof of Theorem~\ref{thm-fibre-product}]
+Use a compatible PL triangulation of the double and of an exterior collar with coordinate $s$. For $a>0$ small, take the neighbourhood
+\[
+ N=(W\times[-a,a])\ \cup \{((z,s),t):z\in H,\ s\ge0,\ s+|t|\le a\}.
+\]
+Its boundary $L$ consists of two copies of $W$ and a collar between them. It is a PL sphere by Lemma~\ref{lem-fibre-pages}. The neighbourhood $N$ itself is PL isomorphic to $W\times[-a,a]$. Indeed the change from the product replaces an edge of the rectangular cross section along $H$ by two sloping edges. A PL homeomorphism of the two cross-sectional polygons can be taken to be the identity on their inner edge, by triangulating them as fans from interior points after matching their subdivided boundaries. Taking its product with $H$ and extending by the identity gives the asserted identification.
+
+On $L$ set $h=t$. Define $C(L)\to N/(W\times\{0\})$ on the two faces over $W$ by $(r,x,\pm a)\mapsto q(x,\pm ar)$. On the sloping part send $(r,z,s,t)$ to $q((z,rs),rt)$. The formulas agree on the seams. Off the vertex the inverse radius is $|t|/a$ over $W$ and $(s+|t|)/a$ on the exterior collar. Thus a continuous bijection of compact Hausdorff spaces identifies the two neighbourhoods. It fixes $L$ and the pulled back height is $rh$. On a triangulation of $L$ in which $h$ is affine on every simplex, this function is the simplicial cone extension with value zero at the vertex. In particular it is PL. Replacing $N$ by $C(L)$ using the identity of $L$ preserves the PL type of $M\times S^1$: any given PL boundary identification between PL disks extends by coning after choosing PL parametrizations. This proves the PL assertion using Lemma~\ref{lem-fibre-control}.
+
+For $0<|t_0|<a$, restrict $L$ to the cap $h$ of the same sign with $|h|\ge |t_0|$. This cap maps by radial projection onto the level in the cone, bijectively and projectively on each simplex cut by the hyperplane $h=t_0$. It is the identity on the cut boundary $h=t_0$, where $r=1$. The linear identifications of matching barycentric subdivisions can be chosen to fix that boundary pointwise (use its identical barycentres on the two sides). The cap is a PL copy of $W$ with an exterior collar of width $a-|t_0|$, by projection onto the base $M$: it maps $x$ to itself on the top or bottom face and $(z,s,t)$ to $(z,s)$ on the sloping face. The inverse is affine in $s$ on this latter face. This is exactly the part removed from $M\times\{t_0\}$, with the same boundary. The endpoint levels $|t_0|=a$ are just the original cap faces. This verifies the fibre's PL type directly.
+
+For the smooth construction use a smooth collar with coordinate $s$ on both sides of $H$, positive outside $W$. On the exterior take smooth functions $u,b$ positive for $s>0$, flat at $s=0$, with $u'(s)>0$, and extend by zero over $W$. For instance one can take both equal to $e^{-1/s}$ on a sufficiently short positive collar. Fix a small $c>0$ reached by $u$ before the collar ends. Use the smooth neighbourhood
+\[
+ N'=\{(x,t):u(s)+t^2\le c\},\qquad
+ V=b(s)\partial_s+t\partial_t ,
+\]
+where the first summand vanishes over $W$. The outward derivative of the defining function along $V$ is $u'b+2t^2$. It is positive off the collapsed set. The boundary $L'$ is smooth. This is a rounded copy of $W\times I$: along $H$ the upper and lower straight edges are prolonged by the two graphs $t=\pm\sqrt{c-u(s)}$ until they meet. Where they meet, $u'>0$ and the boundary is a smooth graph in $t$. To see that this rounding preserves the diffeomorphism type, cut on an inner collar $s=-d<0$. In the $(s,t)$-plane the resulting capped strip is a disk with two corners at the cut edge; its outer arc is a smooth embedded arc joining the two straight segments horizontally. Parametrize this arc by arclength, matching the old parametrization near the cut. A diffeomorphism to a rounded rectangular cap fixed near that edge extends over the cross-sectional disk: straighten a boundary collar and extend across the inner disk using polar coordinates, interpolating an orientation-preserving reparametrization of its boundary to the identity. One may choose $u=e^{-1/s}$ with outer collar $s<1/2$ so the cross section is convex, making these polar coordinates radial from any interior point. This change of profile times $H$ is the identity on the overlap with the interior of $W$. By Lemma~\ref{lem-fibre-pages}, $N'$ is a standard smooth disk.
+
+The backward flow of $V$ gives a diffeomorphism
+\[
+ L'\times(0,1]\longrightarrow N'\setminus(W\times\{0\}),
+ \qquad (\theta,r)\longmapsto \Phi_{\log r}(\theta).
+\]
+Indeed $t$ grows exponentially in forward time when nonzero. On $t=0$ and $s>0$, the time to reach the unique $s_c$ satisfying $u(s_c)=c$ is $\int_s^{s_c}b(w)^{-1}\,dw<\infty$. The boundary is transverse, so the inverse exit time is smooth. In backward time the height tends uniformly to zero and the positive collar coordinate is bounded above by the solution starting at $s_c$, which tends to zero. Thus the flow extends to a homeomorphism of $C(L')$ with the quotient of $N'$ and gives the height $rh(\theta)$ with $h=t|_{L'}$. At $h=0$ the vector $\partial_t$ is tangent to $L'$ and $dh(\partial_t)=1$.
+
+Choose the angular identification $L'\cong S^n$ as the boundary value of a diffeomorphism $N'\cong D^{n+1}$. Give the inserted cone the corresponding standard disk coordinates. On a neighbourhood of $r=1$ use the flow collar to attach the exterior. The resulting total space is diffeomorphic to the original product: the boundary parametrization extends to the original disk, and its collar can be identified with the flow collar by the smooth collar uniqueness theorem. In particular no arbitrary self-diffeomorphism of the sphere is being assumed to extend over a disk.
+
+Take a smooth strictly increasing change of radius $g$ equal to $e^{-1/r^2}$ near $0$, equal to $r$ near $1$, with $g'(r)>0$ for $r>0$. For example interpolate by $(1-\chi)e^{-1/r^2}+\chi r$ with a nondecreasing cutoff $\chi$ from $0$ to $1$, where $e^{-1/r^2}<r$ on the transition interval. The new height $g(r)h(\theta)$ is smooth and flat at the origin: each derivative of order $k$ of its angular factor in Cartesian coordinates is bounded by a constant times $r^{-k}$, and the exponential absorbs these powers and the powers from its own derivatives. The derivatives extend by zero, successively, by the difference quotient at the origin. If $h\ne0$ use the radial derivative $g'h$. If $h=0$ away from the vertex use the angular derivative $g\,dh$. The exterior still projects submersively. Thus the vertex is the only critical point. The radial precomposition is a homeomorphism and a diffeomorphism off the vertex. The fibre-preserving flow identification with the collapsed projection now proves both the Hurewicz property and the asserted smooth type of regular fibres.
+\end{proof}
+
+\section{Local triviality and differential regularity}
+The preceding maps change the homeomorphism type of one fibre. In the topological category even local triviality does not make a manifold factor a manifold.
+\begin{example}\label{ex-fibre-cannon}
+A closed topological five-manifold fibres as a product over the circle, with every fibre a nonmanifold.
+\end{example}
+\begin{proof}
+Take the boundary $H$ of the four-dimensional page of Lemma~\ref{lem-fibre-pages} and put $F=\Sigma H$. At each suspension point the nested punctured neighbourhoods have constant group $\pi_1H\ne1$. The Edwards--Cannon double suspension theorem \cite[p.~83, double suspension theorem]{Cannon} gives $\Sigma F\cong S^5$. Removing the two outer suspension points gives an open five-manifold $F\times\mathbb R$. Every point of $F\times S^1$ has a neighbourhood in a copy of this product. Thus $F\times S^1$ is a closed five-manifold, and projection has the asserted fibres.
+\end{proof}
+
+\begin{proposition}\label{prop-fibre-regular}
+In a PL local product over an $m$-manifold, a finite polyhedral fibre of a PL manifold total space is a PL manifold (with boundary allowed). For a proper smooth map from a manifold with corners to an open manifold, if its restriction to every face, including the interior, is a submersion, it is locally a bundle by diffeomorphisms preserving the faces.
+\end{proposition}
+\begin{proof}
+In the PL product take an open $m$-simplex in the base. In the product cellulation the transverse link of this simplex times a fibre vertex is the link of that vertex in the fibre. More explicitly, at the barycentre of this product cell its link in the barycentric subdivision is the join of its boundary subdivision and the order complex of its strict cofaces. Take a maximal chain in its boundary and append the product cell to that chain. The link of the resulting $m$-simplex is just the strict-coface complex. Since the base simplex has maximal dimension, the strict cofaces correspond exactly to the strict fibre cofaces of the vertex, and their order complex is its subdivided fibre link. The transverse links of simplices in a PL manifold are PL spheres or PL balls. This conclusion applies to every point of the fibre after subdividing it to make that point a vertex. Its cone neighbourhood is a PL ball or half-ball. In dimension zero the empty link gives the point chart.
+
+In a smooth corner chart with coordinates $(u_1,\ldots,u_k,v_1,\ldots,v_l)$ at a point on $k$ faces, the $v$-directions span the tangent space of their intersection. Surjectivity there gives an invertible base-size minor using only $v$-derivatives, still invertible on a neighbourhood. Solving the corresponding linear equations lifts each base coordinate vector field with zero $u$-components. Such a lift is tangent to every face it meets. A smooth partition of unity glues these local lifts, since their images under the differential are the same base vector field. Properness makes the inverse image of a small closed base box compact. The lifted flows starting over its centre exist uniformly for sufficiently short times and preserve faces; by shrinking the box the reversed flows starting over it also exist. Successive coordinate flows give the trivialization, with the reversed flows in opposite order as its inverse. This is the horizontal-lift proof of the submersion criterion in the face-preserving setting.
+\end{proof}
+
+\section{Separate singular values}
+The construction can be made in disjoint intervals of the base.
+\begin{corollary}\label{cor-fibre-multiple}
+Given $k\ge1$ distinct points of the circle and $n\ge4$, a smooth Hurewicz fibration $S^n\times S^1\to S^1$ can have exactly these critical values, with one critical point in each of their fibres.
+\end{corollary}
+\begin{proof}
+Choose disjoint closed arcs about the given points. Collapse a copy of $W$ at the centre of each arc. The proof of Lemma~\ref{lem-fibre-control} verifies strong regularity separately at every point of this compact quotient, so Ferry's theorem applies globally. Perform the height-preserving replacements of Theorem~\ref{thm-fibre-product} inside these arcs. Their boundary parametrizations extend over the original disks. Each replacement contributes one critical point.
+\end{proof}
+
+Replacing $W$ by a disk gives a useful control. The link in the central fibre then is a sphere and the local cone is Euclidean; the radial flattening can still create a critical point. Conversely, collapsing an equatorial band $S^{n-1}\times[-1,1]$ in a single $S^n$ gives a wedge of two $n$-spheres as central fibre. Its top homology has rank two and it cannot be a fibre of a Hurewicz fibration with an ordinary spherical fibre. The collar alone does not provide the controlled homotopy equivalences. In fibre dimensions below four the construction would need a different source of singularities; a smooth compact contractible three-manifold has homology two-sphere boundary, hence simply connected boundary. We make no assertion about arbitrary three-dimensional singular fibres.
+
+\paragraph{Method and records.}
+The mathematical construction and text are AI-produced. The earlier six-dimensional treatment was produced by GPT-6 Astra (OpenAI, ChatGPT Pro mode, November 2026). GPT-6 Astra (OpenAI), ChatGPT Pro mode developed the dimension extension on 3 December 2026 and checked the boundary, height and lifting arguments. A separate instance checked the local differential and the Hilbert-cube lifting argument in Husch. No human has checked the paper. The homology controls test the roles of the page and link; they do not compute a lifting function or certify a smooth triangulation. The text is dedicated to the public domain under CC0~1.0. \href{\workbenchurl}{Workbench} and \href{\recordurl}{version records}.
+
+\begin{thebibliography}{99}
+\bibitem{CP} S. L. Cacciatori and S. Pigola, Hurewicz fibrations, almost submetries and critical points of smooth maps, \emph{Forum Math.} 29 (2017), 751--760, arXiv:1601.07763.
+\bibitem{Cannon} J. W. Cannon, Shrinking cell-like decompositions of manifolds. Codimension three, \emph{Ann. of Math.} 110 (1979), 83--112.
+\bibitem{Ferry} S. Ferry, Strongly regular mappings with compact ANR fibers are Hurewicz fiberings, \emph{Pacific J. Math.} 75 (1978), 373--382.
+\bibitem{Funar} L. Funar, Maps with finitely many critical points into high dimensional manifolds, \emph{Rev. Mat. Complut.} 34 (2021), arXiv:1906.00718, \S2.2.
+\bibitem{Husch} L. S. Husch, Hurewicz fibrations need not be locally trivial, \emph{Proc. Amer. Math. Soc.} 61 (1976), 155--156. \href{https://doi.org/10.1090/S0002-9939-1976-0448349-7}{doi:10.1090/S0002-9939-1976-0448349-7}.
+\bibitem{HuschLater} L. S. Husch, Fibres of Hurewicz and approximate fibrations, \emph{Math. Scand.} 43 (1978), 44--48.
+\bibitem{Mazur} B. Mazur, A note on some contractible 4-manifolds, \emph{Ann. of Math.} (2) 73 (1961), 221--228.
+\bibitem{MazurLater} B. Mazur, Primes, knots and Po, in \emph{Essays on Topology}, Springer (2025), chapter 2, \href{https://doi.org/10.1007/978-3-031-81414-3_2}{doi:10.1007/978-3-031-81414-3\_2}.
+\bibitem{Milnor} J. Milnor, \emph{Lectures on the $h$-cobordism theorem}, notes by L. Siebenmann and J. Sondow, Princeton University Press, 1965.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,4 @@
+n=2: top quotient Betti number, disk 1, equator 2
+n=3: top quotient Betti number, disk 1, equator 2
+n=4: top quotient Betti number, disk 1, equator 2
+n=5: top quotient Betti number, disk 1, equator 2
