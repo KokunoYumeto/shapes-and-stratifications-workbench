@@ -1,0 +1,13 @@
+# Proof dependencies and evidence
+
+1. Recover Grothendieck’s point symbols by splitting each original point into two consecutive copies. Testing separation of endpoints identifies all proper quotients up to duplicate symbols with the same orthogonals.
+2. Finite block lists embed the Kalmbach construction in closed quotient sets. Consecutive gaps are precisely the closed block complements. The one-block ideals of every proper quotient and their orthocomplements establish join and meet density.
+3. Deleting a point can preserve every orthogonal test when approximating it from inside each touching interval. Close a trace in the larger space and restrict again. The countable square admits this construction before and after splitting. The missing binary join is forced in both coordinates. The square and punctured finite control separate convergence from mere point deletion.
+4. On a chain-finite conditional lattice add missing formal bounds. Each closed set upstairs is a finite union of separated maximal blocks. Filling each trace by a maximal chain of adjacent intervals spans it, including blocks at a missing end. For necessity the polar of two lower ideals singles out the common upper bounds. Two minimal common upper bounds yield an explicit nonspanning orthogonal basis.
+5. Endpoint singleton tests force the Boolean classification. A finite flag cuts the quotient line by its endpoints, giving a finite Boolean subalgebra. Finite point conditions fail to span the specified infinite flag. The signed CW criterion separates the spherical link input from the independent facet sign test.
+
+Independent derivations, exact finite reproducible checks and referee discussion are in the neighbouring files. None of these numerical checks is a proof of an infinite assertion.
+
+For correspondences, a full join map out of a height-two lattice is exactly a list of values with constant pairwise join. This gives the rectangular atom/coatom and total-map counts. Polars of product points are crosses; their intersections give the other cardinality. Two distinct atoms with the same top image force a complement-preserving morphism that kills an atom of M₄ to kill all. The two-adjunction proof treats the positive dagger assertion. In the cell atelier, retaining all cells outside a closed union is the coarsest possible extension, and finite compatible triangulation yields common subdivisions.
+
+For the finite open-support obstruction, whole principal figures are disjoint only when their face sets are disjoint and their union remains a clique. This isolates the nonpoint stratum X, so its open support reduces to its interior-refining point p. Taking polars in the remaining seven-vertex graph produces both failures.
