@@ -1,0 +1,11 @@
+{
+  "bottom_grid_fibre": 16,
+  "exiting_arcs": 40,
+  "forced_edge_lifts": 930,
+  "framing_spin_endpoints": 2,
+  "height_inverse_checks": 252,
+  "marked_orbit_lifts": 12,
+  "nonzero_lifted_cycles": 8,
+  "radial_conjugation_checks": 221,
+  "wrong_inverse_failures": 8
+}

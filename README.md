@@ -10,6 +10,7 @@ A research workbench on stratified spaces and Grothendieck's tame topology: fami
 |---|---|---|---|
 | [WB-0142](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0142.md) | [Lipschitz resolutions of definable families, after Kocel-Cynk, Pawłucki and Valette](https://hexagonmath.org/2612.00405) | deposited, version 1 | [`work/WB-0142/v1`](work/WB-0142/v1/README.md) |
 | [WB-0143](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0143.md) | [Straightening definable families of concordances over a real closed field](https://hexagonmath.org/2612.00406) | deposited, version 1 | [`work/WB-0143/v1`](work/WB-0143/v1/README.md) |
+| [WB-0144](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0144.md) | [Casson-Sullivan classes of concordances with a moving end, after Galvin](https://hexagonmath.org/2612.00407) | deposited, version 1 | [`work/WB-0144/v1`](work/WB-0144/v1/README.md) |
 
 ## How this repository works
 
