@@ -1,0 +1,51 @@
+# Independent derivation of the two endpoint statements
+
+I received the two mathematical statements and the request to audit the dimension ranges. I derived the arguments before seeing the project manuscript or any earlier project proof, and consulted public sources. The statements below concern path components.
+
+## Maps that can be singular on the bottom of a cylinder
+
+Write $Y_0=Y\times\{0\}$ and $Y_1=Y\times\{1\}$. Give $V$ a product metric. On its space of self-maps use the supremum metric, which gives the compact-open topology. Fix $q\in R$. The image of $q$ is compact and contains the dense complement of $Y_0$, so $q$ is surjective. The fiber of $(y,0)$ is $K\times\{0\}$ for a nonempty compact subset $K\subset Y$.
+
+For any open neighborhood $U\subset Y$ of $K$, choose a coordinate ball $B\subset Y$ about $y$ and $0<a<1$ such that
+
+$$
+q^{-1}(B\times[0,a))\subset U\times[0,1).
+$$
+
+Such a choice exists because $q$ sends the complement of the open set on the right to a compact set missing $(y,0)$. Write $N$ for the inverse image on the left. Compactness gives $b>0$ with $K\times[0,b]\subset N$. The portion of $N$ off the bottom is homeomorphic to $B\times(0,a)$, and hence is contractible. Push $K\times\{0\}$ up to height $b$ and contract it in that portion. Projecting the whole homotopy to the first factor contracts the inclusion $K\hookrightarrow U$. This is the cell-like criterion for compacta in a manifold. The same contraction at height zero proves the cell-like criterion in $V$ for every neighborhood of the fiber. Every remaining fiber is a singleton. Thus both $q$ and its boundary restriction are proper cell-like surjections.
+
+Siebenmann's Approximation Theorem A(a) applies to $q$ since the source and target dimension is $d+1\ge6$. For arbitrary small positive uniform error it yields a homeomorphism $h$ approximating $q$. Sufficiently good approximants carry the top onto the top, since $Y_0,Y_1$ are distinct connected boundary components. Writing $h_1:Y\to Y$ for the top restriction, use
+
+$$
+r(h)=(h_1^{-1}\times\mathrm{id}_{[0,1]})\circ h.
+$$
+
+The top of $q$ is the identity, so $h_1\to\mathrm{id}$ and $h_1^{-1}\to\mathrm{id}$ uniformly. It follows that $r(h)\to q$ uniformly and $r(h)\in G$. This establishes density using the boundary version of the approximation theorem in its actual range.
+
+On the open subgroup of homeomorphisms preserving the top, $r$ is a continuous retraction onto $G$. Edwards–Kirby's Corollary 1.1 gives local contractibility of the homeomorphism group of the compact manifold $V$. By composing suitably small local contractions with $r$, for each $\varepsilon>0$ there is $\delta>0$ such that any $k\in G$ within $\delta$ of the identity can be joined to the identity through maps within $\varepsilon$ of it. For $g,h\in G$, right translation gives $d_\infty(hg^{-1},\mathrm{id})=d_\infty(h,g)$. Thus two $\delta$-close homeomorphisms are joined through maps staying within $\varepsilon$ of the first one.
+
+Choose a decreasing sequence $\delta_j\downarrow0$ working for $\varepsilon_j=2^{-j}$. By density take $g_j\in G$ with $d_\infty(g_j,q)<\delta_j/3$, for $j\ge0$. Connect $g_{j+1}$ to $g_j$ over $[2^{-j-1},2^{-j}]$ with all maps within $2^{-j}$ of $g_j$. The resulting path converges uniformly to $q$ at parameter zero. This gives the requested path and surjectivity on components. For injectivity, take any path in $R$ with endpoints in $G$. Choose one $\delta$ as above and subdivide the parameter interval so that adjacent vertex values have distance less than $\delta/3$. Approximate each interior vertex within $\delta/3$ by a member of $G$ and retain the endpoints. Successive approximations are $\delta$-close and can be joined in $G$.
+
+Published inputs are L. C. Siebenmann, *Approximating cellular maps by homeomorphisms*, Topology **11** (1972), 271–294, Approximation Theorem A(a), p. 271, and R. D. Edwards and R. C. Kirby, *Deformations of spaces of imbeddings*, Annals of Mathematics **93** (1971), 63–88, Corollary 1.1. [Siebenmann](https://webhomes.maths.ed.ac.uk/~v1ranick/papers/siebappr.pdf) · [Edwards–Kirby](https://www.maths.gla.ac.uk/~mpowell/Edwards%20Kirby.pdf)
+
+## Positive smooth suspension from dimension five to six
+
+Let $P(X)$ denote the component group of smooth pseudoisotopies of the compact manifold $X$, fixing the bottom and side pointwise, with top free. Put $N=M\times I$ with corners rounded, $\pi=\pi_1M$, $A=\mathbb Z/2\oplus\pi_2M$, and use the natural identifications of $\pi_1,\pi_2$ with those of $N$. In the following references, Hatcher–Wagoner means A. E. Hatcher and J. B. Wagoner, *Pseudo-isotopies of compact manifolds*, Astérisque **6** (1973). All chapter references below are to Part I. [Original scan](https://www.maths.gla.ac.uk/~mpowell/Hatcher-Wagoner.pdf)
+
+The first obstruction $\Sigma:P(X)\to\operatorname{Wh}_2(\pi_1X)$ is onto for $\dim X\ge5$, by Chapter VI, Theorem 2, p. 213. Positive suspension preserves it. In Chapter I, §5, pp. 54–61, especially (5.1)–(5.3), the local suspended function is $f+u^2$. The same-index handleslides, their ordering and their group-ring labels are preserved. These supply the identical Steinberg word. Given $z\in P(N)$, choose $a\in P(M)$ with $\Sigma(a)=\Sigma(z)$. It remains to lift $b=z(S^+a)^{-1}\in\ker\Sigma_N$.
+
+In dimension six the first-obstruction kernel is the image of the Hatcher–Wagoner realization homomorphism
+
+$$
+\operatorname{Wh}_1^+(\pi;A)\longrightarrow P(N).
+$$
+
+Its values on a generator $\alpha[\gamma]$, $\alpha\in A$, $\gamma\in\pi\setminus\{1\}$, are represented by a single lens in indices $3,4$ with the indicated framed intersection label. The first Whitehead group here is generated by these symbols, modulo diagonal conjugacy and the identity term. Equality of labels suffices for equality of the resulting pseudoisotopy classes. The original geometric references are Chapter VI, Theorem 1, p. 213, and Chapter VII, Proposition 1, p. 220, with its dimension-six addendum on p. 230. The latter treats exactly $n=6,i=3$ and removes the remaining obstruction to cancellation by changing a Whitney disk by a meridian of the attaching $S^2$. The corrected sequence, which retains exactness at $P(N)$, is in K. Igusa, *What happens to Hatcher and Wagoner's formulas for π₀C(M) when the first Postnikov invariant of M is nontrivial?*, Lecture Notes in Mathematics **1046** (1984), 104–172. The kernel of this realization homomorphism is the image of $K_3(\mathbb Z[\pi])$. Surjectivity onto $\ker\Sigma_N$ is all that is used here. [Igusa 1984](https://doi.org/10.1007/BFb0072020)
+
+Chapter VII, Proposition 5 and its proof, pp. 227–228, construct a one-lens family with any prescribed single label $\alpha[\gamma]$ whenever $3\le i\le n-2$. For $n=5$ take $i=3$, so the pair has indices $3,4$. In the middle level the attaching $S^3$ and belt $S^2$ begin with one transverse incidence. A finger along an arc representing $\gamma$ creates two further incidences, with opposite signs. Moving the end through a loop of arcs records the prescribed $\pi_2$ part. A twist of the transverse $(i-1)$-disk realizes the parity part. At $i=3$ a full turn of the 2-disk supplies the odd stable framing. Retraction of the finger leaves a single additional closed component of the one-parameter intersection trace with the chosen label. The base path and orientation at the birth may be chosen to match the markings used to read the target label. The page after the proposition explicitly gives realizability for $n\ge5$.
+
+Positive suspension adds a positive quadratic direction. Its middle critical indices remain $3,4$, the old descending disk is unchanged, and the transverse normal data acquire a product line, by (5.1)–(5.3). Hence the transverse intersections trace the same labeled curve in the central slice. The path and capping disks giving $\gamma$ and $\pi_2$ are carried by $M\hookrightarrow N$, and stable framing parity is unchanged. If the stable label is normalized by $(-1)^i$, its sign is identical at source and target, since $i=3$ at both ends. Thus every generator of the six-dimensional realization image lifts as a positive suspension of a five-dimensional pseudoisotopy. Products of these lifts give $c\in P(M)$ with $S^+c=b$. Then $S^+(ca)=z$.
+
+For a modern check of the geometric identifications, Igusa's *Second obstruction to pseudoisotopy I*, Theorem 1.8 and Lemma 1.10, pp. 8–9, identifies the group of marked middle lenses in dimension at least six with $A[\pi]/A[1]$ and identifies its evaluation image with the first-obstruction kernel. Igusa's *Second obstruction to pseudoisotopy in dimension 3*, §4.2, pp. 8–9, verifies the sign under both suspensions for general indices. These are preprints. O. Singh's published *Pseudo-isotopies and diffeomorphisms of 4-manifolds*, J. Topol. **18** (2025), e70043, §6, Theorem 6.1, and opening of §8, gives an independent reference for the precise realization ranges, including the quotient by $\operatorname{im}\chi$ for the secondary invariant. The argument above uses explicit source lenses and requires neither exactness of the dimension-five sequence nor a secondary invariant on every source kernel class. Igusa's general stability theorem (1988, Theorem 2.0) gives 0-connectivity at dimension seven. [Igusa on lens models](https://arxiv.org/pdf/2110.09659) · [Igusa on suspension signs](https://arxiv.org/pdf/2112.08293) · [Singh](https://doi.org/10.1112/topo.70043)
+
+Hatcher–Wagoner p. 9 allows the restriction to the side to be a level-preserving isotopy $(x,t)\mapsto(a_t(x),t)$. The fixed-side model is a deformation retract. Choose a collar parameter $s$ and a cutoff $\rho(s)$ equal to one at the boundary and supported in the collar. At time $v$ postcompose with $(x,s,t)\mapsto(a_{v\rho(s)t}^{-1}(x),s,t)$ in the collar and with the identity elsewhere. At $v=1$ the side restriction is trivial, and the deformation fixes every already side-fixed map. The first-obstruction and lens constructions can be supported in the interior with the functions equal to projection near the boundary, as in the positive suspension definition. This matches the bottom-fixed, side-fixed, top-free convention, also for the rounded target.

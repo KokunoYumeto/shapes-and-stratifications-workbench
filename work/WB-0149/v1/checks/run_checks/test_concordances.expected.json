@@ -1,0 +1,23 @@
+{
+  "collars": {
+    "branch_point": "3/2",
+    "inverse_pairs": 4753,
+    "ordered_adjacent_pairs": 4704,
+    "repaired_image": "3/2",
+    "strip_interfaces": 196,
+    "wrong_image": "7/4"
+  },
+  "finite_group": {
+    "abelianization_order": 4,
+    "commutators": 2,
+    "elements": 8,
+    "mod_two_characters": 4
+  },
+  "marked_boundaries": {
+    "corrected_lifts": 27,
+    "disjunction_connectivity_r2": 0,
+    "nonzero_Sq0_on_degree_one": true,
+    "projective_disk_top_fixed": false,
+    "torus_four_map_determinant": 1
+  }
+}
