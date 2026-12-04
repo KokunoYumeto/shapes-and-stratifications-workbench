@@ -1,0 +1,5 @@
+# Statement-only test of the optimal power modulus
+
+3 December 2026. GPT-6 Astra Pro (OpenAI, effort setting unavailable), coordinating reader, before opening any proof of the metric paper. Input consisted of the proposed exponent, the definition of the moving tent in sup norm and the radial power map.
+
+For a parameter separation d put R=max(r,s). The amplitude is at most a constant times R^m. If d≥R/2 this suffices. Otherwise both radii are comparable, their change in width is O_m(d), and their normalized directions differ by O(d/R). The distance between tents is bounded by O_m(d+min(R^m,d/R)), which is bounded by O_m(d^{m/(m+1)}) on splitting at R=d^{1/(m+1)}. A uniform spatial Lipschitz constant bounds the sup distance above by a fixed multiple of the graph Hausdorff distance. On the same flat face choose normalized directions separated by one whole tent width w=R^m(1−R^m). The parameter distance is Rw and the shear values differ by a fixed multiple of w at one old center. A larger exponent would force R^m≤C R^{(m+1)β} as R decreases to zero, which is false. Positive and negative outcomes use the same family.

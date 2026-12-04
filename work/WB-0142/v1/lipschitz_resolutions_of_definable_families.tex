@@ -1,0 +1,1349 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,mathtools,amsmath,amssymb,amsthm,microtype}
+\usepackage[hmargin=1.02in,vmargin=0.95in]{geometry}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/shapes-and-stratifications-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\QQ}{Q^{+}}
+\newcommand{\CalC}{\mathcal C}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\title{Lipschitz resolutions of definable families\protect\\ after Kocel-Cynk, Paw\l ucki and Valette\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}\date{3 December 2026}\begin{document}\maketitle
+\begin{abstract}Kocel-Cynk, Paw\l ucki and Valette resolved bounded definable families of compact real sets by Lipschitz changes of parameter. We give a finite closed-cube resolution over every o-minimal real closed field, with standard integer bounds uniform in any prescribed formula family, and prove a relative version for arbitrary finite polyhedral parameter pairs. On an interval an increasing homeomorphism can fix any finite prescribed set of parameters. On a square there is a nullhomotopic semialgebraic family of uniformly bi-Lipschitz homeomorphisms whose graphs defeat every homeomorphic Lipschitz reparameterization. Its radial power changes have sharp H\"older exponents tending to one. GPT-6 Astra (OpenAI), ChatGPT Pro mode produced and checked this paper on 3 December 2026. No human has checked it.\end{abstract}
+\section{Lipschitz control of a family}
+Kocel-Cynk, Paw\l ucki and Valette proved that a bounded definable family of nonempty compact real sets admits a bounded parameter set with a definable Lipschitz bijection to the original parameter set, on which the fibres vary Lipschitzly in Hausdorff distance \cite[Main Theorem, author manuscript p.~1]{KocelCynkPawluckiValette2014}. A bijection from a bounded parameter set need not have a continuous inverse. Requiring a compact source, keeping prescribed parameters fixed, or keeping the whole parameter space up to homeomorphism changes the question. We give positive results for compact sources and exact boundary control, and separate homeomorphic reparameterization in dimensions one and two.
+
+Throughout, $I=[0,1]$ and $M$ is an o-minimal expansion of a real closed field. Parameters are allowed in definitions. Compact means closed, bounded and definable in an affine realization. A finite integer is a usual integer independent of the elements of $M$. We use the maximum norm unless another is specified. For nonempty compact sets $A,B$, $d_H(A,B)$ is the maximum of the two directed distances $\max_{x\in A}\min_{y\in B}\|x-y\|$ and its reverse. A family is definable if its incidence set is definable.
+\begin{theorem}[A uniform spatial family has a finite compact Lipschitz parameter resolution]\label{thm-metric-resolution}
+Let \(M\) be an arbitrary o-minimal expansion of a real closed field, let
+\(P\subset[0,1]^k\) be a nonempty compact definable set, and let
+\[
+ F:P\times[0,1]^n\longrightarrow[0,1]^r
+\]
+be continuous and definable. Use maximum norms. Suppose
+\begin{equation}
+ \|F(p,x)-F(p,x')\|_\infty\le K_0\|x-x'\|_\infty
+ \quad(p\in P,\ x,x'\in[0,1]^n)
+ \label{equation-39}
+\end{equation}
+for some \(K_0\in M_{\ge0}\). There are standard integers
+\(J,D,C_\phi,C\), a compact set
+\[
+ K=\{1,\ldots,J\}\times[0,1]^D,
+\]
+and a continuous definable surjection \(\phi:K\to P\), such that
+\(\phi\) is \(C_\phi\)-Lipschitz and
+\begin{equation}
+ (z,x)\longmapsto F(\phi(z),x)
+ \quad\hbox{is }C(1+K_0)\hbox{-Lipschitz}.
+ \label{equation-40}
+\end{equation}
+One may take \(D=\dim P\). The other standard integers may depend on the definable family.
+
+Consequently every Hausdorff-continuous definable family of nonempty
+compact subsets \(C_p\subset[0,1]^n\), with compact definable parameter
+set \(P\subset[0,1]^k\), has a compact Lipschitz resolution with standard
+integer projection and Hausdorff constants. Combined with Theorem~\ref{thm-metric-join}, this
+gives relative Hausdorff-Lipschitz regularization on a parameter cube
+over every o-minimal real closed field: if the boundary family is
+Hausdorff-Lipschitz, there is a definable Lipschitz \(g:[0,1]^k\to[0,1]^k\),
+equal to the identity on the boundary, such that \(C_{g(p)}\) is
+Hausdorff-Lipschitz. The convex homotopy from the identity to \(g\) fixes
+the boundary.
+\end{theorem}
+\begin{theorem}[Uniformity for a prescribed formula family]\label{thm-metric-uniform}Fix a complete theory all of whose models are o-minimal expansions of real closed fields. Fix formulas, with coefficient tuple $a$, for the parameter set $P_a$, the graph of $F_a$, and a spatial constant $K_a$ (which may itself be a coordinate of $a$). Assume the inputs satisfy Theorem~\ref{thm-metric-resolution}. One can choose the ordinary integers $J,D,C_\phi,C$ independently of $a$ and of the model. There is a finite list of formulas for the necessary chart graphs, allowing additional coefficient tuples selected in the given model. In each model the resulting charts can be chosen as one definable family in $a$, continuous on each chart for every fixed $a$. The same uniform conclusion holds for compact-set families in a unit box, including their normalized Hausdorff constants.\end{theorem}
+
+\begin{theorem}[Relative polyhedral regularization]\label{thm-metric-poly}Let $X$ be a compact finite PL polyhedron over $M$, $A\subset X$ a subpolyhedron and $(C_p)_{p\in X}$ a Hausdorff-continuous definable family of nonempty compact subsets of a bounded box. Suppose the restricted family on $A$ is Hausdorff-Lipschitz. There is a definable Lipschitz map $g:X\to X$ fixing $A$ pointwise, definably homotopic to the identity relative to $A$, such that $(C_{g(p)})_{p\in X}$ is Hausdorff-Lipschitz. If $X=I$ and $A$ is finite, $g$ can be chosen to be an increasing homeomorphism. These relative Lipschitz constants belong to $M$.\end{theorem}
+A family of homeomorphisms can be treated by applying this statement to its graphs. Precomposition preserves every condition satisfied by each spatial map. The following obstruction is over the real numbers and applies even if no definability condition is imposed on the parameter homeomorphism.
+\begin{theorem}[A based semialgebraic family with no homeomorphic Hausdorff-Lipschitz reparameterization]\label{thm-metric-tent}
+Work over the real field. Put
+\[
+ C=\partial[-1,1]^2,\quad B=C^d\ (d\ge1),\quad
+ X=B\times[-1,1],\quad P=[-1,1]^2.
+\]
+There is an explicit jointly continuous semialgebraic family
+$U_p:X\to X$ with the following properties.
+\begin{enumerate}
+\item Every $U_p$ and its inverse are spatially Lipschitz with one
+uniform Euclidean constant strictly less than $2$. They are the
+identity on both outer half-interval collars in the last coordinate.
+\item The family is the identity at $p=0$ and on $\partial P$, and
+has an explicit semialgebraic nullhomotopy relative to those parameters
+and the spatial boundary.
+\item No homeomorphism $h:P\to P$, even a nondefinable TOP
+homeomorphism, makes $p\mapsto\Gamma U_{h(p)}$ Lipschitz in the
+Euclidean Hausdorff metric.
+\item For no such $h$ can one write $U_{h(p)}=s_pr_p^{-1}$ with
+two families of homeomorphisms of $X$ that are both uniformly
+forward parameter-Lipschitz. This impossibility does not require
+the factors to be definable or to preserve any marks.
+\item There is a noninjective Lipschitz semialgebraic
+$g:P\to P$, equal to the identity on $\partial P$ and at $0$,
+such that $U\circ g$ is uniformly forward parameter-Lipschitz.
+The straight homotopy from the identity to $g$ gives the allowed
+based homotopy from $U$ to this representative.
+\end{enumerate}
+In particular the example is available on the PL six-torus
+$B=C^6$. It obstructs a homeomorphic reparameterization or an exact
+factorization of the given representative; it is not an obstruction
+to the homotopy regularization established later.
+\end{theorem}
+\begin{proposition}\label{prop-metric-power}In the family of Theorem~\ref{thm-metric-tent} constructed below, put $h_m(r\theta)=r^m\theta$, where $r=\|p\|_\infty$, $\theta=p/r$ for $p\ne0$, $h_m(0)=0$, and $m\ge1$ is an integer. The graph family after $h_m$ is H\"older continuous with exponent $m/(m+1)$ and fails every larger exponent. Thus each exponent below one is attainable by a semialgebraic parameter homeomorphism.\end{proposition}
+Valette's generic Lipschitz theorem gives joint bounds over compact subsets of finitely many parameter strata when the spatial slices are Lipschitz \cite[Prop.~5.7 and introduction to \S5]{Valette2022RegularVectors}. Our compact charts cover the limiting parameters as well. Kocel-Cynk, Paw\l ucki and Valette obtain generic boundary extension in every o-minimal real closed field \cite[proof of Lemma~2.4, pp.~102--103]{KocelCynkPawluckiValette2019}. For the derivative bound needed here, definable choice on a line and the mean value theorem suffice. The topological input for prescribed boundary values is the definable cofibration theory of Barton and Commelin \cite{BartonCommelin2021}. Here the relative construction applies to every finite polyhedral pair, and the H\"older exponent of the square example is computed exactly. The metric statements concern families of representatives. A metric obstruction to reparameterizing one representative persists even when it can be contracted through the same class of homeomorphisms.
+\section{Proof overview}
+A bounded definable curve has a bounded number of monotone pieces in each coordinate. Its total coordinate variation depends Lipschitzly on the values of the curve in the uniform norm, with a constant controlled by this number. Taking its parameter to be cumulative variation plus the original parameter, one coordinate at a time, makes finite collections of functions Lipschitz and preserves faces. For a family of spatial functions there are infinitely many values to control. At a generic parameter we select finitely many spatial gradients that control all the parameter derivatives, and retain the moving evaluation points as additional coordinates. The resulting bounded finite-dimensional graphs admit finite cube charts.
+
+To attach these charts with prescribed boundary values, we resolve a compact surjection by a finite fibrewise join. At a positive join weight, both the projection and the family are controlled by the weighted coordinates. This produces a selfmap of a cube which fixes the boundary exactly and can be applied successively to cells of a polyhedron. On an interval one can extract increasing paths from charts. On the square the centre of a narrow bump winds around a circle even as its height tends to zero. Each small winding loop has image length bounded below; power changes quantify the resulting failure of Lipschitz continuity.
+\section{Variation and spatial parameters}
+We first control finite-dimensional maps by ordinary finite operations in the ordered field. The same construction factors a marked family of homeomorphisms into two spatially Lipschitz families. Here a spatial bound holds with the parameter fixed, and a parameter bound holds with the spatial point fixed.
+\begin{theorem}[Finite spatial regularization with fixed marks]\label{thm-metric-spatial}
+Let $M$ be an o-minimal real closed field, let $X$ be a compact
+finite PL polyhedron, and fix finitely many marked subpolyhedra.
+Let $P=[0,1]^k$ and let $U_p:X\to X$ be a jointly continuous
+definable family of homeomorphisms preserving the marks and
+equal to the identity for $p\in\partial P$. There are jointly
+continuous definable families of homeomorphisms $r_p,s_p$,
+preserving the marks and equal to the identity on $\partial P$,
+such that
+\begin{equation}
+ U_p=s_pr_p^{-1},
+ \label{equation-1}
+\end{equation}
+and both families have one common uniform spatial Lipschitz
+bound. If $U$ fixes a marked subpolyhedron pointwise, both factors
+fix it pointwise. The construction uses any fixed finite
+target dimension.
+
+\end{theorem}
+\begin{proof}
+Use maximum norms.
+
+\textbf{Finite variation and its stability.}\quad
+For a definable family of continuous scalar functions on
+$[0,1]$, o-minimal monotonicity gives an ordinary finite
+uniform bound $N$ for the number of monotonicity intervals.
+For each member $f$ and $0\le t\le1$ its variation is exactly
+\begin{equation}
+ V_f(t)=
+ \max_{0=t_0\le t_1\le\cdots\le t_N=t}
+       \sum_{\nu=1}^N|f(t_\nu)-f(t_{\nu-1})|.
+ \label{equation-2}
+\end{equation}
+Repeated partition points are allowed. A partition by the
+monotonicity intervals realizes the ordinary variation, so
+the displayed finite maximum is exact. It is definable,
+and its maximum exists by definable compactness. Comparison
+on the same partition gives
+\begin{equation}
+ |V_f(t)-V_g(t)|\le2N\|f-g\|_\infty.
+ \label{equation-3}
+\end{equation}
+For a finite vector of $d$ scalar functions, sum their
+variations; the comparison constant is then $2dN$.
+Variation is additive on adjacent intervals, and hence
+\begin{equation}
+ \|f(v)-f(u)\|_\infty\le V_f(v)-V_f(u)
+ \quad(0\le u\le v\le1).
+ \label{equation-4}
+\end{equation}
+The variation depends jointly continuously on the parameters
+and on $t$. To check the endpoint variable, apply \eqref{equation-3}
+to the rescaled lines $z\mapsto f(tz)$ on the fixed unit
+interval. Definable uniform continuity on a compact product
+gives the required uniform convergence of these lines.
+These arguments work over every o-minimal real closed field.
+
+\textbf{The mixed coordinate-clock induction.}\quad
+Let $C=[0,1]^n$, and let
+$E:C\times P\to[0,1]^a$ be any continuous definable vector
+map. Begin with
+\[
+ \chi^0_p=\mathrm{id}_C,\qquad
+ F^0(x,p)=(x,E(x,p)).
+\]
+At stage $i$, suppose the vector
+$F^{i-1}=(\chi^{i-1},E\chi^{i-1})$ is uniformly Lipschitz
+in every already processed coordinate $x_j$, $j<i$.
+Fix the other coordinates and $p$ as a profile $b$, and
+write $f_b(t)$ for its $i$th coordinate line. Define
+\begin{equation}
+ A_b(t)=t+V_{f_b}(t),\qquad
+ D_b=A_b(1),\qquad
+ \xi_b(u)=A_b^{-1}(D_bu).
+ \label{equation-5}
+\end{equation}
+The function $A_b$ is continuous and strictly increasing;
+$A_b(v)-A_b(u)\ge v-u$. Its inverse exists and depends
+jointly continuously on the profile. Replace $x_i$ by
+$\xi_b(x_i)$, leaving all other coordinates and $p$ fixed,
+to obtain a parameter-preserving homeomorphism $\Psi_i$.
+Its inverse changes that coordinate to $A_b(x_i)/D_b$.
+Both maps preserve each coordinate face. Set
+\[
+ \chi^i=\chi^{i-1}\Psi_i,\qquad
+ F^i=F^{i-1}\Psi_i.
+\]
+
+Here is the needed mixed estimate. Let two profiles $b,c$
+differ in a previously processed coordinate by $\delta$,
+with old Lipschitz bound $K$. If the vector has $d$
+components and its line monotonicity bound is $N$, put
+$C_0=2dN$. Formula \eqref{equation-3} gives
+\[
+ \sup_t|A_b(t)-A_c(t)|\le C_0K\delta,\qquad
+ |D_b-D_c|\le C_0K\delta.
+\]
+For $h=\xi_b(u)$ and $h'=\xi_c(u)$,
+\[
+ |A_c(h)-A_c(h')|\le2C_0K\delta.
+\]
+Using \eqref{equation-4} to control the change along the old line,
+rather than assuming that line was Lipschitz, yields
+\begin{equation}
+ \|f_b(h)-f_c(h')\|_\infty
+       \le(1+2C_0)K\delta.
+ \label{equation-6}
+\end{equation}
+For a change in the new coordinate $u$,
+\begin{equation}
+ \|f_b(\xi_b(u))-f_b(\xi_b(u'))\|_\infty
+       \le D_b|u-u'|.
+ \label{equation-7}
+\end{equation}
+The heights $D_b$ have a uniform bound by finite variation
+and bounded coordinate ranges. Thus the induction preserves
+all earlier coordinate estimates and adds the new one.
+After $n$ stages, changing coordinates one at a time proves
+uniform global spatial Lipschitz bounds for both $\chi$
+and $E\chi$. The evolving domain map is included in the
+vector throughout; omitting it would not prove a bound
+for the first factor.
+
+If all vector components have standard bounded ranges,
+these final constants have standard integer bounds.
+Each line variation is bounded by its range times the
+ordinary finite monotonicity count. Equations \eqref{equation-6}--\eqref{equation-7}
+then involve only finitely many ordinary numerical operations.
+In particular this conclusion holds on a fixed standard
+unit-cube model. No integer is chosen larger than an
+arbitrary infinite field element.
+
+If $E_p=\mathrm{id}_C$ for $p\in\partial P$ and $a=n$,
+then on this boundary the evolving vector is $(x,x)$.
+Each processed line has variation $2t$, so $A_b(t)=3t$,
+$D_b=3$, and $\xi_b(u)=u$. Hence every clock fixes the
+parameter boundary pointwise.
+
+\textbf{A PL cubical model with all marks.}\quad
+Triangulate $X$ compatibly with the finite marks and number
+the vertices by $1,\ldots,v$. For the standard realization
+of the abstract complex $K$, set
+\begin{equation}
+ Q=\{z\in[0,1]^v:
+       \operatorname{supp}(z)\in K,\ \max_i z_i=1\}.
+ \label{equation-8}
+\end{equation}
+It is the finite union of the coordinate faces
+$z_i=1$, $z_j=0$ for $j\notin\sigma$, where
+$\sigma\in K$ and $i\in\sigma$. A marked subcomplex is
+the corresponding union of such faces.
+
+There is a PL homeomorphism $b:X\to Q$ preserving these
+marks. On the barycentric subdivision of the standard
+realization, send the barycentre of $\sigma$ to its
+characteristic vector $\mathbf1_\sigma$ and extend
+affinely over chains. These chains give the usual
+monotone-coordinate triangulations of the displayed
+coordinate faces, and agree on their intersections.
+They triangulate all of $Q$. Thus this is a finite
+PL homeomorphism. One may check the underlying topology
+also by $z\mapsto z/\sum z_i$ and
+$\lambda\mapsto\lambda/\max\lambda_i$, but those rational
+maps are not the conjugacy used here. The map $b$
+and its inverse are Lipschitz on their finite polyhedra.
+
+\textbf{Extending a vector map, not homeomorphisms.}\quad
+Conjugate $U$ to $U^Q$ on $Q$. On the closed polyhedral
+subcomplex
+\[
+ Z=(Q\times P)\cup(C\times\partial P),
+ \qquad C=[0,1]^v,
+\]
+prescribe $U^Q$ on the first piece and the identity on the
+second. The prescriptions agree and define a continuous
+definable map $E_0:Z\to C$.
+
+Take a finite compatible triangulation of $C\times P$ and
+barycentrically subdivide so that $Z$ is full. On a simplex,
+let $\alpha(w)$ be the sum of its barycentric weights at
+vertices lying in $Z$. If $\alpha>0$, let $q(w)$ be the
+normalized barycentric sum of those vertices. Fullness
+ensures $q(w)\in Z$. For a fixed $c\in C$, put
+\begin{equation}
+ E(w)=\alpha(w)E_0(q(w))+(1-\alpha(w))c
+      \quad(\alpha(w)>0),\qquad E(w)=c\quad(\alpha(w)=0).
+ \label{equation-9}
+\end{equation}
+The formulas agree on shared faces and extend $E_0$.
+They are continuous at $\alpha=0$ because $E_0$ is bounded;
+their values lie in the convex cube $C$.
+
+Apply the coordinate clocks to this vector map. They
+preserve every coordinate face, hence $Q$ and every mark.
+Their restrictions to $Q$ are homeomorphisms. Define
+\begin{equation}
+ r_p=b^{-1}\chi_pb,\qquad s_p=U_pr_p.
+ \label{equation-10}
+\end{equation}
+Since $E=U^Q$ on $Q$, the spatial bounds for $\chi$ and
+$E\chi$ give the required bounds for $r,s$ after fixed
+PL conjugation. They satisfy \eqref{equation-1}, preserve all marks,
+and are identity on the parameter boundary. If $U$ fixes a mark pointwise, then on every coordinate face of
+that mark the extension $E$ is the identity.  Inductively, the evolving
+vector on the face is $(\mathrm{id},\mathrm{id})$.  Along any coordinate
+free on that face its variation is $2t$, hence its normalized clock is
+$(t+2t)/3=t$.  A coordinate fixed by the face stays at its endpoint.
+Every clock therefore fixes the face pointwise.  Thus $r=s=\mathrm{id}$
+on every pointwise fixed mark.
+The total maps and their inverses are jointly continuous;
+this also follows from the continuous bijection of compact
+definable products. This proves the factorization.
+
+\end{proof}\section{Joining the fibres of a compact surjection}
+A resolution by a union of cubes may have no continuous sections along a prescribed boundary. A finite labelled join supplies an extension up to a parameter selfmap.
+\begin{theorem}[A universal finite-join resolution and a relative metric consequence]\label{thm-metric-join}
+Let \(M\) be any o-minimal expansion of a real closed field. All sets, maps, homotopies, compactness assertions, and products below are definable over \(M\). Here compact means definably compact. Let \(f:K\to Y\) be a continuous surjection between compact definable sets. If \(Y\ne\varnothing\) and \(d=\dim Y\), there are a compact definable set \(R\), a continuous surjection \(q:R\to Y\), an integer \(1\le m\le d+1\), and a continuous map
+\begin{equation}
+ \ell:R\longrightarrow J_m(f),\qquad \pi\ell=q,
+ \label{equation-29}
+\end{equation}
+where \(J_m(f)\) is the labelled \(m\)-fold fibrewise join of \(f\). The map \(q\) is universally a definable homotopy equivalence: for every continuous map \(T\to Y\) from a compact definable set, \(R\times_YT\to T\) is a definable homotopy equivalence.
+
+If \(Z\subset Y\) is closed and \(b:Z\to J_a(f)\) is a continuous section of its join projection, the resolution can be enlarged to a compact \(R'\) containing \(Z\) as a closed subspace, with \(q'|_Z=\operatorname{id}_Z\), a universal homotopy equivalence \(q':R'\to Y\), and a map
+\begin{equation}
+ \ell':R'\longrightarrow J_{m+a}(f),\qquad
+ \pi\ell'=q',\qquad \ell'|_Z=b
+ \label{equation-30}
+\end{equation}
+(the last equality uses the last \(a\) slots). In particular, for \(Y=P=[0,1]^k\), \(Z=\partial P\), there is a continuous definable \(w:P\to J_{m+a}(f)\) with \(w|_{\partial P}=b\), and \(\pi w\) is definably homotopic to \(\operatorname{id}_P\) relative to \(\partial P\).
+
+For the following metric consequence impose an additional hypothesis, which is not supplied by the topological assertion. Suppose \(C_p\), \(p\in P\), is a bounded Hausdorff-continuous definable family of nonempty compact subsets of a fixed \(M^n\). Suppose there is a compact definable \(K\) and a Lipschitz surjection \(\phi:K\to P\) such that \(s\mapsto C_{\phi(s)}\) is Hausdorff-Lipschitz. If the boundary family \(C|_{\partial P}\) is Hausdorff-Lipschitz, there is a definable Lipschitz map \(g:P\to P\), equal to the identity on \(\partial P\), such that \(p\mapsto C_{g(p)}\) is Hausdorff-Lipschitz. The convex homotopy from \(\operatorname{id}_P\) to \(g\) fixes \(\partial P\). This consequence holds over every \(M\) as above, conditional on the displayed Lipschitz-resolution hypothesis; the topological resolution alone does not supply that metric hypothesis.
+\end{theorem}
+\begin{proof}
+We use only finite constructions. The required all-field topology is provided by Barton--Commelin \cite{BartonCommelin2021}: Proposition 6.17, printed p.~29, gives existence and pullback stability of closed-by-proper pushouts; Propositions 8.5--8.6, pp.~47--48, give the homotopy extension property for closed embeddings of compact definable sets and the resulting cofibration category, whose weak equivalences are definable homotopy equivalences; Proposition 9.28, p.~60, gives a finite closed splitting filtration for every surjective definable map; Proposition 9.31, p.~63, identifies the proper pushout square used below. No ordinary finite subcover or subdivision by an infinitesimal mesh is invoked.
+
+\textbf{Finite mapping-cylinder facts.}
+For maps \(A\xrightarrow{a}E\) and \(A\xrightarrow{b}F\) between compact definable sets, write
+\begin{equation}
+ D(E\leftarrow A\to F)=
+ E\ \cup_a\ (A\times[0,1])\ \cup_b\ F
+ \label{equation-31}
+\end{equation}
+for their double mapping cylinder. It is a compact definable space and can be realized as a closed bounded definable set. For completeness, after embedding the three sets in finite coordinate spaces, map the cylinder point \((x,t)\) to
+\begin{equation}
+ ((1-t)a(x),\,t b(x),\,t(1-t)x,\,t).
+ \label{equation-32}
+\end{equation}
+Include the endpoint copies \((e,0,0,0)\), \(e\in E\), and \((0,z,0,1)\), \(z\in F\). For \(0<t<1\), the third coordinate recovers \(x\); at the two ends exactly the identifications in \eqref{equation-31} occur. The image is compact and definable, and the induced proper quotient is the required realization. Equivalently, \eqref{equation-31} is formed by two closed-by-proper pushouts.
+
+We use two finite homotopy-pushout facts. An objectwise homotopy equivalence between two spans induces a homotopy equivalence of their double mapping cylinders. Also, if \(A\to E\) is a closed embedding, the canonical map from \eqref{equation-31} to the ordinary pushout \(E\cup_AF\) is a homotopy equivalence. These are the gluing consequences of the cofibration category in Proposition 8.6: replace a leg by its mapping cylinder, whose free endpoint is a closed cofibration, and apply the gluing lemma for cofibrations. Thus these facts concern finite definable mapping cylinders, not ordinary topological realizations. They also apply after any compact definable base change. Indeed, each of the two endpoint pushouts in \eqref{equation-31} is pullback-stable by Proposition 6.17, and a closed embedding remains a closed embedding after base change.
+
+\textbf{The labelled join.}
+Embed \(K\) in some \(M^N\). Define \(J_m(f)\) as the image of
+\begin{equation}
+ \{(s_1,\ldots,s_m)\in K^m:f(s_1)=\cdots=f(s_m)\}
+          \times\Delta^{m-1}
+ \longrightarrow M^{m(N+1)},\qquad
+ (s,t)\longmapsto(t_i,t_i s_i)_{i=1}^m.
+ \label{equation-33}
+\end{equation}
+It is compact and definable. A zero-weight slot forgets its \(s_i\). Conversely, any such inactive slots can be completed using one active slot, so this model is exactly the labelled fibrewise join. Its projection \(\pi\) takes the common value \(f(s_i)\) of an active slot. The quotient construction makes \(\pi\) continuous. Adding zero-weight slots gives the usual inclusions among the joins.
+
+\textbf{Induction constructing a universal resolution.}
+If \(Y=\varnothing\), then \(K=\varnothing\); use \(R=\varnothing\) and the unique maps. If \(Y\) is nonempty of dimension zero, it is finite; choose one point of each fibre and take \(R=Y\), \(q=\operatorname{id}\), \(m=1\). This case is universal under every base change.
+
+For the induction step, a definable choice section of \(f\) is continuous on a relatively open set \(U\subset Y\) whose closed complement \(C\) has dimension less than \(\dim Y\). This is precisely the dimension-dropping step in Proposition 9.28. Set \(K_C=f^{-1}(C)\) and
+\begin{equation}
+ E=\overline{s(U)}^{\,K}\cup K_C,\qquad
+ A=E\cap K_C=K_C.
+ \label{equation-34}
+\end{equation}
+The addition of \(K_C\) avoids needing a separate density assertion. The restriction \(E\to Y\) is proper and onto, and is a homeomorphism over \(U\): the graph of the continuous section is closed over the relatively open set \(U\). Thus the square
+\begin{equation}
+ \begin{matrix}
+ A&\longrightarrow&E\\
+ \downarrow&&\downarrow\\
+ C&\longrightarrow&Y
+ \end{matrix}
+ \label{equation-35}
+\end{equation}
+is a pullback and a pushout by Proposition 9.31. The upper arrow is a closed embedding.
+
+If \(C=\varnothing\), simply take \(R=E\), \(q=f|_E\), \(m=1\). Otherwise apply the induction hypothesis to \(K_C\to C\), obtaining
+\[
+ q_C:R_C\to C,\qquad
+ \ell_C:R_C\to J_{m_C}(K_C\to C),\qquad
+ m_C\le\dim C+1.
+\]
+Put \(A'=A\times_CR_C\), and form
+\begin{equation}
+ R=D(E\leftarrow A'\to R_C).
+ \label{equation-36}
+\end{equation}
+All three pieces map to \(Y\), with a common value on each cylinder line; hence they define \(q:R\to Y\). The projection \(A'\to A\) is a homotopy equivalence by the \emph{universal} induction hypothesis. Therefore the map of spans from \eqref{equation-36} to \(E\leftarrow A\to C\) is an objectwise homotopy equivalence. The first mapping-cylinder fact compares their double mapping cylinders, and the second compares the latter with \eqref{equation-35}. It follows that \(q\) is a homotopy equivalence.
+
+Here is the full universality check. Given compact \(T\to Y\), append a subscript \(T\) to each base change. Pullback stability of the two endpoint pushouts identifies \(R\times_YT\), as a definable space, with
+\[
+ D(E_T\leftarrow A'_T\to (R_C)_T).
+\]
+The maps \(A'_T\to A_T\) and \((R_C)_T\to C_T\) are base changes of \(q_C\), so are homotopy equivalences. The map \(A_T\to E_T\) is still a closed embedding, and \eqref{equation-35} remains a pushout with lower-right corner \(T\). The same two finite mapping-cylinder facts therefore show \(R\times_YT\to T\) is a homotopy equivalence. No density or section assertion about \(U_T\) is required.
+
+To define \(\ell\), use the point \(e\in E\subset K\) in the first slot on the \(E\)-piece, and use \(\ell_C(r)\) in the remaining \(m_C\) slots on the \(R_C\)-piece. On a cylinder point \((a,r,t)\), with \(f(a)=q_C(r)\), give the first slot weight \(1-t\), and multiply every weight of \(\ell_C(r)\) by \(t\). These points lie in one common fibre. The formula agrees with the endpoint values, so descends to a continuous definable map \(R\to J_{m_C+1}(f)\) over \(Y\). Since \(m_C+1\le d+1\), this completes the induction.
+
+\textbf{A prescribed section on a closed boundary.}
+Given \(Z\subset Y\) and \(b\) as in \eqref{equation-30}, set \(R_Z=R\times_YZ\). It is closed in \(R\), and \(R_Z\to Z\) is a homotopy equivalence by universality. Form
+\begin{equation}
+ R'=D(R\leftarrow R_Z\to Z).
+ \label{equation-37}
+\end{equation}
+The inclusion \(R\to R'\) is a homotopy equivalence: compare \eqref{equation-37} to the double mapping cylinder \(D(R\leftarrow R_Z\to R_Z)\), which retracts onto \(R\), using the homotopy equivalence \(R_Z\to Z\). Thus \(q':R'\to Y\) is a homotopy equivalence by two-out-of-three. The identical argument after compact base change shows it is universal. The endpoint copy \(Z\subset R'\) is a closed embedding and \(q'|_Z=\operatorname{id}\).
+
+Map \(R\) to the first \(m\) join slots by \(\ell\), and \(Z\) to the last \(a\) slots by \(b\). On \(R_Z\times I\), multiply the first weights by \(1-t\) and the last weights by \(t\). Again all active slots have the same base value, so this defines \(\ell'\) over \(Y\).
+
+When \(Y=P\) and \(Z=\partial P\), choose a definable homotopy inverse \(v:P\to R'\), together with a homotopy \(v q'\simeq\operatorname{id}_{R'}\). Its restriction to the endpoint copy of \(\partial P\) is a homotopy from \(v|_{\partial P}\) to that inclusion. Apply the definable homotopy extension property of \(\partial P\subset P\) to change \(v\) to \(u:P\to R'\) with \(u|_{\partial P}\) exactly the endpoint inclusion. Set \(w=\ell'u\). Then \(w|_{\partial P}=b\), while \(\pi w=q'u\) fixes \(\partial P\). Because \(P\) is convex, the straight homotopy from \(\operatorname{id}_P\) to \(q'u\) remains in \(P\) and fixes \(\partial P\). We do not assert that \(w\) is a strict interior lift of \(\operatorname{id}_P\).
+
+\textbf{The conditional metric assertion.}
+Use maximum norms. Add to \(K\) a positively separated tagged copy of \(\partial P\); map that copy to \(\partial P\) by the identity and assign its original family \(C_p\). Boundedness, positive separation, and the assumed boundary Lipschitz estimate make both the resulting projection \(\phi^+:K^+\to P\) and its pulled-back compact-set family globally Lipschitz. The boundary section into one join slot is affine in \(p\) in the coordinates \eqref{equation-33}.
+
+For any finite \(m\), both the projection and the pulled-back family on \(J_m(\phi^+)\) are Lipschitz in its actual Euclidean coordinates. Here is the estimate. Let \(M_0=\max_{s\in K^+}\|s\|_\infty\). For two join points \(z=(t_i,v_i)\), \(z'=(t_i',v_i')\), put \(\delta=\|z-z'\|_\infty\). If \(\delta<1/(2m)\), choose \(t_i\ge1/m\). Then \(t_i'>0\), and
+\begin{equation}
+ \left\|\frac{v_i}{t_i}-\frac{v_i'}{t_i'}\right\|_\infty
+ \le m(1+M_0)\delta.
+ \label{equation-38}
+\end{equation}
+Evaluate the projection or the compact-set family on this active slot. For \(\delta\ge1/(2m)\), use the bounded diameter of \(P\), respectively a bound for all Hausdorff distances of the family. This proves a global Lipschitz estimate without selecting slots continuously.
+
+The preceding relative construction supplies a continuous definable \(w:P\to J_m(\phi^+)\) with the literal affine boundary value \(b\), for some finite \(m\le k+2\). We now make \(w\) Lipschitz without any subdivision argument. Apply the total-variation coordinate-clock construction of Theorem~\ref{thm-metric-spatial} to the finite-dimensional vector map \((\operatorname{id}_P,w)\). That construction applies to any finite target dimension: its proof uses only a finite maximum formula for variation, uniform o-minimal monotonicity, and the estimate
+\[
+ |\operatorname{Var}(h)-\operatorname{Var}(h')|
+       \le 2N\|h-h'\|_\infty
+\]
+for scalar line functions with at most \(N\) monotonicity intervals. It gives a definable homeomorphism \(\chi:P\to P\) preserving every coordinate face such that \(w\chi\) is globally Lipschitz.
+
+In this application \(\chi\) fixes the boundary pointwise. At each stage, a processed coordinate line contained in a boundary face has \(w=b\), which is affine. Its summed coordinate variation is therefore \(ct\) for a constant \(c\) on that line, and the normalized clock \((t+ct)/(1+c)\) is exactly \(t\). A boundary face which fixes the processed coordinate is fixed because the interval clock fixes its two endpoints. Induction preserves the affine boundary values at every stage. This argument is valid over every real closed field.
+
+Finally put \(g=\pi w\chi\). The join estimates make \(g\) Lipschitz and make \(C_g\) Hausdorff-Lipschitz. Its boundary value is the identity. The convex relative homotopy completes the proof. If the parameter cube has dimension zero the assertion is immediate, and empty spatial families, when separately allowed, have their unique trivial regularization.
+\end{proof}\section{Bounded witnesses for all spatial points}
+A finite collection of moving spatial evaluation points controls every parameter derivative. We first establish the required bound at generic parameters, where the original function need only be smooth on a dense open part of the product.
+\begin{proof}[Proof of Theorem~\ref{thm-metric-resolution}]
+\textbf{Generic bounded parameter gradients.}
+Let \(U\subset M^d\) be open and definable, and let
+\(H:U\times[0,1]^n\to[0,1]^r\) be continuous and definable with the
+uniform spatial bound \eqref{equation-39}. Choose an open dense definable subset
+\(\mathcal D\subset U\times(0,1)^n\) on which all components of \(H\)
+are \(\mathcal C^1\). By dimension of fibres, after removing a closed
+nowhere dense subset of \(U\), each fibre
+\(\mathcal D_t\) is dense in \((0,1)^n\).
+We claim that, after deleting a further closed nowhere dense subset,
+all the sets
+\begin{equation}
+ \left\{\frac{\partial H_j}{\partial t_i}(t,x):
+                   x\in\mathcal D_t\right\}
+ \quad(1\le i\le d,\ 1\le j\le r)
+ \label{equation-41}
+\end{equation}
+are bounded.
+
+Suppose a fixed pair \(i,j\) has unbounded derivatives on the
+fibres over an open parameter box. Hold the other coordinates fixed
+and let \(s=t_i\) run over a bounded interval \(I\) of length
+\(\ell>0\) inside the box. Write \(t(s)\) for this parameter. For
+\(b>0\), definable choice supplies \(\xi(s,b)\in\mathcal D_{t(s)}\)
+with \(|\partial_{t_i}H_j(t(s),\xi(s,b))|>b\).
+Put \(h(s,b)=H_j(t(s),\xi(s,b))\).
+For each \(b\) the functions of \(s\) just chosen are differentiable
+away from a finite set. There the chain rule gives
+\begin{equation}
+ b<|\partial_s h|+nK_0\max_\nu|\partial_s\xi_\nu|.
+ \label{equation-42}
+\end{equation}
+Write \(A=1+nK_0\). Away from that finite set, some derivative of
+\(h,\xi_1,\ldots,\xi_n\) is greater than \(b/A\) or less than
+\(-b/A\). These are finitely many definable families of subsets of
+the line indexed by \(b\). Uniform finiteness gives an ordinary
+integer \(N\ge1\) bounding the total number of their interval
+components for each \(b\). The intervals cover \(I\) up to finitely
+many points, so one has length at least \(\ell/N\). On this
+interval a single coordinate has derivative of constant sign and
+absolute value greater than \(b/A\). Take two interior points
+separated by \(\ell/(2N)\). The definable mean value theorem
+forces a change greater than \(b\ell/(2AN)\), although every
+chosen coordinate takes values in \([0,1]\). Taking
+\(b>2AN/\ell\) is impossible. The bad-parameter set is definable
+and has empty interior, so its closure is nowhere dense. For \(n=0\)
+there is no spatial supremum, and generic \(\mathcal C^1\)
+regularity suffices.
+
+\textbf{A finite norming collection of parameter gradients.}
+On a good open parameter set, define
+\[
+ \mathcal G_t=
+ \{e_1,\ldots,e_d\}
+ \ \cup
+ \{\nabla_tH_j(t,x):x\in\mathcal D_t,\ 1\le j\le r\}.
+\]
+For each \(t\), this is a bounded definable subset of \(M^d\).
+The number
+\[
+ A(t)=\sup\{|\det(g_1,\ldots,g_d)|:g_i\in\mathcal G_t\}
+\]
+is finite and at least \(1\). Definable choice supplies an ordered
+tuple \(g_1(t),\ldots,g_d(t)\in\mathcal G_t\) with
+\begin{equation}
+ |\det(g_1(t),\ldots,g_d(t))|>\tfrac12 A(t).
+ \label{equation-43}
+\end{equation}
+For every \(g\in\mathcal G_t\), Cramer's rule then gives
+\begin{equation}
+ g=\sum_{i=1}^d c_i g_i(t),\qquad |c_i|\le2.
+ \label{equation-44}
+\end{equation}
+Indeed, each numerator determinant replaces one selected vector
+by another member of \(\mathcal G_t\), so is at most \(A(t)\).
+
+Choose witnesses for the selected gradients. After a finite
+parameter refinement, each selected vector is either a fixed
+basis vector \(e_l\), or
+\(\nabla_tH_{j_i}(t,\lambda_i(t))\), where
+\((t,\lambda_i(t))\in\mathcal D\). Off a lower-dimensional
+parameter set the \(\lambda_i\) are \(\mathcal C^1\), and the
+finite labels \(j_i,l\) are fixed. In the second case put
+\(h_i(t)=H_{j_i}(t,\lambda_i(t))\). In the basis-vector case put
+\(\lambda_i(t)=0\) and \(h_i(t)=t_l\).
+For a differentiable parameter curve \(t=t(u)\), these choices
+give the exact formulas
+\begin{equation}
+ \begin{aligned}
+ g_i(t)\cdot\partial_{u_\nu}t
+ &=\partial_{u_\nu}h_i
+   -\nabla_xH_{j_i}(t,\lambda_i(t))
+                  \cdot\partial_{u_\nu}\lambda_i
+      &&\text{for a function witness},\\
+ g_i(t)\cdot\partial_{u_\nu}t
+ &=\partial_{u_\nu}t_l
+      &&\text{for a basis witness}.
+ \end{aligned}
+ \label{equation-45}
+\end{equation}
+Thus it suffices to control the finitely many bounded coordinate
+functions \(t,\lambda_i,h_i\); no bound on the size of the original
+parameter gradients is required.
+
+\textbf{Standard bounds from the finite coordinate clocks.}
+We record the quantitative part of Theorem~\ref{thm-metric-spatial} that is used here.
+If \(q_0:[0,1]^e\to[0,1]^a\) is continuous and definable, there is
+a definable homeomorphism \(\chi\) of the source cube, preserving
+every coordinate face, for which \(q=q_0\chi\) is Lipschitz with
+a standard integer constant \(L_q\). Apply the coordinate clocks
+to \((\operatorname{id},q_0)\). Every component stays in \([0,1]\).
+At a stage with \(N\) monotonicity pieces and \(a+e\) components,
+the total variation is at most \((a+e)N\), so the new coordinate
+bound is at most \(1+(a+e)N\). Previously obtained bounds are
+multiplied by at most \(1+4(a+e)N\), by the variation comparison
+in Theorem~\ref{thm-metric-spatial}. The number of stages and all monotonicity counts are
+ordinary finite integers. Starting from the first coordinate
+bound therefore gives a standard integer bound. This assertion
+does not rely on the field being Archimedean and does not claim
+that a field-valued Lipschitz constant can always be rounded to
+a standard integer.
+
+\textbf{Resolving one parameter stratum.}
+We prove by induction on dimension a slightly stronger statement:
+for every definable \(S\subset P\), finitely many compact cube
+charts have images in \(\overline S\), cover \(S\), have standard
+Lipschitz projection constants, and have pulled \(F\) satisfying
+\eqref{equation-40}. Zero-dimensional sets are finite; constant charts work,
+with spatial bound \(K_0\). The empty set needs no charts.
+
+Decompose a positive-dimensional \(S\) into finitely many
+\(\mathcal C^1\) cells. Lower-dimensional cells are covered by
+induction. A cell of dimension \(d\) has a definable
+\(\mathcal C^1\) parametrization
+\[
+ p:(0,1)^d\longrightarrow S_0
+\]
+which is a diffeomorphism onto that cell. Its image is bounded
+in \([0,1]^k\), although its derivatives need not be bounded.
+Apply the preceding arguments to \(H(t,x)=F(p(t),x)\).
+Remove the lower-dimensional exceptional parameter set and
+refine so all selected witnesses and their finite labels have
+the stated regularity. The images under \(p\) of the removed
+sets have dimension less than \(d\), so induction will cover
+them.
+
+On each remaining open parameter piece \(W\), form the bounded
+graph
+\begin{equation}
+ \Gamma_\Phi=
+ \{(t,p(t),\lambda_1(t),\ldots,\lambda_d(t),
+                    h_1(t),\ldots,h_d(t)):t\in W\}.
+ \label{equation-46}
+\end{equation}
+All its coordinates belong to unit cubes. Triangulate the compact
+closure \(\overline{\Gamma_\Phi}\) compatibly with
+\(\Gamma_\Phi\). Take the closures of all simplices whose relative
+interiors are mapped into \(\Gamma_\Phi\). These finitely many
+closed simplices cover \(\overline{\Gamma_\Phi}\): a compatible
+finite triangulation represents the graph by a union of open
+simplices, and its closure is the union of their closed
+simplices. Parametrize each such closed \(e\)-simplex by a fixed
+PL homeomorphism from \([0,1]^e\), and compose with the definable
+triangulation map. Apply the preceding coordinate-clock
+construction to this finite vector map. The resulting chart
+\[
+ q:[0,1]^e\longrightarrow\overline{\Gamma_\Phi}
+\]
+is Lipschitz with a standard integer constant \(L_q\), has the
+same image as before, and maps its cube interior into
+\(\Gamma_\Phi\). Let \(\phi_q\) be its \(p\)-coordinate.
+Its image lies in \(\overline{S_0}\subset P\), and it is
+\(L_q\)-Lipschitz.
+
+Alternatively one can apply Pila and Wilkie’s finite-dimensional parameterization theorem to the bounded witness graph before taking the closures of the charts \cite[Theorem~2.3, pp.~598--599]{PilaWilkie2006}. The coordinate clocks above also give the direct construction needed here.
+
+\textbf{Controlling the entire pulled spatial family.}
+Set \(\widetilde F(u,x)=F(\phi_q(u),x)\). This is continuous on
+the compact product cube. On the cube interior the coordinate
+relations \eqref{equation-46} hold. The chart \(q\) is \(\mathcal C^1\) on
+a dense open subset. Moreover, for every good \(t\), the spatial
+exceptional fibre \((0,1)^n\setminus\mathcal D_t\) has dimension
+less than \(n\). Thus its pullback under \(u\mapsto t(u)\) has
+dimension less than \(e+n\), by dimension of fibres. On a dense
+open subset of the product cube the chart and the composed
+function are therefore \(\mathcal C^1\), and all formulas
+\eqref{equation-44}--\eqref{equation-45} apply.
+
+Each coordinate derivative of \(q\) is bounded by \(L_q\).
+For a selected function witness, \eqref{equation-45} gives
+\[
+ |g_i(t(u))\cdot\partial_{u_\nu}t|
+       \le L_q(1+nK_0);
+\]
+for a basis witness the bound \(L_q\) suffices. Hence, for every
+scalar component of the pulled family,
+\begin{equation}
+ \left|\frac{\partial\widetilde F_j}{\partial u_\nu}\right|
+ \le 2d L_q(1+nK_0),\qquad
+ \left|\frac{\partial\widetilde F_j}{\partial x_\mu}\right|
+ \le K_0
+ \label{equation-47}
+\end{equation}
+on that dense open subset. This remains valid for a chart
+simplex of dimension \(e<d\); the spatial exceptional-fibre
+bound was imposed for every parameter of \(W\), not merely
+for generic parameters of the ambient \(d\)-space.
+
+For clarity, bounded derivatives on such a dense open set imply
+the required global Lipschitz bound here. A continuous definable
+scalar function on a convex cube, with all coordinate derivatives
+bounded on a dense open subset, is Lipschitz with the sum of
+those bounds. Given an interior segment direction, project the
+lower-dimensional bad set along that direction. Outside a
+lower-dimensional set of parallel offsets, a parallel segment
+meets the bad set in finitely many points, by dimension of
+fibres. Split at those finitely many points, apply the Mean
+Value Theorem on the good open intervals, and use continuity
+at the splitting points. Arbitrarily small such parallel
+translations exist. Pass to the given segment by continuity,
+and then to boundary endpoints by interior approximation.
+Every partition in this argument is finite and definable;
+neither integration nor an ordinary finite mesh is used.
+Applying this argument componentwise to \eqref{equation-47} proves a
+Lipschitz bound
+\[
+ C_q(1+K_0)
+\]
+with a standard integer \(C_q\), for example any standard
+integer at least \(2edL_q(n+1)+n+1\).
+
+This produces the required charts over \(W\), and the
+lower-dimensional induction covers all removed parameter
+sets. All resulting images remain in \(\overline S\).
+For \(S=P\), their union is therefore exactly \(P\).
+Each witness graph has dimension at most \(\dim P\), so every chart simplex has dimension at most \(\dim P\). Pad its source by unused coordinates to \(D=\dim P\), and put the finitely many charts
+on the distinct integer tags \(1,\ldots,J\). Between different
+tags the source distance is at least \(1\), whereas all
+projection and function values lie in unit cubes. The
+within-chart constants thus give global standard constants
+\(C_\phi,C\) as in \eqref{equation-40}. This proves the first assertion.
+
+\textbf{Compact-set families and the relative consequence.}
+For \(C_p\subset[0,1]^n\), define
+\[
+ F(p,x)=\operatorname{dist}_\infty(x,C_p),
+ \qquad x\in[0,1]^n.
+\]
+The distance is a definable minimum, belongs to \([0,1]\), is
+\(1\)-Lipschitz in \(x\), and is jointly continuous by Hausdorff
+continuity of the original family. For nonempty compact
+\(A,B\subset[0,1]^n\),
+\begin{equation}
+ d_H(A,B)=
+ \sup_{x\in[0,1]^n}
+ |\operatorname{dist}_\infty(x,A)
+             -\operatorname{dist}_\infty(x,B)|.
+ \label{equation-48}
+\end{equation}
+The upper inequality is the triangle inequality; the reverse
+inequality is obtained by evaluating at a point of \(A\) or
+\(B\) attaining the directed Hausdorff distance. These
+maxima exist by definable compactness. Applying \eqref{equation-40} with
+\(K_0=1\) and then \eqref{equation-48} gives a compact resolution with
+standard Hausdorff and projection constants.
+
+The initial metric hypothesis of Theorem~\ref{thm-metric-join} is now fulfilled over
+every o-minimal real closed field. Apply its relative
+construction, including the affine tagged boundary section
+and the normalized finite coordinate clocks. This supplies
+the stated \(g\) and its relative convex homotopy. The empty
+parameter set has the unique empty resolution; zero-dimensional
+parameter cubes and separately allowed empty spatial families
+have their immediate trivial versions.
+\end{proof}\begin{proof}[Proof of Theorem~\ref{thm-metric-uniform}]
+The valid inputs form a definable set. Continuity, the spatial Lipschitz bound, closedness and surjectivity all have first-order expressions over ordered fields. For a finite proposed list of graph formulas and ordinary bounds $J,D,C_\phi,C$, let $E(a)$ assert that further coefficients for these formulas exist for which they are graphs of a covering family of maps with precisely the domains and estimates of Theorem~\ref{thm-metric-resolution}. This too is first order: graphs are single-valued and total on each cube, and the two metric inequalities quantify only over field tuples. Range in $P_a$ and coverage of every $p\in P_a$ are expressible in the same language. Fixed parameters in the input can be named or placed in $a$.
+
+In every model each valid $a$ satisfies some such $E$, because the pointwise theorem uses finitely many definable maps with finitely many field parameters. Add a constant for $a$, the input condition, and the negations of all candidate $E$ to the fixed theory. A model would contradict that theorem. First-order compactness therefore gives a finite list of candidates which covers every valid input in every model. Take maxima of the constants and dimensions. Unused coordinates pad a cube and repeating a chart pads the list of nonempty images. Across separate integer tags the images lie in unit boxes and the tag distance is at least one. Partition the coefficient space by the first valid candidate and use definable choice for its extra coefficients. The union of the resulting finitely many graphs is one definable family over the coefficient space; its continuity assertion is slicewise. For compact sets use their distance functions as in \eqref{equation-48}. This argument gives no effective bound uniform over unprescribed formulas or theories.\end{proof}
+
+\section{Polyhedral pairs and increasing parameters}
+We impose the relative condition one cell at a time. The section ends by selecting increasing paths when the parameter space is an interval.
+\begin{proof}[Proof of the polyhedral assertion of Theorem~\ref{thm-metric-poly}]
+Use the cubical realization $Q$ in \eqref{equation-8} of a finite triangulation of $(X,A)$. The conjugating map and its inverse are finite PL and Lipschitz: extend each coordinate linearly to a finite triangulation of an enclosing box, extending the given triangulation after subdivision. A subdivision of the domain cells may be used for this extension. A bound on each affine linear part bounds the whole extension by splitting a segment at the finitely many simplices. The image of $A$ is a cubical subcomplex. We henceforth work on $Q$.
+
+Leave each cell of $A$ and every vertex fixed. Inductively construct a map taking every other cell into itself, with the map and its pulled-back family Lipschitz on each cell. On the boundary of a cell the map and the family are Lipschitz for its ambient metric. Indeed in a standard $j$-cube with $j\ge2$, two boundary points in different, nonopposite facets can be joined by two facet segments, each of length at most their maximum-norm separation, by first setting the coordinate fixed on the second facet. For opposite facets, a third facet supplies three segments, each of length at most the separation. Points on a common facet require only one. The endpoints of a one-cell have positive separation.
+
+On a cell identified affinely with $[-1,1]^j$, extend its previously constructed boundary map $a$ by $E(0)=0$, $E(x)=r\,a(x/r)$ for $r=\|x\|_\infty>0$. If $r\ge s=\|y\|_\infty>0$, then $s\|x/r-y/s\|_\infty\le 2\|x-y\|_\infty$. This gives $\operatorname{Lip}(E)\le1+2\operatorname{Lip}(a)$ and also handles $y=0$. Apply the relative cube conclusion of Theorem~\ref{thm-metric-resolution} to $x\mapsto C_{E(x)}$. If $h$ is its boundary-fixed selfmap, take $E h$ on this cell. It agrees with the boundary construction and has both Lipschitz properties. The induction terminates after finitely many cells.
+
+For the global bound, two coordinate faces with compatible endpoint requirements meet in a face. Given $p,q$ in the two faces, choose $z$ in their common face by applying all its fixed-coordinate requirements and taking $p$ in the remaining coordinates. Both $\|p-z\|_\infty$ and $\|q-z\|_\infty$ are at most $\|p-q\|_\infty$. Incompatible requirements force $\|p-q\|_\infty=1$, and the target diameters are bounded. Taking maxima over the finite cells gives global bounds. Since $p$ and $g(p)$ lie in the same convex cell, straight interpolation defines a global definable homotopy relative to $A$. This proves the polyhedral assertion, including a based polyhedral sphere after inserting its basepoint as a vertex. For a definable homeomorphism family on a compact spatial set, taking graphs gives the assertion for graphs. The total homeomorphism and its jointly continuous inverse can both be precomposed with the same parameter homotopy; they still define inverse families.
+\end{proof}
+\begin{corollary}[An increasing definable clock]
+\label{cor-metric-clock}
+Let $M$ be an o-minimal expansion of a real closed field, let
+$Z\subset M^n$ be closed, bounded and definable, and let
+$F:[0,1]\times Z\to M$ be continuous and definable.  Suppose
+\[
+ |F(t,z)-F(t,z')|\le L\|z-z'\|_2
+ \qquad(t\in[0,1],\ z,z'\in Z)
+\]
+for some $L\in M_{\ge0}$.  For every finite set $E\subset[0,1]$
+there is an increasing definable Lipschitz homeomorphism
+$h:[0,1]\to[0,1]$, fixing $E$, and $K\in M_{\ge0}$ such that
+\[
+ |F(h(s),z)-F(h(s'),z')|
+ \le K|s-s'|+L\|z-z'\|_2.
+\]
+If $(A_t)_{t\in[0,1]}$ is a Hausdorff-continuous definable family
+of nonempty closed bounded sets contained in one bounded box, such
+an $h$ also satisfies
+\[
+ d_H(A_{h(s)},A_{h(s')})\le K|s-s'|.
+\]
+The constants $L,K$ may be arbitrary elements of $M$.
+\end{corollary}
+
+\begin{proof}
+We first extract an increasing clock from the finite cube resolution.
+Suppose $\phi:K\to[0,1]$ is a continuous definable surjection from
+a finite disjoint union of closed cubes, and that a metric-valued
+family $G_t$ has a Lipschitz pullback $G_\phi$.  In each cube on
+which $\phi$ is nonconstant, choose a point of minimum and a point
+of maximum, and join them by an affine segment $\alpha:[0,1]\to K$.
+The continuous definable function $\phi\alpha$ has image the full
+interval between that cube's minimum and maximum.  Partition its
+domain into finitely many closed intervals on each of which it is
+constant or strictly monotone.
+
+The nondegenerate image intervals of these monotone pieces cover
+$[0,1]$.  Indeed, their union is closed.  Every value omitted from
+the union belongs to the finite set consisting of constant-piece
+values and images of constant cubes.  A nonempty relatively open
+subset of $[0,1]$ cannot be a finite set, so nothing is omitted.
+This argument includes zero-dimensional cubes.
+
+Partition $[0,1]$ at all endpoints of these image intervals and all
+points of $E\cup\{0,1\}$.  Each successive interval $[a_i,a_{i+1}]$
+lies in the image of one strict monotonicity piece: take an image
+interval containing its midpoint, and use the fact that every
+endpoint of every image interval is a partition point.  Let
+$u_i,v_i$ be the preimages of $a_i,a_{i+1}$ in that piece, and put
+\[
+ h(s)=\phi\alpha_i\left(
+ u_i+\frac{v_i-u_i}{a_{i+1}-a_i}(s-a_i)\right)
+ \qquad(a_i\le s\le a_{i+1}).
+\]
+If the piece is decreasing, then $u_i>v_i$, so the displayed
+composition still increases.  Its endpoint values are $a_i$ and
+$a_{i+1}$.  The formulas therefore join to a continuous strictly
+increasing definable bijection of $[0,1]$, hence a homeomorphism,
+fixing every partition point.
+
+The argument of $\phi$ on each such interval is an affine path in
+one cube with a finite field-valued Lipschitz constant.  The
+Lipschitz bound for $G_\phi$ gives a bound for $G_h$ on that interval.
+Take the maximum of the finitely many bounds.  For parameters in
+different intervals, split the interval between them at the
+partition points and apply the triangle inequality.  The lengths
+of the pieces add to the original parameter distance, so this
+maximum is a global bound.  The same reasoning shows that $h$ is
+Lipschitz whenever $\phi$ is Lipschitz.  Only finite monotonicity,
+definable extrema and the definable intermediate value theorem
+have been used; all are valid over $M$.
+
+If $Z$ is empty, the function assertion is vacuous and $h$ may be
+the identity.  Otherwise place $Z$ in a closed bounded coordinate
+box $Q$, and extend the function to this box by
+\[
+ \widetilde F(t,x)=
+ \min_{z\in Z}\bigl(F(t,z)+L\|x-z\|_2\bigr).
+\]
+Definable compactness gives the minimum.  The given spatial
+inequality proves equality with $F$ on $Z$, and the triangle
+inequality gives the same spatial constant $L$ on $Q$.  Moreover,
+\[
+ |\widetilde F(t,x)-\widetilde F(t',x')|
+ \le \sup_{z\in Z}|F(t,z)-F(t',z)|+L\|x-x'\|_2.
+\]
+Definable uniform continuity on the closed bounded domain proves
+joint continuity.  Normalize the box and the bounded range by
+affine changes of coordinates and apply Theorem~\ref{thm-metric-resolution}.
+Norm equivalence changes only the bound used for that theorem.
+It gives a finite cube resolution for which the pullback is
+jointly Lipschitz.
+
+Apply the preceding clock construction to $G_t=F(t,-)$ with the
+supremum metric.  The resulting parameter estimate is uniform
+in $z$.  Combining it with the original spatial estimate gives
+the asserted inequality with the original coefficient $L$.
+For the compact-set assertion, apply the Hausdorff consequence of
+Theorem~\ref{thm-metric-resolution} and the same construction with $G_t=A_t$.
+No point matching between different compact sets is required.
+The Hausdorff assertion proves the interval clause of Theorem~\ref{thm-metric-poly}.
+\end{proof}
+
+For an explicit example with a fixed intermediate time, let
+$F(t,z)=\sqrt t+Lz$ on $[0,1]^2$ and require $h(1/2)=1/2$.
+Writing $a=1/\sqrt2$, the clock
+\[
+ h(s)=
+ \begin{cases}
+  2s^2,&0\le s\le1/2,\\
+  \bigl(a+2(1-a)(s-1/2)\bigr)^2,&1/2\le s\le1
+ \end{cases}
+\]
+is increasing and fixes $0,1/2,1$.  The function $\sqrt{h(s)}$
+is affine on each half, with slopes $\sqrt2$ and $2-\sqrt2$.
+Thus the parameter constant may be taken to be $\sqrt2$, while
+the spatial constant stays $L$.
+
+\section{A punctured parameter square}
+We now construct the moving tent and use the winding number of a small parameter circle to rule out a homeomorphic change of variables.
+\begin{proof}[Proof of Theorem~\ref{thm-metric-tent}]
+\textbf{The tent and the homeomorphisms.}
+For $p\ne0$ define
+\begin{equation}
+ r=\|p\|_\infty,\qquad \theta=p/r\in C,\qquad
+ a=r(1-r),\qquad
+ f_p(z)=\max\{0,a-\|z-\theta\|_\infty\}\quad(z\in C),
+ \label{equation-11}
+\end{equation}
+and put $f_0=0$. These are rational semialgebraic formulas, using
+division only on $r>0$. The identity
+\begin{equation}
+           \frac14-r(1-r)=(r-\tfrac12)^2
+ \label{equation-12}
+\end{equation}
+shows $0\le f_p\le a\le1/4$. The bound by $a$ proves continuity
+at $p=0$ and at $\partial P$, where $a=0$. Elsewhere continuity
+follows directly from the formula. Every spatial slice $f_p$ is
+$1$-Lipschitz in the maximum norm and hence also in the Euclidean
+norm of the ambient plane.
+
+Write $b=(z_1,\ldots,z_d)\in B$, and set
+\begin{equation}
+ \eta(y)=\max\{0,1-2|y|\},\qquad \varepsilon=\tfrac14,\qquad
+ U_p(b,y)=\bigl(b,y+\varepsilon f_p(z_1)\eta(y)\bigr).
+ \label{equation-13}
+\end{equation}
+For fixed $b,p$, put $c=\varepsilon f_p(z_1)$, so
+$0\le c\le1/16$. The last-coordinate map is
+\begin{equation}
+ T_c(y)=
+ \begin{cases}
+ y,&-1\le y\le-\tfrac12,\\
+ (1+2c)y+c,&-\tfrac12\le y\le0,\\
+ (1-2c)y+c,&0\le y\le\tfrac12,\\
+ y,&\tfrac12\le y\le1.
+ \end{cases}
+ \label{equation-14}
+\end{equation}
+The common join values are $-1/2,c,1/2$, and all slopes belong to
+$[7/8,9/8]$. Therefore $T_c$ is an increasing homeomorphism.
+Its inverse is the identity outside $[-1/2,1/2]$, and on the
+two remaining intervals it is
+\begin{equation}
+ T_c^{-1}(Y)=
+ \begin{cases}
+ (Y-c)/(1+2c),&-\tfrac12\le Y\le c,\\
+ (Y-c)/(1-2c),&c\le Y\le\tfrac12.
+ \end{cases}
+ \label{equation-15}
+\end{equation}
+Positive denominators and the matching join values show that
+this inverse is jointly continuous and semialgebraic. Thus
+\eqref{equation-13} is a genuine joint family of homeomorphisms.
+
+We give uniform spatial estimates, independent of $d$.
+For two input points let $D=\|b-b'\|_2$ and $E=|y-y'|$.
+The last-coordinate difference is at most
+$D/4+9E/8$. Consequently
+\begin{equation}
+ \|U_p(b,y)-U_p(b',y')\|_2
+ \le \tfrac54D+\tfrac98E
+ \le\tfrac{5\sqrt2}{4}\sqrt{D^2+E^2}<2\sqrt{D^2+E^2}.
+ \label{equation-16}
+\end{equation}
+For the inverse, monotonicity with slope at least $7/8$ gives
+\[
+ |y-y'|\le\tfrac87|Y-Y'|+\tfrac27\|b-b'\|_2.
+\]
+The inverse Euclidean Lipschitz constant is therefore at most
+$9\sqrt2/7<2$. The strict inequalities follow from
+$25/8<4$ and $162/49<4$.
+
+\textbf{The local angular lower bound.}
+Let $p,q$ be nonzero interior parameters. Write their amplitudes as
+$a,a'$ and their directions as $\theta,\theta'$. If
+\[
+             \delta=\|\theta-\theta'\|_\infty
+                            \le\min\{a,a'\},
+\]
+evaluation of the two tents at $\theta$ and $\theta'$ gives
+\begin{equation}
+ \|f_p-f_q\|_\infty
+       \ge\max\{|a-a'+\delta|,\ |a-a'-\delta|\}
+       =|a-a'|+\delta\ge\delta.
+ \label{equation-17}
+\end{equation}
+The condition on $\delta$ ensures that both subtracted tent values
+are on their nonzero affine branches. The equality is the elementary
+two-sign identity for real numbers and $\delta\ge0$.
+
+For maps of $X$ define
+$d_\infty(V,W)=\sup_{x\in X}\|V(x)-W(x)\|_2$.
+Since $\eta(0)=1$ and every $z_1\in C$ occurs in $B$, we have
+the exact equality
+\begin{equation}
+           d_\infty(U_p,U_q)
+                     =\varepsilon\|f_p-f_q\|_\infty.
+ \label{equation-18}
+\end{equation}
+Write $d_H$ for the Euclidean Hausdorff distance between their
+compact graphs in $X\times X$. Matching the same input point gives
+$d_H(\Gamma U_p,\Gamma U_q)\le d_\infty(U_p,U_q)$.
+In the other direction, for any $x$ choose a closest point
+$(x',U_q(x'))$ in the other graph. The spatial Lipschitz bound $2$
+gives
+\begin{equation}
+ \begin{split}
+ \|U_p(x)-U_q(x)\|_2
+ &\le\|U_p(x)-U_q(x')\|_2+
+                         2\|x'-x\|_2\\
+ &\le3d_H(\Gamma U_p,\Gamma U_q).
+ \end{split}
+ \label{equation-19}
+\end{equation}
+Thus \eqref{equation-17}--\eqref{equation-19} imply
+\begin{equation}
+ \|\theta-\theta'\|_\infty
+       \le12d_H(\Gamma U_p,\Gamma U_q)
+ \quad\text{if }\|\theta-\theta'\|_\infty\le\min\{a,a'\}.
+ \label{equation-20}
+\end{equation}
+The graph metric and the forward supremum metric have been kept
+distinct; \eqref{equation-19} uses the uniform spatial bound.
+
+\textbf{An arbitrary parameter homeomorphism cannot repair the metric.}
+Suppose, towards a contradiction, that
+$p\mapsto\Gamma U_{h(p)}$ is $L$-Lipschitz for a homeomorphism
+$h:P\to P$. Put $q=h^{-1}(0)$. A homeomorphism of the closed square
+preserves its boundary: invariance of domain applied to the
+restrictions of $h$ and $h^{-1}$ to interiors proves that both
+send interior points to interior points. Thus $q\in\operatorname{int}P$.
+
+Choose $\rho>0$ so that
+\begin{equation}
+ Q_\rho=q+[-\rho,\rho]^2\subset\operatorname{int}P,\qquad
+                    \rho<\frac{1}{100(1+L)}.
+ \label{equation-21}
+\end{equation}
+On the boundary loop of this small square define
+$\alpha(v)=\theta(h(v))$. The image $h(\partial Q_\rho)$ avoids both $0$ and
+$\partial P$. Therefore the continuous amplitude on that loop
+has a positive minimum $\nu$. Uniform continuity of $\alpha$
+allows every boundary arc to be partitioned into finitely many
+successive pieces whose angular endpoint distance is at most
+$\nu$. Retain the four corners in such a partition.
+For every successive pair \eqref{equation-20} applies, and the hypothesized
+Hausdorff estimate bounds its angular distance by
+$12L$ times the Euclidean distance between the domain points.
+Summing along an arc, whose length is at most the square perimeter
+$8\rho$, gives
+\begin{equation}
+                   \operatorname{diam}_\infty\alpha(\partial Q_\rho)
+                                      \le96L\rho.
+ \label{equation-22}
+\end{equation}
+No regularity of $h$ and no length theorem for its image is used:
+only finite subdivision of the original square loop is involved.
+
+On the other hand this angular image is all of $C$.
+Indeed $K=h(Q_\rho)$ is compact and contains $0$ in its interior,
+and $\partial K=h(\partial Q_\rho)$. For each $u\in C$, the ray
+$\{tu:t\ge0\}$ has a last point $t_*u$ in $K$; here $t_*>0$.
+The last point belongs to $\partial K$, and its maximum-norm
+direction is $u$. This proves $\alpha(\partial Q_\rho)=C$.
+Its maximum-norm diameter is $2$, contradicting
+\begin{equation}
+      2\le96L\rho<
+             \frac{96L}{100(1+L)}<\frac{24}{25}<2.
+ \label{equation-23}
+\end{equation}
+For $L=0$ the contradiction is already immediate from \eqref{equation-22}.
+This proves the assertion for every TOP parameter homeomorphism.
+
+\textbf{Exact factorization would give the forbidden graph bound.}
+Suppose $U_{h(p)}=s_pr_p^{-1}$, with forward parameter bounds
+$L_r,L_s$ for two families of homeomorphisms. Its graph is
+\[
+      \Gamma U_{h(p)}
+            =\{(r_p(x),s_p(x)):x\in X\}.
+\]
+Match the same $x$ at two parameter values, in both directions.
+This gives
+\begin{equation}
+ d_H(\Gamma U_{h(p)},\Gamma U_{h(q)})
+                 \le\sqrt{L_r^2+L_s^2}\,\|p-q\|_2,
+ \label{equation-24}
+\end{equation}
+which has just been excluded. The reasoning does not use
+definability or any marking conditions on the factors.
+
+\textbf{The family nevertheless has an explicit relative nullhomotopy.}
+For $0\le\lambda\le1$ replace $\varepsilon$ in \eqref{equation-13} by
+$(1-\lambda)\varepsilon$. The same four slopes still lie in
+$[7/8,9/8]$. This is a semialgebraic homotopy through
+homeomorphisms from $U$ to the identity, fixed at $p=0$,
+on all of $\partial P$, and on the spatial outer collars.
+Rescaling $[-1,1]$ affinely to $I$ makes it a based
+family fixing the bottom end pointwise.
+
+\textbf{A noninjective radial clock gives a Lipschitz representative.}
+Fix $0<r_0<1$, for example $r_0=1/2$. Define
+\begin{equation}
+ R(r)=\max\{0,(r-r_0)/(1-r_0)\},\qquad
+ g(p)=
+ \begin{cases}
+ 0,&\|p\|_\infty\le r_0,\\
+ R(\|p\|_\infty)\,p/\|p\|_\infty,
+                         &\|p\|_\infty\ge r_0 .
+ \end{cases}
+ \label{equation-25}
+\end{equation}
+The two formulas agree at the interface. This is a continuous
+semialgebraic map, collapses the central square to $0$, and fixes
+$\partial P$ and $0$.
+
+Here is a uniform estimate that also verifies its Lipschitz property.
+For parameters of radii at least $r_0$, put
+$\Delta=\|p-q\|_\infty$. Then
+\begin{equation}
+ |R(r)-R(r')|\le\Delta/(1-r_0),\qquad
+       \|\theta(p)-\theta(q)\|_\infty\le2\Delta/r_0.
+ \label{equation-26}
+\end{equation}
+The second inequality follows by subtracting $p/r-q/r'$ and
+using $|r-r'|\le\Delta$. Since $0\le R\le1$, these inequalities
+make $g$ Lipschitz with constant
+$K_0=(1-r_0)^{-1}+2/r_0$ in the maximum norm.
+If one radius is below $r_0$, its image is zero and
+$R(r)\le|r-r'|/(1-r_0)$ gives the same bound.
+
+The amplitude function $a(u)=u(1-u)$ is $1$-Lipschitz on $I$,
+since $|a(u)-a(v)|=|u-v|\,|1-u-v|\le|u-v|$.
+Directions in the noncollapsed region are unchanged by $g$.
+The tent formula therefore gives
+\begin{equation}
+             \|f_{g(p)}-f_{g(q)}\|_\infty
+                                     \le K_0\|p-q\|_\infty.
+ \label{equation-27}
+\end{equation}
+For a pair straddling the collapsed region use
+$0\le f_{g(p)}\le R(r)\le
+ \|p-q\|_\infty/(1-r_0)$; inside it both functions vanish.
+Combining with \eqref{equation-18}, the forward parameter bound of
+$U\circ g$ is $\varepsilon K_0$.
+For $r_0=1/2$ this is $3/2$, also a valid Euclidean
+parameter bound. The homotopy
+$g_t(p)=(1-t)p+tg(p)$ stays in $P$, fixes $\partial P$ and $0$,
+and yields the required based homotopy $U\circ g_t$.
+For every $t<1$ this parameter map is itself a homeomorphism:
+its radial function $(1-t)r+tR(r)$ is strictly increasing from
+$0$ to $1$. Only the final map collapses the central square.
+The factors $\operatorname{id}$ and $U\circ g$ now satisfy
+the forward parameter condition. Thus this example separates
+homeomorphic exact reparameterization from the permitted homotopy
+regularization.
+
+\textbf{Relation to round circles.}
+For a round-circle model use the maps
+\begin{equation}
+ R_1:S^1\to C,\quad R_1(z)=z/\|z\|_\infty,\qquad
+ R_1^{-1}(u)=u/\|u\|_2
+ \label{equation-28}
+\end{equation}
+are mutually inverse semialgebraic bi-Lipschitz homeomorphisms.
+Their constants can be bounded by $\sqrt2+2<4$ and $2$,
+respectively, using denominators $\|z\|_\infty\ge1/\sqrt2$
+and $\|u\|_2\ge1$. Their finite products, times the interval
+identity, remain bi-Lipschitz. For any such spatial conjugacy $J$,
+\[
+        \Gamma(JVJ^{-1})=(J\times J)(\Gamma V).
+\]
+Both Lipschitz constants compare the two graph Hausdorff metrics,
+so the impossibility of a parameter homeomorphism is preserved.
+No equality between a Euclidean-distance tent and the conjugate
+of the maximum-norm tent is asserted.
+\end{proof}\begin{proof}[Proof of Proposition~\ref{prop-metric-power}]
+Write $d=\|p-q\|_\infty$, $R=\max(\|p\|_\infty,\|q\|_\infty)$. A constant multiple of the forward supremum distance bounds graph distance above and below by \eqref{equation-18}--\eqref{equation-19}. Thus we may work with the supremum distance between tents. For $d\ge R/2$ this distance is at most $R^m$, since both heights are at most $R^m$. Otherwise both radii are comparable to $R$ and both directions are defined. Their difference is at most $2d/R$ by subtracting the normalized vectors with denominator $R$ first. The difference of the amplitudes $r^m(1-r^m)$ is at most $m d$ by the mean value theorem. The positive part and distance functions are $1$-Lipschitz, so the uniform difference is at most $md+2d/R$ as well as at most $R^m$. For $d\le1$, split at $R=d^{1/(m+1)}$. The smaller $R$ uses the height estimate and the larger uses the directional estimate, giving $O_m(d^{m/(m+1)})$. Diameter bounds handle $d\ge1$.
+
+For necessity let $R$ tend to zero and put $w=R^m(1-R^m)$. At equal radius $R$, take directions $(1,0)$ and $(1,w)$. The two parameters have distance $Rw$. The two powers give tents of height $w$ centred a distance $w$ apart, so their values at the first centre differ by $w$. By \eqref{equation-18}--\eqref{equation-19} graph distance is at least $w/12$. For $\beta>m/(m+1)$, the quotient $w/(Rw)^\beta$ tends to infinity. This excludes the larger exponent.\end{proof}
+
+\section{Fixed formula families of homeomorphisms}
+We describe the local topology of a finite definable family of
+homeomorphisms and the separate limitation of finite PL approximation.
+
+Let $R$ be a real closed field with a fixed o-minimal expansion,
+and let $K\subseteq R^n$ be closed, bounded, and definable.
+Fix finitely many formulas for graphs of maps $K\to K$, with
+finite parameter tuples.  Retain the parameters whose graphs are
+homeomorphisms satisfying a prescribed finite list of definable
+marked-set or boundary conditions.  Identify parameters that define
+the same whole map, also across different formulas, and write
+$\mathcal H$ for the resulting definable quotient.  No closure under
+composition or inversion within the chosen formats is assumed.
+For nonempty $K$, give it the metric
+\begin{equation}\label{eq:finite-format-uniform-metric}
+ d(h,g)=\max_{x\in K}\|h(x)-g(x)\|
+          +\max_{x\in K}\|h^{-1}(x)-g^{-1}(x)\|.
+\end{equation}
+All topologies and inequalities here are over $R$, including when
+$R$ is non-Archimedean.  The following application uses Walsberg's
+affineness theorem for definable metric spaces
+\cite[Theorem~7.1, p.~16]{Walsberg2015}.
+
+\begin{theorem}\label{thm-metric-formats}
+The metric space $(\mathcal H,d)$ is definably homeomorphic to a
+definable subset of some $R^N$ with its Euclidean topology.
+For every $h_0\in\mathcal H$ and every $\epsilon>0$, there are a
+definable $d$-open neighborhood $U$ of $h_0$, a $\delta>0$, and a
+definable continuous contraction $C:U\times I\to U$ satisfying
+\[
+ B_d(h_0,\delta)\subseteq U\subseteq B_d(h_0,\epsilon),\qquad
+ C(h,0)=h,\quad C(h,1)=h_0,\quad C(h_0,s)=h_0.
+\]
+Both $(h,s,x)\mapsto C(h,s)(x)$ and
+$(h,s,x)\mapsto C(h,s)^{-1}(x)$ are jointly definable and continuous.
+Thus the contraction consists of actual homeomorphisms in the same
+finite family of formats satisfying the prescribed marks.  If $K$
+is empty, the quotient is empty or a singleton and the assertion is
+interpreted accordingly.
+\end{theorem}
+
+\begin{proof}
+Admissibility of a parameter tuple is definable: graph uniqueness,
+bijectivity, continuity, inverse continuity, and the finite marked
+requirements are first-order conditions.  A finite label combines
+the different formats into a single definable parameter space.
+Equality of their whole graphs is a definable equivalence relation.
+Elimination of imaginaries for o-minimal expansions of fields
+realizes its quotient as a definable set; this is also the quotient
+convention in \cite[p.~1]{Walsberg2015}.  Evaluation and inverse
+evaluation are definable on that quotient.  Definable compactness
+of $K$ gives the two maxima in
+\eqref{eq:finite-format-uniform-metric}; their sum is a definable
+metric.
+
+We verify the hypothesis of Walsberg's theorem over the given
+field: every definable $d$-discrete subset is finite.  Suppose
+instead that $D\subseteq\mathcal H$ is an infinite definable
+$d$-discrete subset.  Apply definable Hardt triviality to the
+family of its compact graphs and refine the parameter partition
+into cells \cite[Theorem~5.22, pp.~62--63]{Coste1999}.  One cell
+$A\subseteq D$ has positive dimension, and over it there is a
+definable graph trivialization
+\[
+ \theta:A\times G\longrightarrow
+ \{(a,x,h_a(x)):a\in A,\ x\in K\},
+\]
+where $G$ is one closed bounded graph fibre.  Projection after
+$\theta$ to $(a,x)$ is a continuous definable bijection
+$A\times G\to A\times K$.
+
+This bijection is locally a homeomorphism on the parameter cell.
+Indeed, a cell is locally closed, and each of its points has a
+closed bounded definable neighborhood $L$ within the cell
+\cite[Proposition~3.7 and Exercise~3.8, pp.~27--28]{Coste1999}.
+On $L\times G$ the projection is a continuous definable bijection
+between closed bounded definable sets, so its inverse is continuous.
+One can check this without ordinary compactness: the image of
+every closed definable subset is closed by definable compactness,
+which proves inverse continuity on definable basic neighborhoods.
+Projection to $(a,y)$ gives the same conclusion for the inverse
+graphs.  Consequently both $(a,x)\mapsto h_a(x)$ and
+$(a,y)\mapsto h_a^{-1}(y)$ are jointly continuous on $A\times K$.
+
+On each $L\times K$ these maps are uniformly continuous, by
+definable compactness.  For example, for a continuous definable
+map on a closed bounded set, the pairs of points whose images
+differ by at least $\epsilon$ form a closed bounded set disjoint
+from the diagonal.  If nonempty, the distance of its points from
+the diagonal has a positive minimum.  This supplies a uniform
+modulus at $\epsilon$; the empty case is immediate.  Applied to
+the two evaluation maps, it shows that
+$a\mapsto h_a$ is continuous from the Euclidean cell $A$ to
+$(\mathcal H,d)$.  A sufficiently small $d$-ball about any $a\in A$
+meets $D$ only in $a$.  Its inverse image would make $\{a\}$ open
+in the positive-dimensional cell, which is impossible.  This
+contradiction proves definable separability in the exact sense
+used by Walsberg.  Theorem~7.1 therefore gives a definable
+homeomorphism $\varphi:(\mathcal H,d)\to X\subseteq R^N$.
+No ordinary separability or Archimedean hypothesis has been used.
+
+We spell out the strong local contraction, including the possibility
+that $X$ is not locally closed.  Replace the ambient Euclidean
+space by a bounded definably homeomorphic copy if necessary.
+Put $x_0=\varphi(h_0)$ and
+$V=\varphi(B_d(h_0,\epsilon))$.  Triangulate the closed bounded
+set $\overline X$ compatibly with $X$, $V$, and $\{x_0\}$
+\cite[Theorem~4.4, pp.~42--44]{Coste1999}.  The inverse image of
+$x_0$ is a vertex $v$.  In the triangulation, intersect the open
+star of $v$ with the inverse image of $X$.  This is an open
+neighborhood of $v$ in that inverse image.  It is contained in the
+inverse image of $V$: otherwise a compatible open simplex lying
+in $X\setminus V$ would have $v$ as a face, contrary to the
+relative openness of $V$ at $x_0$.
+
+Straight contraction to $v$ preserves this neighborhood.  For a
+point in an open simplex containing $v$ as a face, its segment to
+$v$ remains in that open simplex until the endpoint.  Thus no
+missing faces of $X$ are introduced.  Transport the contraction
+back through the triangulation and $\varphi$.  This gives $C$ and
+$U$ with the stated endpoint identities and with $U$ invariant
+throughout the contraction.  As $U$ is $d$-open at $h_0$, it contains
+a ball of some positive radius $\delta$.
+
+Finally, evaluation is continuous for the metric topology directly:
+at $(g,y)$,
+\[
+ \|h(x)-g(y)\|
+ \leq\max_{z\in K}\|h(z)-g(z)\|+\|g(x)-g(y)\|.
+\]
+The first term is controlled by $d(h,g)$ and the second by
+continuity of $g$.  Applying the same argument to inverses proves
+joint inverse evaluation.  Composition with $C$ proves both
+family assertions.  No continuous choice of coefficient tuples
+is needed.
+\end{proof}
+
+\begin{proposition}\label{prop-metric-approximation}
+If $p:[0,1]\to R$ is continuous and affine on at most $m$ intervals,
+where $m\geq1$ is an ordinary finite integer, then
+\begin{equation}\label{eq:finite-piece-quadratic-lower-bound}
+ \max_{x\in[0,1]}|x^2-p(x)|\geq\frac{1}{8m^2}.
+\end{equation}
+The coefficients and breakpoints may be arbitrary elements of $R$.
+Hence no finite PL map approximates $x\mapsto x^2$ to a positive
+infinitesimal uniform tolerance over a non-Archimedean real closed
+field.  Nevertheless $x\mapsto x^2$ is semialgebraically isotopic
+to the identity relative to the endpoints.
+\end{proposition}
+
+\begin{proof}
+One affine interval $[a,b]$ has length at least $1/m$.  Put
+$c=(a+b)/2$ and $e(x)=x^2-p(x)$.  Affineness gives
+\[
+ e(a)+e(b)-2e(c)=\frac{(b-a)^2}{2}.
+\]
+If $E$ is the uniform error, the left-hand side has absolute value
+at most $4E$.  Thus $E\geq(b-a)^2/8\geq1/(8m^2)$.
+The argument is ordered-field arithmetic, so allowing nonstandard
+coefficients or breakpoints does not change it.  A positive
+infinitesimal is smaller than each of these positive rational bounds
+as $m$ ranges over ordinary finite integers.
+
+The semialgebraic family
+\[
+ H_s(x)=(1-s)x^2+sx,\qquad 0\leq s\leq1,
+\]
+fixes both endpoints.  If $x<y$ in $[0,1]$, then
+\[
+ H_s(y)-H_s(x)=(y-x)\bigl((1-s)(x+y)+s\bigr)>0.
+\]
+Each slice is therefore an increasing semialgebraic homeomorphism
+of the interval.  The total map $(x,s)\mapsto(H_s(x),s)$ is a
+continuous definable bijection of the closed bounded square, so
+definable compactness makes its inverse continuous.  It is the
+required genuine semialgebraic isotopy.
+\end{proof}
+
+The contraction neighborhood depends on the finite formula family.
+No contraction on the union of all formats is asserted.  The
+infinitesimal approximation obstruction concerns finite PL
+approximation and does not contradict the displayed isotopy or
+establish a failure of a higher concordance comparison.
+Baro and Otero proved elementary-extension invariance for the o-minimal homotopy groups of a definable set \cite[\S4, elementary-extension corollary]{BO}. A full homeomorphism group permits every finite formula, so a family and its filling can belong to different definable sets. The following argument keeps track of the formulas for these two stages separately.
+\begin{corollary}\label{cor-metric-field}Let $M\preccurlyeq N$ be an elementary extension in the same o-minimal language of real closed fields. For a compact definable set $Z$ over $M$ fix finitely many definable subsets, each marked either setwise or pointwise. Write $G_M$ for the simplicial group whose $q$-simplices are definable homeomorphisms of $Z\times\Delta^q_M$ over the standard simplex preserving the marks fibrewise, with face and degeneracy maps given by affine pullback. Define $G_N$ by extending the data and allowing all parameters in $N$. Coefficient extension $G_M\to G_N$ is a weak equivalence, including for the subgroup specified by the markings. If the language is countable, $G_M$ has a countable simplicial group as a weak model.\end{corollary}
+\begin{proof}
+A graph formula for a simplex defines a simplex after extension: functionality, bijectivity, total continuity in both directions, parameter preservation, face prescriptions and the marks are first-order requirements. Equality of graphs also transfers. We use the Moore description of the homotopy groups of a simplicial group \cite[Theorem~17.1 and Propositions~17.2--17.4]{May}. With the order of the simplex vertices reversed if necessary, representatives in degree $q>0$ have all faces equal to the identity. A representative $h$ in degree $q\ge0$ is null precisely when there is a $(q+1)$-simplex with zeroth face $h$ and all other faces identity. In degree zero every vertex is a representative.
+
+For surjectivity choose a representative in $N$, retain its graph formula and replace its additional parameters by one variable tuple. Over $M$ form its parameter set and its quotient by equality of graphs on $Z\times\Delta^q$ as in Theorem~\ref{thm-metric-formats}, including the face prescriptions for $q>0$. The quotient is definably homeomorphic over $M$ to a definable Euclidean set, with jointly continuous evaluation and inverse evaluation. This can be read directly from that theorem and its evaluation estimate. After scalar extension the formulas for the quotient, homeomorphism, metric and evaluations retain those properties by elementarity. Choose a finite decomposition of the affine model over $M$ into cells. The point representing the chosen simplex belongs to $C(N)$ for one of them. The nonempty cell $C$ has an $M$-point and a definable chart over $M$ from a Euclidean open cube of its own dimension \cite[Prop.~2.5]{Coste1999}. Joining the two coordinate points by a segment gives a path in $C(N)$ connecting the representative to an $M$-defined one. Joint evaluation and inverse evaluation along that path are a homotopy through actual homeomorphisms, constant on the prescribed faces. Triangulate the simplex prism by its standard rational simplices and restrict both evaluations along their parameterizations. This gives the required based simplicial homotopy class equality. If $q=0$ the path gives an ordinary edge after parametrization. If $Z$ is empty all groups are trivial.
+
+For injectivity use the single Moore filling simplex over $N$. For its fixed graph formula the existence of parameters encoding a total homeomorphism with exactly the prescribed faces is an existential first-order assertion with parameters in $M$. It holds already in $M$. Translation handles the other components. Finally start with the finite parameters of the data, close a countable set under the functions of the language and adjoin witnesses for all true existential formulas over it. Repeat countably many times. The union is a countable elementary substructure by the Tarski--Vaught criterion, and has countably many formulas with parameters in each degree. Its simplicial group gives the claim. This model asserts countability without any effectivity assumption.
+\end{proof}
+The application to $Z=B\times I$ with the bottom fixed pointwise and the top preserved setwise identifies the marked definable concordance groups under every elementary extension. For rational polyhedral models, extending the coefficients of a PL family and extending its definable graph agree. Thus whenever the PL coefficient extension is also a weak equivalence, the two comparison maps agree on injectivity, surjectivity and bijectivity in each degree. Two models of a fixed complete theory embed elementarily into a common model by compactness applied to their separate elementary diagrams: every pair of finite fragments is simultaneously realizable, since the constants of the two diagrams are separate. This gives the same definable homotopy groups for rationally marked models over that theory. The assertion only refers to a real model if the theory has one. An infinite constant named in an ordered-field language illustrates the necessity of this qualification.
+
+\section{Scope and verification}
+The obstruction concerns a specific two-parameter representative with spatially Lipschitz inverses. It remains open here whether analogous obstructions can be recognized intrinsically from the Hausdorff metric on a general parameter image. The relative polyhedral theorem permits folds, whereas the one-parameter theorem fixes the order of the parameter. Across all fields a finite marked parameter set can have infinitesimally small gaps, so the scalar theorem gives field-valued relative constants. For example a scalar function changing from zero to one on an interval $[0,\epsilon]$ forces the constant to be at least $1/\epsilon$ for any clock fixing both endpoints. The normalized resolution has standard bounds because it may give such a gap an entire chart.
+
+The earlier arguments were produced by GPT-6 Astra (OpenAI, ChatGPT Pro mode, November 2026). GPT-6 Astra (OpenAI), ChatGPT Pro mode prepared the present text on 3 December 2026. Separate instances derived the sharp power exponent and the relative polyhedral construction from their statements and checked the square obstruction. The computations in the version records test the finite variation bound and the sharpness pairs. No human has checked the paper. This text is dedicated to the public domain under CC0~1.0. \href{\workbenchurl}{Workbench} and \href{\recordurl}{version records}.
+\begin{thebibliography}{9}
+\bibitem{BO} E. Baro and M. Otero, On o-minimal homotopy groups, \emph{Q. J. Math.} \textbf{61} (2010), 275--289, \href{https://arxiv.org/abs/0810.0365}{arXiv:0810.0365}.
+\bibitem{BartonCommelin2021} R. Barton and J. Commelin, Model categories for o-minimal geometry, (2021), \href{https://arxiv.org/abs/2108.11952}{arXiv:2108.11952}. Locators refer to the preprint.
+\bibitem{Coste1999} M. Coste, \emph{An Introduction to O-minimal Geometry}, Pisa notes (1999), Chapters~2--5, \href{https://arxiv.org/abs/2611.32426}{arXiv:2611.32426}.
+\bibitem{KocelCynkPawluckiValette2014} B. Kocel-Cynk, W. Paw\l ucki and A. Valette, A short geometric proof that Hausdorff limits are definable in any o-minimal structure, \emph{Adv. Geom.} \textbf{14} (2014), 49--58. \href{https://doi.org/10.1515/advgeom-2013-0028}{doi:10.1515/advgeom-2013-0028}.
+\bibitem{KocelCynkPawluckiValette2019} B. Kocel-Cynk, W. Paw\l ucki and A. Valette, $C^p$-parametrization in o-minimal structures, \emph{Canad. Math. Bull.} \textbf{62} (2019), 99--108. \href{https://doi.org/10.4153/CMB-2018-030-x}{doi:10.4153/CMB-2018-030-x}.
+\bibitem{May} J. P. May, \emph{Simplicial Objects in Algebraic Topology}, Van Nostrand, 1967, \S17.
+\bibitem{Valette2022RegularVectors} G. Valette, Regular vectors and bi-Lipschitz trivial stratifications in o-minimal structures, in \emph{Handbook of Geometry and Topology of Singularities IV} (2023), 411--448, \href{https://arxiv.org/abs/2110.05759}{arXiv:2110.05759v7}.
+\bibitem{PilaWilkie2006} J. Pila and A. J. Wilkie, The rational points of a definable set, \emph{Duke Math. J.} \textbf{133} (2006), 591--616, \href{https://doi.org/10.1215/S0012-7094-06-13336-7}{doi:10.1215/S0012-7094-06-13336-7}.
+\bibitem{Walsberg2015} E. Walsberg, On the topology of metric spaces definable in o-minimal expansions of fields, \href{https://arxiv.org/abs/1510.07291}{arXiv:1510.07291v2}, Theorem~7.1.
+\end{thebibliography}\end{document}

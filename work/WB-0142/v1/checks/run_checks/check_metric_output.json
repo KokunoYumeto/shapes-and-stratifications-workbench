@@ -1,0 +1,97 @@
+{
+  "total_variation": {
+    "line_pairs": 6561,
+    "failures": 0,
+    "zero_constant_counterexamples": 5156
+  },
+  "radial_power": [
+    {
+      "m": 1,
+      "radius": "1/4",
+      "height": "3/16",
+      "parameter_distance": "3/64",
+      "lipschitz_ratio": "4"
+    },
+    {
+      "m": 1,
+      "radius": "1/16",
+      "height": "15/256",
+      "parameter_distance": "15/4096",
+      "lipschitz_ratio": "16"
+    },
+    {
+      "m": 1,
+      "radius": "1/256",
+      "height": "255/65536",
+      "parameter_distance": "255/16777216",
+      "lipschitz_ratio": "256"
+    },
+    {
+      "m": 2,
+      "radius": "1/4",
+      "height": "15/256",
+      "parameter_distance": "15/1024",
+      "lipschitz_ratio": "4"
+    },
+    {
+      "m": 2,
+      "radius": "1/16",
+      "height": "255/65536",
+      "parameter_distance": "255/1048576",
+      "lipschitz_ratio": "16"
+    },
+    {
+      "m": 2,
+      "radius": "1/256",
+      "height": "65535/4294967296",
+      "parameter_distance": "65535/1099511627776",
+      "lipschitz_ratio": "256"
+    },
+    {
+      "m": 3,
+      "radius": "1/4",
+      "height": "63/4096",
+      "parameter_distance": "63/16384",
+      "lipschitz_ratio": "4"
+    },
+    {
+      "m": 3,
+      "radius": "1/16",
+      "height": "4095/16777216",
+      "parameter_distance": "4095/268435456",
+      "lipschitz_ratio": "16"
+    },
+    {
+      "m": 3,
+      "radius": "1/256",
+      "height": "16777215/281474976710656",
+      "parameter_distance": "16777215/72057594037927936",
+      "lipschitz_ratio": "256"
+    },
+    {
+      "m": 5,
+      "radius": "1/4",
+      "height": "1023/1048576",
+      "parameter_distance": "1023/4194304",
+      "lipschitz_ratio": "4"
+    },
+    {
+      "m": 5,
+      "radius": "1/16",
+      "height": "1048575/1099511627776",
+      "parameter_distance": "1048575/17592186044416",
+      "lipschitz_ratio": "16"
+    },
+    {
+      "m": 5,
+      "radius": "1/256",
+      "height": "1099511627775/1208925819614629174706176",
+      "parameter_distance": "1099511627775/309485009821345068724781056",
+      "lipschitz_ratio": "256"
+    }
+  ],
+  "polyhedral_pasting": {
+    "ambient_dimension": 3,
+    "face_point_pairs": 39304
+  }
+}

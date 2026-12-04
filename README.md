@@ -8,6 +8,7 @@ A research workbench on stratified spaces and Grothendieck's tame topology: fami
 
 | Number | Work | State | Records |
 |---|---|---|---|
+| [WB-0142](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0142.md) | [Lipschitz resolutions of definable families, after Kocel-Cynk, Pawłucki and Valette](https://hexagonmath.org/2612.00405) | deposited, version 1 | [`work/WB-0142/v1`](work/WB-0142/v1/README.md) |
 
 ## How this repository works
 
