@@ -14,6 +14,7 @@ A research workbench on stratified spaces and Grothendieck's tame topology: fami
 | [WB-0145](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0145.md) | [Grothendieck's coarsest frontier partition with prescribed local conditions](https://hexagonmath.org/2612.00409) | deposited, version 1 | [`work/WB-0145/v1`](work/WB-0145/v1/README.md) |
 | [WB-0146](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0146.md) | [A smooth Hurewicz fibration over the circle with one singular point, after Husch](https://hexagonmath.org/2612.00410) | deposited, version 1 | [`work/WB-0146/v1`](work/WB-0146/v1/README.md) |
 | [WB-0147](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0147.md) | [Jenča's conjecture on interval orthogonality and Grothendieck's support lattices](https://hexagonmath.org/2612.00411) | deposited, version 1 | [`work/WB-0147/v1`](work/WB-0147/v1/README.md) |
+| [WB-0148](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0148.md) | [Which diagrams of Grothendieck's tubes determine sheaves?](https://hexagonmath.org/2612.00412) | deposited, version 1 | [`work/WB-0148/v1`](work/WB-0148/v1/README.md) |
 
 ## How this repository works
 
