@@ -1,0 +1,293 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=1.02in]{geometry}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/shapes-and-stratifications-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\QQ}{Q^{+}}
+\newcommand{\CalC}{\mathcal C}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\title{A bounded nonlattice can have orthomodular interval logic, as Jen\v ca conjectured\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0. Version~2 (7 December 2026): Claude Opus~5.5 (Anthropic) at effort max changed the credit to Michel Hua and the title, which now states the main theorem; version~1 was titled ``Jen\v ca's conjecture on interval orthogonality and Grothendieck's support lattices''.}}
+\author{}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Jen\v ca conjectured that the proper intervals of an infinite bounded poset can have orthomodular logic even though the poset lacks a lattice operation. We prove his conjecture with a countable poset obtained by removing one point from a product of two compact countable chains. The same poset has orthomodular supports when Grothendieck's point symbols are included. For posets all of whose chains are finite we characterize orthomodularity by existence of bounded binary joins and meets; for arbitrary posets we characterize Booleanity. The proofs identify the interval logic of a bounded poset with the MacNeille completion of its Kalmbach orthoposet, bringing Harding's completion criterion to bear. GPT-6 Astra (OpenAI), ChatGPT Pro mode produced and checked this text on 3 December 2026; no human has checked it.
+\end{abstract}
+
+\section{Which orders have orthomodular supports?}
+
+Jen\v ca showed that the proper intervals of a finite bounded poset have orthomodular logic precisely when the poset is a lattice. At the end of his paper he conjectured that the converse implication from orthomodularity to existence of lattice operations fails for infinite bounded posets \cite[Theorem 4.10 and Conjecture 1]{Jenca}. To state an example, let $\QQ(P)$ denote the pairs $[u,v]$ with $u<v$ in a poset $P$. Two such \emph{proper quotients} satisfy $[u,v]\perp[r,s]$ if $v\le r$ or $s\le u$.
+For any such relation on $E$, put $A^\perp=\{e\in E:\forall a\in A,\ e\perp a\}$ and $\cl A=A^{\perp\perp}$. The closed sets $\CalC(E)$ form a complete ortholattice: intersection is meet, closure of union is join, and the polar is orthocomplementation \cite[\S3]{Jenca}. Orthomodularity means $B=A\vee(B\cap A^\perp)$ whenever $A\subseteq B$ are closed.
+
+\begin{theorem}[Jen\v ca's conjecture]\label{thm-forms-puncture}
+Put $D=\{0\}\cup\{\pm 1/n:n\ge1\}$ with its usual linear order, and let $P$ be $D\times D$ in product order with the origin removed. Then $P$ is a countable bounded nonlattice. Restriction of proper quotients induces an isomorphism of complete ortholattices from $\CalC(\QQ(D\times D))$ onto $\CalC(\QQ(P))$. Both logics are orthomodular. The full point-and-interval support ortholattice $\Sigma(P)$ defined below is likewise orthomodular.
+\end{theorem}
+
+Countability is the least possible cardinality of an example by Jen\v ca's finite theorem. The two coordinates explain how a join can disappear without changing the logic of intervals: the least upper bound is a single point, while intervals ending there can be tested from arbitrarily close endpoints.
+
+In \emph{Vers une g\'eom\'etrie des formes}, Grothendieck describes how two strata can be disjoint even when their closures share an endpoint. His ordered-set example assigns a symbol $p_x$ to each $x$ of a poset $L$ and a symbol $i_{ab}$ to each pair $a<b$. The resulting set $M(L)$ has the following symmetric, irreflexive relation \cite[cote 156-8, scans 90--96, 105--106]{Groth}:
+\[
+\begin{aligned}
+p_x\perp p_y&\iff x<y\text{ or }y<x,\\
+p_x\perp i_{ab}&\iff x\le a\text{ or }b\le x,\\
+i_{ab}\perp i_{cd}&\iff b\le c\text{ or }d\le a.
+\end{aligned}
+\]
+Write $\Sigma(L)=\CalC(M(L))$.
+
+\begin{theorem}\label{thm-forms-class}
+Suppose every chain of $L$ is finite. Then $\Sigma(L)$ is orthomodular precisely when every pair with a common upper bound has a least upper bound and every pair with a common lower bound has a greatest lower bound. For arbitrary $L$, $\Sigma(L)$ is Boolean precisely when the elements of $L$ comparable with some distinct element form a chain.
+\end{theorem}
+
+Call the first order condition the \emph{conditional lattice} property. The theorem allows infinitely many elements, arbitrarily long finite chains, several components and either or both missing endpoints. In a finite bounded poset the condition simply asks for a lattice. A pair of distinct incomparable isolated points illustrates the qualification in the Boolean criterion: the two point symbols have no orthogonality and there are exactly two supports. The empty poset has one support. We allow the one-element Boolean algebra.
+
+The interval-only part of Grothendieck's example is exactly this space. Michel Hua pointed out this connection with Jen\v ca's work; he also computes supports in Grothendieck's example \cite[Th\'eor\`eme~87.3 and Contre-exemple~87.4, pp.~419--420]{Hua}. For a finite bounded $P$, Jen\v ca proved that $\CalC(\QQ(P))$ is orthomodular exactly when $P$ is a lattice. For bounded $P$ of any cardinality its logic is Boolean exactly when $P$ is a chain \cite[Theorems 4.10, 4.12]{Jenca}. The point symbols change the conclusion without bounds. For example, in a poset whose longest chain has two elements the proper quotients are pairwise nonorthogonal; the point symbols distinguish the four-point obstruction in Example~\ref{ex-forms-square}.
+
+Let $S(L)$ replace each $x$ by $x^-<x^+$, ordering both copies of $x$ below both copies of $y$ when $x<y$. For a bounded poset $P$, write $K(P)$ for Kalmbach's orthoposet of finite even chains, including the empty chain. Regard its elements as finite lists of closed intervals $[a_j,b_j]$ with $a_j<b_j<a_{j+1}$. Order lists by containment of each block in a block of the other list. Complementation toggles the two extreme points of $P$ in the endpoint list \cite[\S1 and Proposition 3.1]{Harding}. For a one-element poset we take its even-chain orthoposet to have one element.
+\begin{theorem}\label{thm-forms-completion}
+For every poset $L$, the trace on the quotients $[x^-,x^+]$ and $[a^+,b^-]$ identifies $\CalC(\QQ(S(L)))$ with $\Sigma(L)$. For any bounded $P$, $\CalC(\QQ(P))$ is the MacNeille completion of $K(P)$, under the map sending a list of blocks to all proper quotients contained in its blocks.
+\end{theorem}
+The MacNeille completion is the complete lattice containing an order-embedded copy of the poset that is both join-dense and meet-dense. Theorem~\ref{thm-forms-completion} extends Jen\v ca's finite-lattice description by even chains \cite[Theorem 5.2]{Jenca}. His Theorem~5.3 embeds the MacNeille completion of $P$ into the logic. Here completion of $K(P)$ gives the entire logic. Our earlier treatment of Grothendieck's support construction gave the split comparison and the finite conditional-lattice criterion. Here we take in those arguments, remove the finite-cardinality hypothesis and identify the completion that controls infinite bounded lattices.
+
+\begin{corollary}\label{cor-forms-harding}
+For a bounded lattice $L$, put $P=S(L)$. Then $\Sigma(L)$ is orthomodular if and only if the following condition holds in $P$. For two intersections $A,B$ of families of closed order intervals with $\varnothing\ne A\subsetneq B$, there exist $u<v$ in $B$ such that $u$ bounds $A$ above or $v$ bounds $A$ below. In particular $\Sigma(L)$ is orthomodular for every complete lattice $L$. On Harding's countable distributive lattice $(\omega+\omega^*)\times\{0,1\}$ it fails to be orthomodular.
+\end{corollary}
+
+These statements concern the positional relation. Jen\v ca's later $N$-free criterion concerns incomparability of elements; his correction adds a forbidden $X$ to the separate compatibility criterion \cite[\S\S3--4]{JencaN}\cite[\S3]{JencaCorr}. Harding, Jen\v ca and Lindenhovius change the order of a strong orthoposet by coreflection \cite[\S1]{HJL}. Here the order on supports remains inclusion.
+
+\section{Proof overview}
+
+The example in Theorem~\ref{thm-forms-puncture} uses a complete lattice with one missing point. A strict coordinate inequality detecting failure of orthogonality persists when the missing endpoint moves a short way into its interval. To keep the same argument after adjoining point symbols, leave just the missing centre unsplit in the larger order. The resulting ambient lattice is still complete.\par A test quotient disjoint from each piece of a concatenation must lie on the same side of all its pieces. This lets the point symbols recover every quotient of the split order. In a bounded order the gaps between a finite chain of blocks describe its polar. Single blocks then generate all closed sets by joins, and their complements give meet-density.
+
+To recognize orthomodularity without endpoints, first adjoin endpoints to a conditional lattice. In the larger space each closed set is a union of blocks with separated endpoints when the order has no infinite chain. Returning to the original space truncates the first and last blocks. A maximal orthogonal family still traverses each truncated block as far as it can. A pair missing a bounded join gives precisely the opposite phenomenon: a maximal family stops on one branch and misses a point of another. Harding's ladder permits this stopping at a nonprincipal cut even though every pair has a join.
+
+\section{Quotients, gaps and completion}
+
+\begin{proof}[Proof of Theorem~\ref{thm-forms-completion}]
+The specified map $M(L)\to\QQ(S(L))$ respects and reflects the three displayed relations; the use of $a^+$ and $b^-$ permits equality at adjacent endpoints. Write its image as $U$. Every quotient $q=[a^\epsilon,b^\delta]$ with $a<b$ has the middle piece $[a^+,b^-]$, an initial piece $[a^-,a^+]$ if $\epsilon=-$, and a terminal piece $[b^-,b^+]$ if $\delta=+$. A vertical quotient forms its own single piece. Write $D(q)$ for these pieces. For $r=[v,w]$, orthogonality to a piece $[c_i,c_{i+1}]$ requires $c_{i+1}\le v$ or $w\le c_i$. A switch from the first condition to the second across a shared endpoint would imply $w\le v$. A switch in the other direction is impossible by the order of the endpoints. Hence $q\perp r$ exactly when all pieces of $q$ are orthogonal to $r$.
+
+For $B\subseteq U$, extend $B$ to $E(B)=\{q:D(q)\subseteq B\}$. Since $D(b)=\{b\}$ for $b\in U$, its trace is $B$. The piece test twice gives $E(B)^\perp=E(B^{\perp_U})$. A quotient belongs to a polar in the full space precisely when every one of its pieces does. Every closed set is itself a polar, hence is the extension of its trace. Polar preservation now proves the first assertion, including closure of the traces.
+
+For bounded $P$, write $F(c)$ for the proposed image of an even chain $c$. The complement chain specifies the blocks left between successive blocks of $c$, including initial and terminal gaps to the bounds of $P$; omit zero-length gaps. A proper quotient disjoint from each block of $c$ lies in one such gap. Indeed the blocks lying wholly on its left form an initial segment and all the others lie wholly on its right. Conversely every quotient inside a gap is disjoint from all the blocks. Thus $F(c)^\perp=F(c^\perp)$ and $F(c)$ is closed. Testing the maximal quotient of every block shows $F(c)\subseteq F(d)$ exactly when $c\le d$. For a closed set $X$, each $q\in X$ brings with it all its subquotients, since every test disjoint from $q$ is disjoint from its subquotients. Thus $X$ is the join of the one-block images for its members. Applying the same fact to $X^\perp$ gives meet-density. The characterization of MacNeille completion \cite[\S1, p.~94]{Harding} gives the second assertion. The singleton case is immediate.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor-forms-harding}]
+Incomparable $x,y$ with meet $m$ and join $j$ have, for either choices of signs, meet $m^+$ and join $j^-$ in $S(L)$. For comparable copies take the smaller and larger copies. Thus $S(L)$ is a bounded lattice. Apply Theorem~\ref{thm-forms-completion} and Harding's Proposition~2.1 \cite{Harding}. If $L$ is complete, $S(L)$ is complete: the supremum of a nonempty set with base supremum $s$ is its highest copy at $s$ if present, and $s^-$ otherwise. Infima are dual. Empty sets are covered by the bounds. Every nonempty intersection of closed intervals of a complete lattice has a least and a greatest element. Proper containment of two such intervals forces distinct lower endpoints or distinct upper endpoints; these endpoints give the required pair in the larger interval.
+
+To check the assertion for the ladder, call the increasing copy of $\omega$ its lower half $T$ and the decreasing copy its upper half $V$. Set $I=T\times\{0,1\}$ and $J=V\times\{1\}$. In $L$ the upper bounds of $I$ are $J$ and the lower bounds of $J$ are $I$. In $P=S(L)$ the sets $A=S(T\times\{0\})$ and $B=S(I)$ are intersections of closed intervals with common left endpoint $\min P$: take right endpoints $(v,0)^+$ for $A$, and $(v,1)^+$ for $B$, over $v\in V$. There is no upper bound for $A$ in $B$. The only lower bound for $A$ in $B$ is $\min P$, which cannot be the upper endpoint of a proper interval in $B$. Thus $A\subsetneq B$ violates the criterion. The underlying ladder is Harding's lattice $L_0$ \cite[Corollary 2.2, p.~98]{Harding}; the calculation tests its split order.
+\end{proof}
+
+\begin{lemma}\label{lem-forms-delete}
+Let $m$ be an element of a poset $V$. Assume every open interval $(m,b)$ for $m<b$ is nonempty with infimum $m$ in $V$, and each $(a,m)$ for $a<m$ is nonempty with supremum $m$. Then trace induces an isomorphism of complete ortholattices from $\CalC(\QQ(V))$ to $\CalC(\QQ(V\setminus\{m\}))$.
+\end{lemma}
+\begin{proof}
+For a quotient $q$ not incident with $m$, set $A(q)=\{q\}$. For $q=[m,b]$, take $A(q)=\{[z,b]:m<z<b\}$; for $q=[a,m]$, take all $[a,z]$ with $a<z<m$. A test $r=[u,v]$ is disjoint from all $[z,b]$ exactly when either $b\le u$ or $v\le z$ for every $z\in(m,b)$. The latter means $v\le m$. Thus $r\perp q$ exactly when $r$ is disjoint from every member of $A(q)$. Reversal handles the other incidence. As in Theorem~\ref{thm-forms-completion}, the extension $F\mapsto\{q:A(q)\subseteq F\}$ commutes with polars, has trace $F$, and reconstructs any polar from its trace. This proves the claim.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-forms-puncture}]
+$D$ is a closed subset of the real interval $[-1,1]$ containing its endpoints, hence a complete chain. Its square $C$ is complete with coordinatewise operations. In $P$, the common upper bounds of $(-1,0)$ and $(0,-1)$ are the nonzero pairs with nonnegative coordinates. A least one would be below every $(1/n,0)$ and $(0,1/n)$, and hence would be the missing origin $m$. The extrema $(-1,-1),(1,1)$ survive the deletion.
+
+We give the trace proof at once for $C$ and for the poset $B$ formed by doubling every element of $C$ except $m$, with the same order convention as $S(L)$. Both ambient orders are complete. Indeed to take a supremum in $B$, take the base supremum in $C$, and use the largest copy present above this base if it occurs among the inputs, or the lowest copy at that base if it does not. Infima follow by reversing the order.
+
+In either $V=C$ or $V=B$, put $U=V\setminus\{m\}$. For an endpoint $b>m$, take a coordinate of its base strictly greater than zero and move that coordinate of $m$ to $1/n$, fixing the other coordinate at zero. For all large $n$ the moved bases lie strictly between the endpoint bases. Use the lower copy there in $B$. The resulting sequence decreases to $m$ in the order sense, by the coordinate infimum formula and the single fibre at $m$. Hence $(m,b)$ has infimum $m$. The dual construction with $-1/n$ gives supremum $m$ on the other side. Lemma~\ref{lem-forms-delete} identifies the logics of $V$ and $U$. Theorem~\ref{thm-forms-completion} identifies $\CalC(\QQ(V))$ with the MacNeille completion of $K(V)$. Since $V$ is complete, the interval-intersection argument in the proof of Corollary~\ref{cor-forms-harding} and Harding's Proposition~2.1 give orthomodularity. For $V=C$ this proves Jen\v ca's conjecture. For $V=B$, $U=S(P)$, and another application of Theorem~\ref{thm-forms-completion} proves the assertion for the point symbols.
+\end{proof}
+
+\section{A classification without global bounds}
+
+Call a pairwise orthogonal subset of $X$ a basis if it is maximal among such subsets of $X$. Dacey's criterion states that the logic is orthomodular precisely when every basis of every closed $X$ has closure $X$ \cite[Theorem 3.3]{Jenca}.
+
+\begin{lemma}\label{lem-forms-trace}
+If $P$ is a conditional lattice in which every chain is finite, $\CalC(\QQ(P))$ is orthomodular.
+\end{lemma}
+\begin{proof}
+Adjoin new bounds to form a lattice $H$. A pair lacking an upper bound in $P$ has join the new top; the corresponding rule for meets uses the new bottom. Every chain in $H$ is finite. Let $X$ be closed in $\QQ(P)$, and take its closure $Z$ in $\QQ(H)$. Its trace on $\QQ(P)$ equals $X$: every old test orthogonal to $X$ is still a test in the larger space. Extensivity gives the reverse inclusion.
+
+The maximal quotients of $Z$, ordered by containment, cover $Z$ by their subquotients. Indeed a strictly ascending infinite sequence for containment forces an infinite monotone subsequence of distinct left or right endpoints. If there were an element below no maximal element, such a sequence could be chosen recursively. Distinct maximal quotients have strictly separated endpoints. For nonorthogonal $[a,b],[c,d]$ their common tests are exactly those left of $a\wedge c$ or right of $b\vee d$: a test strictly between the two would imply they were orthogonal. Thus their enclosing quotient belongs to $Z$. For two touching quotients the concatenation argument in Theorem~\ref{thm-forms-completion} gives the same conclusion. Both possibilities contradict maximality. This is the argument of Jen\v ca's Lemmas 4.7--4.8 \cite{Jenca}; existence of maximal quotients and finiteness of their ordered endpoint set are ensured here by the chain condition. There are only finitely many maximal quotients, since their endpoints together form a chain.
+
+Trace their blocks onto $\QQ(P)$. The nonempty traces consist of quotients inside one interval $[a,b]$, below one endpoint $b$, above one endpoint $a$, or in the whole space. They are mutually orthogonal. A basis of $X$ restricts to a basis in each block. In a nonempty block its basis is nonempty, finite, and totally ordered left to right. Successive intervals touch, since a gap would admit a new quotient. In a two-ended block their concatenation begins at $a$ and ends at $b$, by the same maximality. It therefore has precisely the polar of that block. In a block below $b$ the last endpoint is $b$ and the first is minimal in $P$; no proper test quotient lies below a minimal endpoint. Its polar again coincides with the block polar. The block above $a$ follows by reversal. For the whole space a maximal orthogonal family has empty polar. Intersecting these equalities gives equality of the basis polar and $X^\perp$, also when $X$ is empty. Dacey's criterion proves the assertion.
+\end{proof}
+
+\begin{corollary}\label{cor-forms-kcomplete}
+For a bounded lattice $L$, $K(L)$ is complete precisely when every chain of $L$ is finite.
+\end{corollary}
+\begin{proof}
+For the forward obstruction, an infinite linearly ordered set contains an infinite strictly increasing or strictly decreasing sequence. Indeed enumerate a countably infinite subset; either infinitely many terms dominate every later term, or after the last such term an increasing subsequence can be chosen recursively. By duality take an increasing sequence $x_0<x_1<\cdots$. In $\CalC(\QQ(L))$ close the family of quotients $[x_{2i},x_{2i+1}]$. The closure excludes every intervening $[x_{2i+1},x_{2i+2}]$, since those quotients are orthogonal to the family. A finite list of blocks containing all the chosen quotients must contain two of them in one block and hence an intervening quotient. The closure is therefore outside the image of $K(L)$ under Theorem~\ref{thm-forms-completion}. A complete lattice equals its MacNeille completion, so $K(L)$ is incomplete. Conversely, if every chain is finite, apply the maximal-quotient argument of Lemma~\ref{lem-forms-trace} directly in the bounded lattice $L$. Every closed set is a finite list of strictly separated blocks. The characterization by completion gives the result. This direction also follows from Harding and Kornell's description of completions for lattices with finite or $\omega+1$ maximal chains \cite[Proposition 3.13]{HK}.
+\end{proof}
+
+The sentence before Corollary~2.1 of \cite[p.~97]{Harding} states the stronger condition of finiteness. An infinite lattice consisting of a bottom, a top and infinitely many incomparable atoms between them has only finite chains. Its Kalmbach lattice is therefore complete by Corollary~\ref{cor-forms-kcomplete} and is infinite since the one-block images of distinct atoms differ. Harding and Kornell state the complete-base orthomodularity consequence of Harding's criterion explicitly \cite[Theorem 3.4]{HK}.
+
+\begin{proof}[Proof of the orthomodular assertion in Theorem~\ref{thm-forms-class}]
+For a conditional lattice, the meet and join formulas of Corollary~\ref{cor-forms-harding} apply whenever the corresponding bounds exist. Splitting preserves the chain condition. Lemma~\ref{lem-forms-trace} and Theorem~\ref{thm-forms-completion} give sufficiency.
+
+Conversely suppose $x,y$ have upper bounds $U$ but no join. Put $I=U^\downarrow$, the common lower bounds of $U$. Then $I^\uparrow=U$, $I\cap U=\varnothing$, and every element of $I$ lies strictly below every element of $U$. The nonempty $I$ has no greatest element. Choose two distinct maximal elements $a,b$ of $I$ and a minimal element $m\le a$ of $L$. These choices follow from the chain condition: every nonempty subset has maximal and minimal elements, and every element lies below a maximal one in the subset.
+
+In $\QQ(S(L))$ the quotient sets $X=\QQ(S(I))$ and $Y=\QQ(S(U))$ are each other's polars. For if $q\perp X$, testing all vertical quotients over $i\in I$ puts $q$ above each. Were it below any one, both its endpoint bases would lie in the ideal $I$, contradicting irreflexivity. Its lower endpoint base thus belongs to $I^\uparrow=U$, and so does its upper endpoint base. The converse follows from strict separation, and the dual argument gives $Y^\perp=X$. In $X$, $[m^-,a^+]$ by itself is a basis: no quotient of $S(I)$ can be placed before or after it. For any $u\in U$, the quotient $[a^+,u^-]$ is orthogonal to this basis and fails to be orthogonal to $[b^-,b^+]\in X$. The basis does not span. Dacey's criterion and Theorem~\ref{thm-forms-completion} exclude orthomodularity. Reversal handles a missing bounded meet.
+\end{proof}
+
+\begin{proof}[Proof of the Boolean assertion in Theorem~\ref{thm-forms-class}]
+For a nonisolated $x$, the singleton $\{p_x\}$ is closed. To separate any $z\ne p_x$ from its closure, use $z$ itself if $z\perp p_x$. Otherwise choose $u$ strictly comparable with $x$. For $u>x$, the interval $i_{xu}$ is orthogonal to $p_x$. A different point $p_y$ nonorthogonal to $p_x$ has $y$ incomparable with $x$, and hence is nonorthogonal to $i_{xu}$. A nonorthogonal interval $i_{ab}$ has $x\nleq a$ and $b\nleq x$, and therefore also $u\nleq a$. It, too, is nonorthogonal to $i_{xu}$. For $u<x$ reverse the order. Distinct closed point singletons have zero meet; in a Boolean algebra they would have to be orthogonal. This forces comparability of every two nonisolated elements.
+
+Conversely take the chain $D$ of nonisolated elements. In a chain any two nonorthogonal proper quotients contain the common proper quotient whose endpoints are the larger left and smaller right endpoint. Closed sets of proper quotients are closed downwards under containment. Thus two such closed sets with zero intersection are orthogonal. This characterizes Boolean ortholattices \cite[\S2, Proposition 2.3]{Jenca}, so Theorem~\ref{thm-forms-completion} applies to $S(D)$. Adjoining isolated vertices to a nonempty orthogonality graph changes only its top closed set: the polar of a nonempty set of old vertices gains no new vertex, and the polar of any set meeting the added vertices is empty. For a nonempty old graph the empty set remains closed. Thus the two logics are isomorphic by replacing the old top with the new one. If $D$ is empty the graph is edgeless. It has two supports if nonempty and one if empty.
+\end{proof}
+
+\begin{example}\label{ex-forms-square}
+Let $L$ have two minima $a,b$ and two maxima $c,d$, each minimum below both maxima. The proper-interval space alone has two supports. In the full space, $\{p_a\}$ and $\{p_a,p_b\}$ are closed and
+\[
+ \{p_a,p_b\}\cap\{p_a\}^\perp=\varnothing.
+\]
+Indeed, the first is closed by the singleton argument, while the polar of the second is $\{p_c,p_d\}$, whose polar is $\{p_a,p_b\}$. This exhibits the obstructing inclusion in the orthomodular law. As a second check, in the disjoint union of two two-element chains the two proper quotients have no orthogonality. The double polar of one of them contains both, whereas its interval ideal contains only itself. This corrects the unrestricted wording of Corollary 4.5 in the arXiv version of \cite{Jenca}. For bounded $P$ the formula holds: if $[r,s]$ is not contained in $[x,y]$, either $x\nleq r$ and $[0,x]$ separates it, or $s\nleq y$ and $[y,1]$ separates it. The test used in either case is proper. This is why Lemma~\ref{lem-forms-trace} checks the polars inside each traced block.
+\end{example}
+
+
+\begin{proposition}\label{prop-forms-block}
+For every lattice $P$ and $a<b$ in $P$, the subquotients of $q=[a,b]$ form a closed set, and every basis of this set spans it. In an arbitrary bounded poset the first conclusion holds but the second can fail.
+\end{proposition}
+\begin{proof}
+Write $Z$ for the subquotients. A test $[r,s]$ external to $Z$ has either $a\nleq r$ or $s\nleq b$. In a lattice $[r\wedge a,a]$ in the first case and $[b,b\vee s]$ in the second is a proper quotient orthogonal to $q$ and nonorthogonal to the test. Containment gives $Z\subseteq\cl\{q\}$, so equality follows. Bounded posets admit the replacement tests in Example~\ref{ex-forms-square}.
+
+For any basis $D$ of $Z$, take $[r,s]\perp D$. If there are members of $D$ both below and above this test, $[r,s]$ itself lies in $Z$ and could enlarge $D$. Suppose every member lies below it. All their upper endpoints are at most $b\wedge r$. If $b\nleq r$, the interval $[b\wedge r,b]$ belongs to $Z$ and enlarges the nonempty $D$. Thus $b\le r$. Dually, if all members lie above the test, $s\le a$. Hence $D^\perp=Z^\perp$, even for an infinite basis.
+
+To see the limit of Lemma~4.6 of the arXiv version of \cite{Jenca}, take the chain $0<1<2<\cdots$, add two incomparable common upper bounds $b,c$, and a top $t$ above them. The subquotients of $[0,b]$ form a closed set, by boundedness. The intervals $[n,n+1]$ for all nonnegative integers $n$ are a basis of this set. A proper subquotient starting at a finite integer meets its successor interval nonorthogonally, and none can start at $b$. But $[c,t]$ is orthogonal to the basis and nonorthogonal to $[0,b]$. The lemma's enumeration of an arbitrary basis as a finite list therefore needs a hypothesis. The finite bounded classification in \cite[Theorem 4.10]{Jenca} is unaffected.
+\end{proof}
+
+\section{Boolean calculus within a figure}
+
+Grothendieck asks for a calculus of subfigures inside a figure \cite[cote 156-7, scan 94; cote 156-9, scans 21--22]{Groth}. In $M(L)$ let a \emph{flag} be a pairwise orthogonal family. A figure is a flag containing both point symbols of each of its interval symbols. For $A\subseteq F$ write $s(A)=\cl A$.
+
+\begin{proposition}\label{prop-forms-flags}
+For a finite flag $F$, $A\mapsto s(A)$ embeds its powerset as a Boolean sublattice of the interval $[\varnothing,s(F)]$ with relative complement $s(F)\cap s(A)^\perp$. For infinite figures the relative-complement identity can fail.
+\end{proposition}
+\begin{proof}
+All endpoints of $F$ form a finite chain. Insert the point symbols of those endpoints and the interval symbols between consecutive endpoints. This produces an alternating flag $H$ containing $F$: an endpoint strictly between the endpoints of an old interval would violate orthogonality. The empty flag is immediate. In positional order, a symbol precedes another if they are distinct and every endpoint of the former is at most every endpoint of the latter. Orthogonality means strict comparability. For any symbol $z$ the members of $H$ nonorthogonal to $z$ form a contiguous block, possibly empty: those preceding $z$ are an initial segment, and those following $z$ a final segment.
+
+If the blocks for $z,w$ are nonempty and disjoint, with the first before the second, cut between adjacent members $h_i,h_{i+1}$ separating the blocks. Then $z$ precedes $h_{i+1}$ and $h_i$ precedes $w$. The right endpoint of $h_i$ equals the left endpoint of $h_{i+1}$. Every endpoint of $z$ is at most that endpoint and every endpoint of $w$ is at least it. The two symbols are distinct by their blocks. Thus $z\perp w$.
+
+For $A\subseteq H$, let $z\in s(H)\cap A^\perp$ and $w\in(H\setminus A)^\perp$. Their blocks are disjoint. The block of $z$ is nonempty because $s(H)\cap H^\perp=\varnothing$. If the block of $w$ is empty, then $w\perp H$ already implies $w\perp z$. Otherwise use the previous paragraph. Hence $s(H)\cap s(A)^\perp=s(H\setminus A)$, the other inclusion following from orthogonality. Closure of unions computes joins. Moreover an element of $s(A)\cap s(B)$ belongs to $s(H)$ and is orthogonal to $(H\setminus A)\cup(H\setminus B)=H\setminus(A\cap B)$. The complement formula just proved puts it in $s(A\cap B)$; the reverse inclusion follows from monotonicity. The map reflects inclusion since a symbol in $A\setminus B$ lies in $s(A)$ and is orthogonal to $s(B)$. Restricting this Boolean family to the subsets of $F$ gives the claimed relative complement in $s(F)$.
+
+For failure at infinity, order $\mathbb Q\amalg\{a,b\}$ by the usual rational order, adjoining $a<q$ for precisely $q\ge0$ and $q<b$ for precisely $q<0$. The two new elements are incomparable. The figure $F=\{p_q:q\in\mathbb Q\}$ has empty polar: each point misses a member; every rational interval misses an interior rational, and an interval incident to $a$ or $b$ misses a rational on the opposite side. Thus $s(F)=M(L)$. For $A=\{p_q:q\ge0\}$, $p_a\in A^\perp$, while $p_b\perp F\setminus A$ and $p_a\not\perp p_b$. Therefore $p_a\notin s(F\setminus A)$.
+\end{proof}
+
+\begin{example}[Failure for the open supports of a single figure]\label{ex-forms-openparts}
+With the open supports from Grothendieck's earlier construction \cite[cote 156-7, scans 86, 92--93]{Groth}, one finite figure can fail both the relative-complement formula and preservation of a nonempty meet, even when every open support belongs to its prescribed refinement ideal.
+\end{example}
+\begin{proof}
+Take seven point strata $a,b,p,e,w,h,g$ and one further stratum $X$ with proper faces $a,b$. Only $p$ properly refines the interior of $X$. Give the points the symmetric, irreflexive disjunction relation with edges
+\[
+ ab,\ ap,\ bp,\ ae,\ bw,\ pw,\ eh,\ hg,\ gw.
+\]
+Add $Xa,Xb,Xw$ for primitive disjunction. Figures are the face-closed cliques of this primitive relation. In particular $F=\{a,b,X\}$ is a figure. For the support computation two strata are orthogonal when their principal face sets are disjoint and their union is a figure. On the seven points this retains all nine displayed edges. It isolates $X$: the faces $a,b$ already belong to its principal set, and no other point is primitively disjoint from all of $a,b,X$.
+
+Write $[x]$ for the principal face set. The open support is $U_x=\cl([x])\cap([x]\setminus\{x\})^\perp$, and put $S_A=\cl(\bigcup_{x\in A}U_x)$ for $A\subseteq F$. Taking two polars in the displayed graph gives singleton supports for each of the seven points. As $X$ is isolated, $\cl([X])$ is the full set of eight strata; the common point-neighbours of $a,b$ consist of $p$. Thus $U_X=\{p\}$, and all eight open supports lie in their refinement ideals. The triple $a,b,p$ has no common neighbour, so $S_F$ is the entire set. The same edge list gives
+\[
+\begin{aligned}
+ S_F\cap S_{\{a\}}^\perp&=\{b,p,e\}\ne\{b,p\}=S_{\{b,X\}},\\
+ S_{\{a,X\}}\cap S_{\{a,b\}}&=\{a,p,w\}\cap\{a,b,w\}
+   =\{a,w\}\ne\{a\}=S_{\{a\}}.
+\end{aligned}
+\]
+The index sets need not be face-closed. The example tests the powerset of the strata of a single face-closed figure.
+\end{proof}
+
+\section{Configurations and oriented cells}
+
+Two other figure constructions in the manuscript have different reconstruction tests. We record the precise hypotheses because neither test follows from orthomodularity of interval supports.
+
+\begin{proposition}\label{prop-forms-events}
+Let a poset of figures have a least element and suprema of bounded families. Its strata are the nonzero completely join-irreducible elements, meaning that a supremum equal to a stratum contains that stratum among its terms. Suppose the strata $d(F)$ below each figure $F$ are finite and have supremum $F$. Suppose two figures have a common upper bound whenever every stratum of the first is compatible with every stratum of the second, where compatibility means having a common upper bound. Then $F\mapsto d(F)$ identifies the figures with finite downward-closed sets of pairwise compatible strata if and only if each principal ideal of figures is distributive. Equivalently, these are precisely the finite configurations of the prime event structure on the strata, ordered by incidence and with incompatibility as binary conflict.
+\end{proposition}
+\begin{proof}
+The sets $d(F)$ reflect order by generation. Each principal ideal embeds into a finite powerset and has all joins, hence also all meets. In a distributive bounding ideal, $m\le G\vee H$ yields $m=(m\wedge G)\vee(m\wedge H)$, so an irreducible $m$ lies below one term. Every bounded family has just finitely many distinct values in that ideal. Consequently $d$ takes bounded joins to unions. To realize a finite downward-closed clique, join its members successively. At each step the strata of the partial join are precisely the union of the lower strata already encountered, all compatible with the next member by downward heredity. The assumed compatibility rule supplies the next bounded join. Its deployment is the given clique; the empty clique gives the least element. Conversely under this representation the ideal below $F$ consists of all downsets of $d(F)$, hence is distributive. Incompatibility is symmetric, irreflexive and inherited by larger elements, and each stratum has finitely many causes. This is the configuration definition, in the notation of Winskel \cite[\S2, Theorems 2.8, 2.10]{Winskel}.
+
+The union assertion in Grothendieck's corollary \cite[cote 156-4, scans 54--55]{Groth}, also noted by Michel Hua, requires this extra condition. Take $0<d<a,b,c<1$ with $a,b,c$ pairwise incomparable. All pairs are compatible; the strata are $d,a,b,c$. The downward-closed clique $\{d,a,b\}$ is missing, since the join of $a,b$ is $1$ and brings in $c$.
+\end{proof}
+
+\begin{proposition}\label{prop-forms-cells}
+Let $P$ be a poset with finite principal ideals and give each cover $y\lessdot x$ a sign $\epsilon(y,x)\in\{1,-1\}$. There exists a regular CW complex with that face order and orientations of cells inducing exactly those signs, with fixed positive vertex orientations, if and only if the following conditions hold. For each $x$, the order complex of $P_{<x}$ is a topological sphere, allowing the empty $(-1)$-sphere. In the resulting rank function the two products of signs around each rank-two interval are opposite, and the signs at the two vertices of an edge are opposite.
+\end{proposition}
+\begin{proof}
+After adjoining the empty face, Bj\"orner's CW-poset criterion \cite[Definition 2.1 and Proposition 3.1]{Bjorner} realizes the face order with the closure of $x$ given by the cone on $\Delta(P_{<x})$. Its dimension supplies the rank; rank-two intervals are diamonds \cite[\S2, properties of CW posets]{Bjorner}. For infinitely many cells the same cones give the weak topology: every cone is a finite subcomplex, and every simplex lies in the cone for its largest vertex. A rank-zero element gives a vertex. Now orient by rank. At an edge the two opposite signs determine its orientation. Above dimension one orient $x$ to induce the prescribed boundary chain $c=\sum_{y\lessdot x}\epsilon(y,x)y$. Its cellular boundary vanishes: the two contributions to every codimension-two face cancel by hypothesis. In the boundary sphere of $x$, top cellular cycles form $\mathbb Z$, generated by its fundamental cycle, since there are no cells of higher dimension. At every facet the generator has coefficient $\pm1$, as follows by mapping it to the local orientation at an interior point. The same absolute coefficient occurs in $c$, so $c$ is a generator. One of the two orientations of $x$ has this boundary. Conversely regular cells have spherical boundaries and their barycentric subdivisions are the indicated order complexes by Bj\"orner's criterion. Cellular boundary squares to zero, yielding each signed diamond, and the oriented boundary of an interval has opposite endpoint signs.
+
+This gives the signed interpretation of the oriented models in \cite[cote 156-8, scans 4--9]{Groth}: reverse a cell orientation by changing the sign of every incidence involving it. The literal rules on scans 4 and 6 cannot use inequality of oriented lifts for disjunction. A lift would be disjoint from its distinct reverse, and reversing the first of these would make the reverse disjoint from itself. Inequality of underlying cells removes that contradiction.
+\end{proof}
+
+\begin{example}\label{ex-forms-torus}
+To see why signs cannot replace the sphere condition, triangulate the torus by dividing each square of its periodic $3\times3$ square grid along the ascending diagonal. Its face poset has nine vertices, twenty-seven edges and eighteen triangles. Adjoin a formal three-cell above all faces. Orient the triangles coherently and the edges arbitrarily, and take as signed boundary of the formal cell the sum of all oriented triangles. Every edge receives two opposite contributions, and all lower diamonds are ordinary simplex incidences. The boundary of the formal cell has Euler characteristic $9-27+18=0$, whereas a regular three-cell has boundary of Euler characteristic two. Thus the signed conditions of Proposition~\ref{prop-forms-cells} alone do not suffice.
+\end{example}
+
+\begin{remark}\label{rem-forms-powerset}
+For the cell model the support calculation uses only the open cells. More generally let the members of a family have nonempty shadows in a set $T$, with disjointness of shadows defining orthogonality. Assume every singleton of $T$ is a shadow. For each $Q\subseteq T$, let $S_Q$ comprise the members whose shadows are contained in $Q$. The polar of $A$ is $S_{T\setminus\bigcup_{u\in A}\mathrm{shadow}(u)}$. The union of shadows in $S_Q$ equals $Q$ by the singleton assumption. Thus every $S_Q$ is closed and these exhaust the supports, in an order- and complement-preserving bijection with $\mathcal P(T)$. For definable cells in an o-minimal structure one may use point parameters. Arbitrary families participate in the polar, so even a nondefinable subset contributes a support.
+\end{remark}
+
+\begin{proposition}\label{prop-forms-cellrefine}
+Let $X$ be definable over an o-minimal real closed field. A cell figure is a finite partition of a relatively closed definable support in $X$ into cells definably homeomorphic to open cubes (singletons in dimension zero), with the closure in $X$ of each cell a union of cells. A subdivision refines this partition on its entire support. A specified subdivision of any closed union of cells extends uniquely to a coarsest subdivision of the entire figure. Any finite family of figures on the same support has a common subdivision.
+\end{proposition}
+\begin{proof}
+Let $Y$ be the closed union. Take the prescribed new cells in $Y$ and all old cells in its complement. Each new cell has its closure in $Y$, where the prescribed subdivision has the frontier property. The closure of each retained old cell was a union of old cells, and replacing all its cells in $Y$ by their subdivisions still gives a union of entire cells. This is therefore a figure. Any other extension refines it cell by cell, proving uniqueness and coarseness; in particular a subdivision of all proper faces of a single top cell extends with that top cell intact.
+
+For common refinement, move the ambient space into a bounded box by the coordinatewise map $t\mapsto t/\sqrt{1+t^2}$. Triangulate the compact closure of the support compatibly with the support and all the specified open cells by the definable triangulation theorem \cite[Thm.~4.4]{Coste}. Take the images of the open simplices that lie in the support. Their relative closures are unions of such cells, and each lies in a unique cell of each old partition. This applies also to an empty list on a given support and to the empty support. On the interval, the partitions cutting at every single parameter show why the list must be finite: a common subdivision would have to contain infinitely many singleton cells. The generalized cells in this assertion can have closures which are not closed balls.\end{proof}
+
+\section{Grothendieck's correspondence spaces}
+On cote~156-9, scans~100--103, Grothendieck asks whether all correspondences form a support ortholattice and whether orthogonality in either coordinate gives the required product. These are distinct from the interval questions. For an orthoset $E$, write $s(A)=A^{\perp\perp}$. A \emph{saturated correspondence} to $F$ assigns $x\mapsto\alpha(x)\in\CalC(F)$ such that $x\in s(A)$ implies $\alpha(x)\subseteq\bigvee_{a\in A}\alpha(a)$. Such assignments are exactly the complete join maps $f:\CalC(E)\to\CalC(F)$. Indeed put $f(S)=\bigvee_{x\in S}\alpha(x)$. The saturation condition makes $f$ preserve joins of arbitrary unions followed by closure, and gives $f(s(\{x\}))=\alpha(x)$. Conversely those singleton closures generate, so the two constructions are inverse. For a complete ortholattice $L$ the orthoset $L\setminus\{0\}$ with $x\perp y$ when $x\le y^\perp$ represents $L$ itself, since the double polar of a set consists of the nonzero elements below its join. Thus the correspondence question already applies to complete join maps between lattices.
+
+For $k\ge3$ let $M_k$ have bottom $0$, top $1$ and $k$ incomparable atoms in between. If $k$ is even, pair the atoms by a fixed-point-free involution to obtain an ortholattice. Its atomic orthoset has closed sets the empty set, all singletons and the full set. Write $\operatorname{Sup}(L,K)$ for complete join maps with pointwise order. Ischi's weak tensor products distinguish the least product, obtained by taking biorthogonal closure for coordinatewise disjunction, from the greatest product, obtained by requiring closed coordinate fibres. His orthocomplementation theorem forces the least product under weak-connectivity hypotheses satisfied by these height-two examples \cite[\S\S3--4]{Ischi}. Pinz\'on, Quintero, Ram\'irez, Rueda and Valencia computed the cardinality of $\operatorname{Sup}(M_n,M_n)$ via partial injections \cite[Theorem~1]{Count}. The following rectangular count gives an elementary obstruction to even an order-reversing bijection of the correspondence poset.
+\begin{proposition}\label{prop-forms-corresp}
+For $n,m\ge3$, $\operatorname{Sup}(M_n,M_m)$ has $nm+\max(n,m)!/|n-m|!$ atoms and $nm$ coatoms. For even $n,m\ge4$, let two pairs of atoms be orthogonal if their first coordinates or their second coordinates are orthogonal. Their complete lattice of closed sets has
+\[
+ 2+n+m+2nm+2\binom n2\binom m2
+\]
+elements. For $n=m=4$ the closed sets of this product number $114$, whereas the relations with all coordinate fibres closed number $234$. Thus the proposed product does not give all correspondences, and the latter poset admits no orthocomplementation.
+\end{proposition}
+\begin{proof}
+The proof counts directly, with partial injections as in \cite{Count}: join maps through their values on atoms, closed sets of the product orthoset as intersections of crosses, and relations with closed fibres through the join maps they correspond to. A join map $f:M_n\to M_m$ is specified by its values $x_i$ on the $n$ atoms and its top value $t$, with $x_i\le t$ and $x_i\vee x_j=t$ for distinct $i,j$. For $t=0$ there is one map. For $t$ an atom, either all values are $t$ or exactly one is zero. The latter are the $nm$ atoms of this type. With $t=1$, one zero forces all other values to be $1$, and such a map dominates a map of the preceding type. With no zero, the entries different from $1$ form an injective partial assignment from input atoms to output atoms. Any such assignment of size less than $\min(n,m)$ can be extended by lowering one entry from $1$ to an unused atom. A full-size assignment admits no proper lowering with top value $1$, because all assigned entries would have to be retained and the matching is maximal. Nor can it dominate a nonzero map with atomic top: among at least three assigned distinct values, at least two differ from that top and would force zeros at two inputs. There are $\max(n,m)!/|n-m|!$ full-size assignments. The greatest map sends all atoms to $1$. Every proper map lies below one obtained by replacing just one $1$ by an atom; these $nm$ maps are exactly the coatoms.
+
+For the product orthoset the polar of one pair is a full row union a full column. All such crosses occur. A closed set is an intersection of crosses. Two distinct crosses sharing their row or column yield just that row or column. Two crosses sharing neither yield two opposite corners of a rectangle. Further intersections can only preserve these sets, reduce a full row or column to one point, reduce a pair to one point, or give the empty set. Each of the full set, empty set, crosses, rows, columns, singletons and two diagonals of each rectangle occurs: for instance a third cross through just one point of a pair selects that singleton. Counting yields the displayed formula.
+
+For clarity, a relation with closed fibres corresponds contravariantly to a join map. The fibre at input atom $i$ is the set of output atoms below $x_i^\perp$ for a unique $x_i\in M_m$. If output atom $y$ occurs in two input fibres, closedness of its other fibre forces it to occur in every one. Hence the atoms of $(x_i\vee x_j)^\perp$ are exactly the common intersection of all fibres for every $i\ne j$, so that all pairwise joins agree. Conversely the join-map condition implies this closed-fibre property. Orthocomplementation reverses the order between row inclusions and values $x_i$. The resulting count for equal size four is
+\[
+ 1+4(4+1)+4+\sum_{k=0}^4\binom4k\frac{4!}{(4-k)!}=234.
+\]
+The summands distinguish respectively $t=0$, atomic $t$, one zero with $t=1$, and a partial injection with no zero. Already three diagonal pairs in different rows and columns form a relation with closed fibres lying in no cross. This gives a particular strict inclusion, independently of the counts.
+\end{proof}
+The $n=m=4$ counts were identified in the 27 November 2026 rereading of cote~156-9. An independent derivation recovered the general formulas from the statements, and finite enumeration checks the smallest even example. The rank difference gives a structural explanation for the failure in this correspondence space.
+
+For a complete join map $h$ write $h^*$ for its order right adjoint and $h^\dagger(x)=(h^*(x^\perp))^\perp$ for its orthogonal conjugate.
+\begin{corollary}\label{cor-forms-span}
+There is a complete join map $M_4\to M_4$ which admits no expression $h^\dagger g$ with $g,h:M_4\to K$ preserving all joins and orthocomplements, for any complete ortholattice $K$. For complete ortholattices $L,K$, if a complete join map $f:L\to K$ and its dagger both preserve orthocomplements, they are inverse isomorphisms.
+\end{corollary}
+\begin{proof}On $M_4$ take a map with atomic top $a$ and one zero among its four atom values. If it factored as $h^\dagger g$ with $g,h:M_4\to K$ complete join maps preserving orthocomplements, then both would preserve the bounds and all meets. For nontrivial $K$, the only element killed by $h$ is zero. Indeed, if an atom were killed, any two distinct other atoms would both go to $1$ although their meet is zero. Thus $h^*(0)=0$, $h^\dagger(1)=1$ and $h^\dagger g(1)=1$, contradicting the chosen top value. A trivial $K$ gives the zero composite. In the positive direction, if $f:L\to K$ and its dagger both preserve complements, the order adjunctions run in both directions: from $f\dashv f^*$ and $f^\dagger=C_Lf^*C_K$ one gets $f^*=f^\dagger$, and applying this to the dagger gives $(f^\dagger)^*=f$. The unit and counit inequalities say that the two composites are identities. These conclusions answer respectively the factorization question on cote~156-9, scans~103--104, and the margin test on scan~108.\end{proof}
+
+\section{Scope and verification}
+
+The order condition in Theorem~\ref{thm-forms-class} is decisive without a global bound as long as all chains are finite. For orders with infinite chains, Corollary~\ref{cor-forms-harding} gives an exact interval criterion for bounded lattices. Theorem~\ref{thm-forms-puncture} and Harding's ladder show that conditional binary joins and meets are neither necessary nor sufficient beyond the chain condition. An intrinsic criterion of comparable simplicity for unbounded orders with infinite chains remains to be found. A lower ideal may have no maximal element, and a basis may approach a cut without reaching an endpoint. The proofs above identify where those phenomena enter.
+
+The finite orthogonality graphs, their closed sets and the Kalmbach block images were computed directly on naturally labelled posets of up to four elements. The tests include the four-point square, a chain, and an antichain, and reject the assertion that every finite interval support lattice is orthomodular. Deleting the centre from a finite three-by-three grid instead destroys orthomodularity of its proper-quotient logic; the lost endpoint then has an immediate neighbour and Lemma~\ref{lem-forms-delete} fails. These tests concern finite inputs; the infinite conclusions use the proofs above. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced the earlier support results on 19 November 2026. On that date Claude Opus 5.5 (Anthropic), effort max, tested the finite classification through five elements and checked the proof of the Boolean criterion. GPT-6 Astra (OpenAI), ChatGPT Pro mode produced and checked the present proofs on 3 December 2026. No human has checked them. This text is dedicated to the public domain under CC0 1.0. The \href{\workbenchurl}{workbench} and the \href{\recordurl}{permanent records} give the computations and their provenance.
+
+\begin{thebibliography}{99}
+\bibitem{Bjorner} A. Bj\"orner, Posets, regular CW complexes and Bruhat order, \emph{European J. Combin.} \textbf{5} (1984), 7--16.
+\bibitem{Groth} A. Grothendieck, \emph{Vers une g\'eom\'etrie des formes}, 1986, fonds Alexandre Grothendieck, cote 156, Universit\'e de Montpellier. Scan numbers refer to the individual archival folders.
+\bibitem{Harding} J. Harding, Orthomodular lattices whose MacNeille completions are not orthomodular, \emph{Order} \textbf{8} (1991), 93--103.
+\bibitem{HK} J. Harding and A. Kornell, Completely hereditarily atomic OMLs, \emph{Math. Slovaca} \textbf{74} (2024), 1107--1126, doi:10.1515/ms-2024-0080.
+\bibitem{HJL} J. Harding, G. Jen\v ca and B. Lindenhovius, From orthoposets to orthomodular posets, \href{https://arxiv.org/abs/2607.01259}{arXiv:2607.01259}.
+\bibitem{Hua} M. Hua, \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes}, \href{https://hexagonmath.org/2611.00125v3}{hexagon:2611.00125v3} (November 2026).
+\bibitem{Ischi} B. Ischi, Orthocomplemented weak tensor products, \emph{Algebra Universalis} \textbf{64} (2010), 379--396, \href{https://arxiv.org/abs/1109.1658}{arXiv:1109.1658}.
+\bibitem{Coste} M. Coste, \emph{An Introduction to O-minimal Geometry}, Pisa lecture notes (1999), \href{https://arxiv.org/abs/2611.32426}{arXiv:2611.32426}.
+\bibitem{Count} C. Pinz\'on, S. Quintero, S. Ram\'irez, C. Rueda and F. Valencia, Counting and computing join-endomorphisms in lattices (revisited), \href{https://arxiv.org/abs/2211.00781}{arXiv:2211.00781}, Theorem~1.
+\bibitem{Jenca} G. Jen\v ca, Orthogonality spaces associated with posets, \emph{Order} \textbf{40} (2023), 575--588. Locators refer to \href{https://arxiv.org/abs/2206.08113}{arXiv:2206.08113v1}.
+\bibitem{JencaN} G. Jen\v ca, $N$-free posets and orthomodularity, \emph{Order} \textbf{43} (2026), article 11, \href{https://arxiv.org/abs/2401.12749}{arXiv:2401.12749}.
+\bibitem{JencaCorr} G. Jen\v ca, Correction: $N$-free posets and orthomodularity, \href{https://arxiv.org/abs/2607.19423}{arXiv:2607.19423}.
+\bibitem{Winskel} G. Winskel, \emph{An introduction to event structures}, Aarhus University, DAIMI PB-278, April 1989.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,39 @@
+{
+  "join_maps": [
+    {
+      "n": 3,
+      "m": 3,
+      "maps": 50,
+      "atoms": 15,
+      "coatoms": 9
+    },
+    {
+      "n": 4,
+      "m": 4,
+      "maps": 234,
+      "atoms": 40,
+      "coatoms": 16
+    },
+    {
+      "n": 3,
+      "m": 5,
+      "maps": 160,
+      "atoms": 75,
+      "coatoms": 15
+    },
+    {
+      "n": 5,
+      "m": 3,
+      "maps": 160,
+      "atoms": 75,
+      "coatoms": 15
+    }
+  ],
+  "product": {
+    "n": 4,
+    "m": 4,
+    "or_closed": 114,
+    "closed_fibres": 234,
+    "three_diagonal_points_in_biclosed_only": true
+  }
+}

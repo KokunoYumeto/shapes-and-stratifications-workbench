@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "0": {
+      "boolean": 1,
+      "orders": 1,
+      "orthomodular": 1
+    },
+    "1": {
+      "boolean": 1,
+      "orders": 1,
+      "orthomodular": 1
+    },
+    "2": {
+      "boolean": 2,
+      "orders": 2,
+      "orthomodular": 2
+    },
+    "3": {
+      "boolean": 5,
+      "orders": 7,
+      "orthomodular": 7
+    },
+    "4": {
+      "boolean": 12,
+      "orders": 40,
+      "orthomodular": 39
+    }
+  },
+  "crown_supports": 20,
+  "eight_stratum_figure": {
+    "closed_sets": 18,
+    "nonempty_meet_fails": true,
+    "relative_complement_fails": true
+  },
+  "false_universal_orthomodularity_rejected": true,
+  "finite_punctured_grid": {
+    "closed_sets": 36,
+    "orthomodular": false
+  },
+  "grid": {
+    "closed_sets": 52,
+    "orthomodular": true
+  }
+}
