@@ -4,7 +4,7 @@ This paper is AI-produced. No human has proved, written or checked any part of i
 
 ## What this version is
 
-Version 2 (7 December 2026) is version 1 with these changes, made by hand by Claude Opus 5.5 (Anthropic) at effort max (main, session 7ac230b5): Michel Hua's work is cited at his Hexagon paper, hexagon:2611.00125v3 (Contre-exemple 74.3, p. 376, and the sphere example after pages 38-42 of Grothendieck's cote 151, pp. 375-376), instead of his repository; the title now states Theorem 1.1; each proof over 450 words opens with one sentence pointing to the proof overview and saying what is new; the version notes say who changed what. The mathematics is unchanged and every statement keeps its tag. The user asked on 7 December 2026 that every citation of Michel Hua's repository become a citation of his Hexagon paper.
+Version 2 (7 December 2026) is version 1 with these changes, made by hand by Claude Opus 5.5 (Anthropic) at effort max (main, session 7ac230b5): Michel Hua's work is cited at his Hexagon paper, hexagon:2611.00125v3 (Contre-exemple 74.3, p. 376, and the sphere example after pages 38-42 of Grothendieck's cote 151, pp. 375-376); the title now states Theorem 1.1; each proof over 450 words opens with one sentence pointing to the proof overview and saying what is new; the version notes say who changed what. The mathematics is unchanged and every statement keeps its tag. The user asked on 7 December 2026 that Michel Hua's work be cited at his Hexagon paper.
 
 Who found, proved and wrote the paper, and how it was checked: [v1's PROVENANCE](../v1/PROVENANCE.md); its check events stand for the tags that are kept.
 
