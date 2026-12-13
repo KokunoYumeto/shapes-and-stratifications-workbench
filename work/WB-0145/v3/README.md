@@ -1,0 +1,9 @@
+# Grothendieck–Hua frontier partitions admit arbitrary finite definable germ tests
+
+WB-0145, version 3 of its records: [hexagon:2612.00409v3](https://hexagonmath.org/abs/2612.00409v3) (version 3 on Hexagon), deposited 11 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+Over an o-minimal expansion of a real closed field, every finite family of definable sets and every finite list of germ-determined definable loci admit a unique coarsest frontier partition detecting those loci on every closed union of pieces. This extends Grothendieck's frontier-partition theorem and Hua's minimality argument from prescribed marks to local conditions on all closed saturated unions. A finite partition constructed by cell decomposition bounds the subsequent Boolean refinement and proves termination. The result also holds with definably connected pieces, constant local dimension, or both. For real semialgebraic sets it gives the coarsest partition detecting embedded smoothness; Shiota's marked triangulation and Hauptvermutung give an intrinsic PL version invariant under definable homeomorphisms. The intrinsic pieces can have varying ambient links. A compact semialgebraic subset of $\mathbb R^3$, of local dimension two everywhere, has two filtrations by smooth layers with no common such coarsening.
+
+Files: the paper as deposited on Hexagon (`frontier_partitions_definable_germ_tests.tex`, and `frontier_partitions_definable_germ_tests.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

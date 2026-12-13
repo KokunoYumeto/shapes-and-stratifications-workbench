@@ -1,0 +1,185 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{example}[theorem]{Example}
+\newcommand{\HH}{\operatorname{Homeo}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\hypersetup{
+ pdftitle={Casson--Sullivan obstructions descend to concordances with a moving end},
+ pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode}
+}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode}
+\date{10 December 2026}
+\title{Casson--Sullivan obstructions descend to concordances with a moving end}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a closed connected PL three-manifold, the relative Casson--Sullivan class defines a natural homomorphism on concordance components even when the upper end moves. The homomorphism vanishes on PL components, is onto for oriented bases with finite fundamental group, and is zero on the three-torus. The relative class is Galvin's, and his realization theorem gives the surjectivity; on the three-torus the vanishing comes from Waldhausen's homotopy--isotopy theorem and Ranicki's computation for tori. For a closed PL four-manifold, the ambiguity is instead the subgroup of classes of traces of paths from the identity to PL homeomorphisms. The resulting quotient obstruction has kernel exactly the components with PL representatives, among those whose upper end is isotopic to a PL map. A coherent trace map describes the full comparison fibre. Simply connected supports realize ordinary loop traces, while relative surgery gives vanishing and comparison results for tori and for aspherical bases under explicit assembly hypotheses. In dimension four the proofs use the relative structure classification of Kirby and Siebenmann, the realization theorem of Orson, Powell and Randal-Williams, and the pseudo-isotopy theorem of Gabai, Gay, Hartman, Krushkal and Powell.
+\end{abstract}
+\section{Moving the upper boundary}
+The relative Casson--Sullivan invariant uses a PL marking on the boundary. Does it still define an obstruction when a concordance is isotoped with its upper end free? Galvin's boundary normalization \cite[Remark 2.10]{Gal} and the boundary-loop argument of Galvin and Ladu \cite[Lemma 5.3]{GL} provide the starting point. The latter compares relative and absolute nonsmoothability for compact oriented smooth four-manifolds. Here the joint PL path comparison for three-manifolds makes the trace ambiguity vanish, whereas for four-dimensional bases that ambiguity must be kept as a subgroup. The relative orbit model then gives both its exact kernel and a coherent obstruction for parameter families.
+
+For a closed PL three-manifold $B$, let $X=B\times I$, $I=[0,1]$, and let $P(B)$ be the compact-open group of self-homeomorphisms of $X$ fixing $B\times0$ pointwise. Its upper end is free. Let $P_{\rm PL}(B)$ be the simplicial group whose simplices are homeomorphisms jointly PL on the whole parameter product, fixing its bottom and respecting the parameter. We write $H^*(-)$ for cohomology over $\F$, $\sigma:H^j(B)\to H^{j+1}(X,\partial X)$ for interval suspension, and $\mathrm{cs}$ for the relative stable PL difference class. For a homeomorphism with PL boundary values this class compares the two stable tangent reductions with their boundary identifications. It equals the desuspension of the relative Kirby--Siebenmann class of its mapping cylinder, with product structures on the faces \cite[Definition 2.11 and Proposition 2.18]{Gal}.
+\begin{theorem}\label{thm-free-top-casson}
+For every closed connected PL three-manifold $B$, there is a homomorphism
+\[
+                    c_B:\pi_0P(B)\longrightarrow H^2(B).
+\]
+On a concordance $F$ with PL upper end it is $\sigma^{-1}\mathrm{cs}(F)$. It vanishes on the image of $\pi_0P_{\rm PL}(B)$. Conjugation by $f\times\id$ for a PL homeomorphism $f:B\to B'$ transports the value by $(f^{-1})^*$. If $B$ is oriented and has finite fundamental group, $c_B$ is onto and every value has a representative fixing both ends pointwise. In contrast $c_{T^3}=0$.
+\end{theorem}
+
+The target is sensitive to the boundary convention: using only the bottom as the relative set would give zero since $B\times0\hookrightarrow X$ is a homotopy equivalence. Galvin's Theorem 1.7 and Proposition 4.13 supply the boundary-fixed realization used here; the additional step is to descend the invariant through isotopies of the upper end. Theorem~\ref{thm-four-relative-casson} identifies the corresponding trace quotient in dimension four, and Corollary~\ref{cor-four-trace-fibre} gives its homotopy-fibre model. No converse to vanishing of $c_B$ on the PL image is asserted in dimension three.
+
+\section{Proof overview}
+Replace the upper end by a PL homeomorphism along a path in the three-dimensional automorphism group. Two replacements differ by a trace, which the joint PL path comparison makes PL up to relative isotopy. The crossed addition law becomes ordinary addition because a bottom-fixed concordance acts trivially on relative cohomology. Periodic finite groups fall within Galvin's realization theorem; on the torus a relative rigidity theorem instead forces the obstruction to vanish.
+
+For a four-dimensional base, extend the cylinder across its collars to a boundaryless five-manifold. Kirby--Siebenmann's relative orbit and structure classification identify the fully fixed comparison fibre. Traces now have possibly nonzero structure differences, so normalization produces a quotient by their subgroup. Keeping the actual structure paths, rather than only their components, gives the coherent trace map. Supported simply connected loops and relative surgery then test this model in opposite directions.
+
+\section{Descending the relative class}
+Two facts about the full three-manifold automorphism group control the endpoint. Every topological component contains a PL homeomorphism, by the Moise--Bing approximation theorem \cite{Moi} and local contractibility of homeomorphisms \cite[\S3.1]{Ham}, \cite[Corollary 1.1]{EK}. Furthermore every path from one PL homeomorphism to another is homotopic relative to its endpoints to a jointly PL path. Here is the component detail of this latter assertion. Translate so that the path starts at the identity. Subdivide it finely and approximate its subdivision values by PL homeomorphisms, keeping its endpoints. Sufficiently close approximations lie in the same topological component. Consecutive PL approximants differ by a homeomorphism as close to the identity as desired. Local PL path connectivity in the joint-family sense \cite[\S2.1, Theorem 2.3.1]{Ham} joins these approximants by a joint PL isotopy. Compare the resulting PL and original paths by the loop formed from their concatenation. Surjectivity on $\pi_1$ in Hamstrom's Theorem 3.1.2 represents this loop by a jointly PL loop. Concatenating that loop on the appropriate end gives the required relative path class.
+
+Let $R\subset P(B)$ consist of maps whose upper restrictions are PL. When performing relative tangent comparisons, make a map $h\in R$ with upper value $a$ equal to the product on both end collars. Compress the cylinder to $[r,1-r]$ by affine reparametrization, conjugate $h$ on that middle cylinder, and use the identity and $a\times\id$ on the two complementary strips. At $r=0$ the original map is recovered. Uniform continuity of $h$ and its inverse gives a continuous path including $r=0$, and compact parameter families work at the same width. At fixed width this operation respects products. We can thus compare reductions relative to the full boundary product collars.
+
+Write $k(h)=\mathrm{cs}(h)\in H^3(X,\partial X)$. The difference of three successive tangent reductions gives
+\[
+                  k(uv)=k(v)+v^*k(u).
+\]
+The relative identifications compose since the boundary maps are PL; the smooth and stable PL differences agree here by \cite[\S2.2]{Gal}. Equivalently, stable PL reductions differ by $\mathrm{TOP}/\mathrm{PL}\simeq K(\F,3)$, and the local coefficient automorphism group of $\F$ is trivial \cite[Essay V, Theorem 5.5(I)]{KS}. This description makes $k$ invariant under isotopies with jointly PL boundary values and zero on PL maps. Every $v\in P(B)$ acts trivially on $H^3(X,\partial X)$. Indeed the long exact sequence identifies that group with the cokernel of the diagonal $H^2(B)\to H^2(B)\oplus H^2(B)$, since the degree-three diagonal is injective. The top map of $v$ is homotopic to the identity via $x\mapsto\operatorname{pr}_B v(x,t)$. Its action on each copy of $H^2(B)$ is therefore trivial. In particular $k$ is additive on $R$.
+
+For a path $\delta$ from $\id$ to a PL homeomorphism, its trace $T_\delta(x,t)=(\delta_t(x),t)$ has $k=0$. The path comparison above replaces $\delta$ by a jointly PL path rel endpoints, giving an isotopy of traces with fixed boundary. Now for $h\in P(B)$ with upper value $f$, choose a path $\gamma:f\leadsto a$ with $a$ PL, and set
+\[
+ E_\gamma(x,t)=(\gamma_t f^{-1}(x),t),\qquad
+                         c_B([h])=\sigma^{-1} k(E_\gamma h).
+\]
+Replacing $\gamma_t$ by $\gamma_{ut}$ deforms $E_\gamma$ from the identity in the free-top group. A different choice $\gamma'$ changes $E_\gamma h$ on the left by the trace of the path $t\mapsto\gamma'_t\gamma_t^{-1}$, whose endpoints are the identity and a PL map. Thus the value is independent of the normalization.
+
+For component invariance, let $H_u$ be an isotopy starting with $H_0\in R$, and put $a_u=H_u|_{B\times1}$. The concordances $T_u(x,t)=(a_{ut}a_0^{-1}(x),t)$ make $T_u^{-1}H_u$ an isotopy with constant PL upper boundary. At $u=1$, $T_1^{-1}$ is the normalization corresponding to $t\mapsto a_0 a_t^{-1}a_1$, so the endpoint has the same value. An arbitrary isotopy can be preceded by an inverse normalization path. Taking products of normalized representatives now gives the homomorphism property. PL representatives have zero class. Pullback of tangent reductions by an inverse change of coordinates gives the stated naturality.
+
+\section{Realization, supports and the torus}
+The group condition in Galvin's Proposition 4.13 holds for every finite fundamental group of a closed oriented three-manifold. In fact the universal cover is a compact simply connected oriented three-manifold. Its first and second integral homology vanish by simple connectivity and Poincar\'e duality. An equivariant lift of a finite triangulation hence gives an exact sequence
+\[
+ 0\to\Z\to C_3\to C_2\to C_1\to C_0\to\Z\to0
+\]
+of modules over $\Z[\pi_1B]$, with each $C_i$ free and both end actions trivial. Splicing the blocks with the composite augmentation and inclusion gives a periodic free resolution. Hambleton, Milgram, Taylor and Williams \cite[p.~352, paragraph after Theorem A]{HMTW} identify the integral $SK_1$ of the Sylow two-subgroup of a finite periodic group as zero. Give $B$ its compatible smoothing. Galvin \cite[Theorem 1.7, Proposition 4.13]{Gal} applies to $X=B\times I$ and realizes every element of $H^3(X,\partial X)$ by a self-homeomorphism fixed on the entire boundary. The class of such a representative is its normalized class by construction. This proves the surjectivity in Theorem~\ref{thm-free-top-casson}.
+
+For clarity, the use of the compact-boundary statement in this application keeps all faces of $M=X\times I$. The relative integral class $y\in H^4(M,\partial M;\Z)$ can be chosen to reduce to any prescribed suspended mod-two class: the connecting homomorphism takes values in the 2-torsion of $H^5(M,\partial M;\Z)=\Z$. The normal invariant $(0,y)$ thus has the prescribed obstruction. In the surgery formula of \cite[Theorem A(b), p.~351]{HMTW} its degree-two Arf coordinate vanishes, and the Sylow condition allows the simple decoration. Galvin's product marking fixes the entire side as well as the lower end \cite[Proposition 4.10 and Lemma 4.12]{Gal}.
+
+\begin{corollary}\label{cor-three-supported-casson}
+Let $W_i\subset B$ be disjoint compact codimension-zero PL submanifolds, each obtained by removing the interior of a ball from a closed oriented three-manifold $C_i$ of finite fundamental group. Write $j_i:W_i\hookrightarrow B$. The image of $c_B$ contains the Poincar\'e dual of $\sum_i(j_i)_*H_1(W_i;\F)$. Separate summands are realized by concordances supported in the interiors of $W_i\times I$.
+\end{corollary}
+\begin{proof}
+Van Kampen gives $\pi_1W_i\cong\pi_1C_i$, so the preceding Sylow argument applies. For $X_i=W_i\times I$ use Galvin's theorem relative to $\partial X_i$, including the spatial side. Compress the manifold inward along a collar of its entire boundary and extend by the identity across the new collar. With a collar coordinate $0\le v\le1$, the compression $v\mapsto\min(v+r,(v+1)/2)$ for $0\le r\le1/2$ gives a continuous isotopy of the conjugated map rel boundary, stationary outside the collar as a change of ambient coordinates. The representative now extends by the identity to all of $B\times I$. The relative difference of reductions is zero on the complement with this marking. Excision and naturality identify its global value with extension by zero of the local difference; interval suspension commutes with extension by zero. Poincar\'e--Lefschetz duality identifies this map with the map on first homology. Multiplication realizes the sum. All duality statements here use mod-two coefficients even when $B$ is nonorientable.
+\end{proof}
+For $B=S^3/Q_8$, use left multiplication by unit quaternions. The action is free because $gx=x$ implies $g=1$. Its quotient is oriented and $Q_8^{\rm ab}\cong(\Z/2)^2$: the commutator subgroup consists of $1,-1$. Hence the quotient by $\ker(c_B)$ has order four.
+
+For the torus, let $h\in P(T^3)$. Its upper map is homotopic to the identity. After normalization it is PL, and Waldhausen's homotopy--isotopy theorem \cite[Theorem 7.1]{Wal} applies since $T^3$ is irreducible and contains an incompressible two-torus. A trace therefore makes the upper end the identity without changing the value. Lift the resulting $F:T^3\times I\to T^3\times I$ to $\R^3\times I$ by fixing the bottom. Equivariance for the standard deck translations follows from the bottom inclusion inducing an isomorphism on $\pi_1$. At the top the lifted map translates by a constant $z\in\Z^3$. Compose $F$ on the left with the jointly PL concordance $([x],t)\mapsto([x-tz],t)$. The lifted map of the composite agrees with the identity at both ends. Linear interpolation of its two coordinates with the identity is equivariant, hence gives a homotopy $k_u$ of maps rel both ends from the identity to the composite, still denoted $F$.
+
+On the mapping cylinder of $F$, the map $[x,u]\mapsto(k_u(x),u)$ to $(T^3\times I)\times I$ is a homotopy equivalence, since it is the identity on the bottom and both spaces retract to that end. In the upper boundary marking $y=F(x)$ it is the identity, and it is also the identity on the side. The relative structure set of $T^3\times D^2$ is trivial by Ranicki \cite[Theorem 18.5 and Example 24.16, p.~278]{Ran}; identify the square with a PL disk. Thus the equivalence is homotopic rel boundary to a homeomorphism. Pulling back the product PL structure by this homeomorphism gives a PL structure extending precisely the three prescribed boundary markings. The relative Kirby--Siebenmann class vanishes, so $c_{T^3}([F])=0$. This completes the proof of Theorem~\ref{thm-free-top-casson}.
+
+\section{The trace obstruction for a four-dimensional base}
+For a closed PL four-manifold $B$ the cylinder has dimension five. Relative PL structures can now be classified on its open extension, even when $B$ is nonorientable. Put $A_C=\operatorname{Aut}_C(B)$, $P_C=P_C(B)$ and $H_C=\operatorname{Aut}_C(B\times I\ \mathrm{rel}\ B\times\partial I)$, with $C=\mathrm{PL},\mathrm{TOP}$. The PL groups have joint simplices as above and we take the singular simplicial groups in TOP. Denote the three identity homotopy fibres of the comparisons by $F_A,F_P,F_H$. All mapping spaces are based at their constant maps.
+
+\begin{theorem}\label{thm-four-relative-casson}
+There is a homotopy fibre sequence
+\[
+ \operatorname{Map}(B,K(\F,1))\simeq F_H\longrightarrow F_P\longrightarrow F_A.
+\]
+Let $I_B\subseteq\pi_0P_{\rm TOP}$ be the subgroup of components whose top is isotopic to a PL map. For a concordance $F$ whose top is PL let $\kappa(F)\in H^2(B)$ be the interval desuspension of its relative PL-structure difference in $H^3(B\times I,B\times\partial I)$. Let $J_B$ be the set of $\kappa(T_\gamma)$ for traces $T_\gamma(x,t)=(\gamma_t(x),t)$ of paths from the identity to a PL homeomorphism of $B$. Then $J_B$ is a subgroup. Normalizing the upper end gives a homomorphism
+\[
+ \lambda_B:I_B\longrightarrow H^2(B)/J_B,\qquad
+ \ker\lambda_B=\operatorname{im}(\pi_0P_{\rm PL}\to\pi_0P_{\rm TOP}).
+\]
+If $B$ is connected and oriented and the quadratic assembly summand
+$I_2:H_2(\pi_1B;\Z_{(2)})\to L_6^q(\Z[\pi_1B])_{(2)}$ of \cite[Definition 5.8]{OPR} vanishes, the image contains the image modulo $J_B$ of the Poincar\'e duals of
+\[
+ \ker\big(\delta:H_2(B;\F)\longrightarrow H_1(B;\Z_{(2)})\big),
+\]
+where $\delta$ is the homology Bockstein. In particular $\lambda_B$ is onto under this assembly hypothesis when $H_1(B;\Z_{(2)})$ has no $2$-torsion.
+\end{theorem}
+The proof first identifies the fully boundary-fixed comparison by the relative orbit fibration. Its zero-difference criterion then shows that traces account for exactly the ambiguity in normalizing the upper end. The final step compares interval suspension with the realization invariant of Orson, Powell and Randal-Williams.
+\begin{proof}
+Top restriction $P_C\to A_C$ is a Kan fibration with fibre $H_C$. To lift a horn family choose a PL retraction $r$ of the simplex onto its horn. There is a joint PL homotopy $d$ from $r$ to the identity fixed on the horn, obtained by triangulating the prescribed map on the boundary faces of the prism and extending affinely into the convex simplex. Pull back the prescribed concordances along $r$, yielding $p_z$. If $a_z$ is the required upper restriction, put $b_z=a_z(e p_z)^{-1}$. Left multiplication by $(x,t)\mapsto(b_{d(z,t)}(x),t)$ corrects the upper restriction and is the identity on the horn. Interchanging homotopy fibres in the resulting square gives $F_H\to F_P\to F_A$.
+
+Put $N=B\times I$. Compress the end collars simultaneously, extending concordances outside by their product boundary values. The depth changes $r\mapsto\min(r+s,(r+c)/2)$ for $0\le r\le c<1/2$, $0\le s\le c/2$, and their reflections at the top are joint PL with joint PL inverses on their images. Compression gives the same weak homotopy groups for the subgroups with common product collars in every finite family. Extend by the identity across the two exterior half-cylinders to work on the boundaryless five-manifold $M=B\times\R$ relative to $C=M\setminus (B\times(0,1))$. Extend a boundary-PL upper value by its product when comparing relative structures.
+
+The relative orbit fibration of Kirby--Siebenmann \cite[Essay V, (1.5), p.~229]{KS} identifies the quotient of the relative TOP automorphisms by PL ones with a union of components in the space $S$ of relative sliced PL structures, containing the standard component. Hence $F_H\simeq\Omega(S,\alpha)$ at the product structure $\alpha$. Their classification \cite[Essay V, (3.2), Theorem 5.5(I) and \S5.6]{KS} on the open five-manifold identifies those structures with tangent lifts relative to $C$. Stable lifts are nullhomotopies of the universal Kirby--Siebenmann class. The chosen product lift provides an origin, identifying the lift space with $\operatorname{Map}_*(N/\partial N,K(\F,3))$. Fixing the collars or their end faces gives the same type by collar compression. Since $N/\partial N=\Sigma B_+$, looping gives $\operatorname{Map}(B,K(\F,1))$.
+
+For $F$ with PL top, define $\kappa(F)$ by the component of $F_*\alpha$ among these relative structures. Its value is zero precisely when $F$ is isotopic with its two boundary values held fixed to a PL map. Indeed a structure path from $\alpha$ lifts through the orbit fibration starting at the identity to an isotopy of relative automorphisms ending at $g$ with $g_*\alpha=F_*\alpha$. Then $g^{-1}F$ is PL. Conversely the isotopy trivializes the difference. The difference of reductions obeys the crossed addition law. The boundary diagonal calculation used in Theorem~\ref{thm-free-top-casson} works in every degree, so it is ordinary addition here.
+
+Products and inverses of traces are traces, showing that their values form a subgroup. A chosen isotopy from $e(F)$ to a PL map changes $F$ by the trace of that path right-translated to start at the identity. For two choices their quotient is a trace ending at a PL map. More generally a path $F_s$ between two normalized representatives with PL ends can be modified to keep its original top fixed by left multiplying by $(x,t)\mapsto(e(F_0)e(F_{st})^{-1}(x),t)$. The endpoint correction is a trace ending at a PL map. The fixed-top invariance gives well-definedness modulo $J_B$, and the composition formula gives the homomorphism. If its value is zero, use a trace with the opposite class. It is isotopic to the identity through bottom-fixed maps by contracting its path parameter, ends at a PL map on the top and makes the boundary-PL difference zero. The fixed-boundary test now proves the kernel claim.
+
+For realization give $B$ a compatible smoothing, which exists in dimension four \cite[Essay I, p.~39]{KS}. Orson--Powell--Randal-Williams \cite[Theorem 2.3(D), Definition 5.8 and \S5.3]{OPR} realize every indicated class by a block loop represented by a homeomorphism $F:B\times I\to B\times I$ fixed on both ends. To compare classes, take $W=N\times I$, with the product lift on $(N\times0)\cup(\partial N\times I)$. Replacing the lift on the last face by $F^*\alpha$ changes the relative obstruction by the boundary connecting homomorphism $H^3(N,\partial N)\to H^4(W,\partial W)$, which is interval suspension. Since $F$ acts trivially on relative cohomology and coefficients are mod two, pullback and pushforward differences agree. Poincar\'e duality on $W$ then gives precisely the homology invariant of \cite[\S3.1]{OPR}. Its values project to the indicated values of $\lambda_B$. The last assertion follows from the coefficient exact sequence.
+\end{proof}
+
+\begin{corollary}\label{cor-four-trace-fibre}
+For a closed PL four-manifold $B$ there is a based map
+\[
+ \beta_B:F_A\longrightarrow\operatorname{Map}(B,K(\F,2)),
+ \qquad F_P\simeq_w\operatorname{hofib}_0(\beta_B).
+\]
+On components $\beta_B$ sends a pair $(a,\gamma)$, with $a$ a PL homeomorphism and $\gamma$ a TOP path from the identity to $a$, to $\kappa(T_\gamma)$. Thus the image of $\pi_0F_P\to\pi_0F_A$ is precisely its zero locus.
+\end{corollary}
+\begin{proof}
+Use the literal sliced PL structures $S$ in the relative orbit model of the preceding proof, including all components. Equalities and stabilizers below concern these atlases before the equivalence to tangent lifts. Its based identification is $S\simeq\operatorname{Map}(B,K(\F,2))$ by interval suspension. Fix a nondecreasing PL depth function $v:I\to I$ equal to $0$ near the bottom and $1$ near the top. For a path $\gamma$ form the lift $D_s(x,t)=(\gamma_{s v(t)}(x),t)$ of $\gamma_s$ to $P_{\rm TOP}$. Define $\beta_B(a,\gamma)=(D_1)_*\alpha$ relative to the two collars. It agrees with $\alpha$ on them since the upper value $a$ is PL. This construction over an entire simplex uses the joint upper PL value and the given total TOP path, so defines a based map of homotopy types. Changing $v$ by interpolation has no effect. The indicated component is the trace difference.
+
+In the path model of $F_P$ over $(a,\gamma)$ take a path $p_s$ with $p_0=\id$, $p_1$ PL and top path $\gamma_s$, using common product collars as in Theorem~\ref{thm-four-relative-casson}. Every such path has a unique expression $p_s=k_sD_s$ with $k_s\in H_{\rm TOP}$ and $k_0=\id$. Its endpoint is PL precisely when $(k_1^{-1})_*\alpha=(D_1)_*\alpha$. Thus $(k_s^{-1})_*\alpha$ is a path in $S$ from the standard reduction to $\beta_B(a,\gamma)$. Conversely any such path lies in the standard relative orbit and lifts through its orbit fibration starting at the identity. Two lifts with the same initial value differ by a path in $H_{\rm PL}$ starting at the identity, with free endpoint. This space contracts by shortening the path. In families the based-path map of the orbit fibration to based paths in its orbit is a fibration by relative homotopy lifting, with these contractible fibres. Pulling it back over all $(a,\gamma)$ identifies $F_P$ weakly with the claimed homotopy fibre, including points for which no paths exist. The zero-locus assertion follows.
+\end{proof}
+
+The fully boundary-fixed comparison fibre $F_H$ has component group $H^1(B)$, fundamental group $H^0(B)$ and no higher homotopy. In dimension three the same invocation of the structure classification is unavailable: its additional relative obstruction group for $B\times\R$ in dimension four is $H^3(B)$, which is nonzero for a nonempty closed connected base. This locates the difference between the kernel statements in Theorems~\ref{thm-free-top-casson} and~\ref{thm-four-relative-casson}.
+
+\begin{corollary}\label{cor-four-supported-traces}
+Suppose $j:W\hookrightarrow B$ is a compact connected simply connected codimension-zero PL submanifold of a closed oriented four-manifold, with collared boundary. Every class in $\operatorname{PD}_B^{-1}j_*H_2(W;\F)$ lies in $J_B$ and is realized by the trace of an ordinary based loop supported in $\operatorname{int}W$. If $j_*$ is onto, every concordance with a PL-isotopable upper end has a PL representative. This includes $C\#k(S^1\times S^3)$ for connected simply connected oriented $C$.
+\end{corollary}
+\begin{proof}
+For $W$ the assembly domain and Bockstein target of Theorem~\ref{thm-four-relative-casson} vanish. The block-loop realization with all faces fixed gives a homeomorphism $F_0$ fixing the entire boundary of $W\times I$, with prescribed relative class. Explicitly the class lies in the image of $\alpha$ of \cite[Theorem 2.3(D)]{OPR}. If a representative ends at a diffeomorphism $f$, exactness supplies a smooth pseudo-isotopy $G$ from $f$ to the identity. Left composition by $G(f^{-1}\times\id)$ makes the upper end the identity and adds zero to the invariant. The same suspension and duality argument as above, now with the spatial side included in $\partial(W\times I)$, identifies the invariant with the dual of the relative class in $H^2(W,\partial W)$. Gabai--Gay--Hartman--Krushkal--Powell \cite[Theorem 1.5]{GG} give an isotopy of $F_0$ to the identity fixing the bottom and spatial side. Reverse its parameter to get $F_s$ from the identity to $F_0$. Its upper restrictions $a_s$ give a loop of homeomorphisms of $W$. The family $(x,t)\mapsto(a_{st}(x),t)$ has the same upper values. Dividing the two families gives an isotopy relative to the whole boundary, from the identity to the difference between $F_0$ and the trace of $a_s$. Thus the trace has the prescribed class. Push the loop off its spatial boundary by collar compression, and extend each map by the identity. The common product collar identifies the global relative difference with the extension by zero of the local class. Capping with the mod-two fundamental chain identifies this extension by zero with $j_*$ under duality. The kernel formula gives the assertion when $j_*$ is onto. For the connected sum take $W=C\setminus\mathrm{int}D^4$, or $W=C$ if $k=0$. The Mayer--Vietoris sequence and $H_2(S^1\times S^3)=0$ give surjectivity.
+\end{proof}
+
+There is also a rigidity test for traces in the opposite direction.
+\begin{corollary}\label{cor-four-torus-traces}
+For the four-torus every ordinary based loop of homeomorphisms has trace with zero relative difference. For $H_C=\operatorname{Aut}_C(T^4\times I\ \mathrm{rel}\ T^4\times\partial I)$ the comparison on $\pi_0$ is onto with kernel $\F^4$, the comparison on $\pi_1$ is onto with kernel $\F$, and all comparisons in degrees at least two are isomorphisms.
+\end{corollary}
+\begin{proof}
+For $r=1,2,3$ let $V=T^4\times I^r$ and let $f$ fix $\partial V$ pointwise. For $r\ge2$ the fixed boundary is connected and its fundamental group maps onto $\pi_1V$. Hence a lift to $\R^4\times I^r$ fixed over one boundary point is equivariant and fixes the entire preimage of the boundary. For $r=1$ fix the lower lift and correct the upper deck translation by the PL shear used in the three-torus proof. Equivariant straight interpolation gives a homotopy to identity relative to the boundary in either case. The marking on the mapping cylinder is therefore homotopy equivalent rel boundary to $T^4\times I^{r+1}$. By \cite[Example 24.16]{Ran} the relative structure set vanishes; pulling back the standard PL boundary marking gives zero relative difference.
+
+For a based $j$-sphere of fully boundary-fixed TOP cylinder homeomorphisms ($0\le j\le2$), normalized on the parameter boundary, take its trace on the product with its parameter cube. This is a homeomorphism of the pair above with $r=j+1$. The relative orbit map identifies the trace difference with the corresponding element of $\pi_j S$, where $S=\operatorname{Map}_*(\Sigma T^4_+,K(\F,3))$ is the relative PL structure space based at the standard marking. Indeed adjunction expresses a $j$-family of comparisons of lifts as a single lift comparison on the product, standard on the parameter boundary. Thus the orbit map $H_{\rm TOP}\to S$ vanishes on $\pi_j$ for these degrees, where $j=0$ means all images lie in the standard component. Since $H_{\rm PL}\to H_{\rm TOP}$ is the fibre over that marking, its exact sequence gives the stated kernels $H^1(T^4)$ and $H^0(T^4)$ and the stated surjections. For degrees above two $\pi_j S$ is zero. The degree-two comparison is an isomorphism because $\pi_3 S=0$ and the map on $\pi_2$ to $S$ is zero. Finally the trace of any ordinary loop is itself a fully boundary-fixed cylinder map with $r=1$ and so has zero difference. The calculation concerns these ordinary loops; computing $J_B$ also requires paths from the identity to PL maps on possibly different PL components.
+\end{proof}
+
+\begin{corollary}\label{cor-aspherical-four-traces}
+Let $B$ be a connected closed oriented aspherical PL four-manifold with $\pi=\pi_1B$ and $\operatorname{Wh}(\pi)=0$. Use the quadratic assembly maps $A_i:H_i(B;\mathbb L\langle1\rangle)\to L_i^s(\Z[\pi])$ in the simple surgery sequence. If $A_7$ is injective, the component kernel for $H_{\rm PL}\to H_{\rm TOP}$ is $H^1(B)$. If $A_8$ is injective as well, the fundamental-group comparison is onto with kernel $H^0(B)$ and the higher groups agree. If $A_6,A_7$ are injective and every central element of $\pi$ is the evaluation of a based joint PL automorphism loop, the component comparison is onto with the preceding kernel, and every ordinary based loop has zero trace.
+\end{corollary}
+\begin{proof}
+The mapping cylinder of a homeomorphism of $V=B\times I^r$ homotopic to the identity rel boundary has a marked homotopy equivalence to $V\times I$ as above. Its relative normal invariant belongs to $H_{5+r}(B;\mathbb L\langle1\rangle)$ and has trivial surgery obstruction since the map is already a homotopy equivalence \cite[Definition 18.2, relative version, and Theorem 18.5]{Ran}. Vanishing Whitehead group ensures the equivalence is simple. If $A_{5+r}$ is injective, the normal invariant is zero. Forgetting the spherical-fibration marking then identifies the stable TOP normal reductions relative to the boundary. The target's product PL lift gives a source PL normal reduction with the given boundary markings. Thus the relative tangent Kirby--Siebenmann obstruction is zero as well, since tangent and normal add to a trivial stable bundle. For $r\ge2$ the lift fixed at one boundary basepoint fixes the whole preimage of the boundary, as before. Equivariant cellular extension into the contractible universal cover supplies the required relative homotopy. For $r=1$, projecting the concordance to $B$ gives a loop of maps in $\operatorname{Map}(B,B)_{\id}$. Its class is a central deck transformation: $B$ is a $K(\pi,1)$, so a map $B\times S^1\to B$ fixed on $B\times\{1\}$ is determined up to relative homotopy by the image of the circle generator commuting with $\pi$. The assumed PL trace, or its inverse, removes that class. To see this directly write the first coordinate as $f_t(x)$ and the last as $v(x,t)$. Composing with the inverse trace of a correcting loop $a$ yields first coordinate $a_{v(x,t)}^{-1}f_t(x)$. Interpolate $v(x,t)$ to $t$ in both coordinates. The resulting loop of maps $a_t^{-1}f_t$ is nullhomotopic. The relative normal-invariant argument and the same orbit sequence now prove the assertions, with the boundary homomorphisms preserving composition (or its opposite, which agrees on the displayed abelian kernels).
+
+\end{proof}
+\section{Remaining questions}
+For a closed three-manifold, does $\ker(c_B)$ equal the image of PL concordance components? The supported realizations give a lower bound on the image, but determining the contribution of other prime summands requires further realization or rigidity information. For a four-dimensional base, ordinary based loops give only part of the definition of $J_B$: the remaining traces come from paths whose upper endpoint is PL but need not be the identity. The vanishing of ordinary loop traces in Corollary~\ref{cor-four-torus-traces} does not identify this whole subgroup.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, proved the results and wrote the paper. Gemini~4 Neon (Google) at extra high effort proofread the whole paper. No human has checked this paper. To the extent that rights exist in it, they are dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{EK} R. D. Edwards and R. C. Kirby, Deformations of spaces of imbeddings. \emph{Ann. of Math.} 93 (1971), 63--88.
+\bibitem{GG} D. Gabai, D. T. Gay, D. Hartman, V. Krushkal and M. Powell, Pseudo-isotopies of simply connected 4-manifolds. arXiv:2311.11196v2 (2026), Theorem 1.5.
+\bibitem{Gal} D. A. P. Galvin, The Casson--Sullivan invariant for homeomorphisms of 4-manifolds. \emph{Compos. Math.} 162 (2026), 2496--2544. doi:10.1017/S0010437X26103510.
+\bibitem{GL} D. A. P. Galvin and R. Ladu, Non-smoothable homeomorphisms of 4-manifolds with boundary. \emph{Adv. Math.} 467 (2025), 110191, Lemma 5.3.
+\bibitem{HMTW} I. Hambleton, R. J. Milgram, L. Taylor and B. Williams, Surgery with finite fundamental group. \emph{Proc. London Math. Soc.} (3) 56 (1988), 349--379.
+\bibitem{Ham} M.-E. Hamstrom, Homotopy in homeomorphism spaces, TOP and PL. \emph{Bull. Amer. Math. Soc.} 80 (1974), 207--230.
+\bibitem{KS} R. C. Kirby and L. C. Siebenmann, \emph{Foundational Essays on Topological Manifolds, Smoothings, and Triangulations}. Ann. of Math. Studies 88, Princeton, 1977.
+\bibitem{Moi} E. E. Moise, Affine structures in 3-manifolds. IV. Piecewise linear approximations of homeomorphisms. \emph{Ann. of Math.} 55 (1952), 215--222. doi:10.2307/1969775.
+\bibitem{OPR} P. Orson, M. Powell and O. Randal-Williams, Smoothing topological pseudo-isotopies of 4-manifolds. arXiv:2507.16984v2 (2026).
+\bibitem{Ran} A. A. Ranicki, \emph{Algebraic L-theory and Topological Manifolds}. Cambridge Tracts in Math. 102, 1992.
+\bibitem{Wal} F. Waldhausen, On irreducible 3-manifolds which are sufficiently large. \emph{Ann. of Math.} 87 (1968), 56--88.
+\end{thebibliography}
+\end{document}
