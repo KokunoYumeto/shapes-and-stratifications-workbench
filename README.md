@@ -16,6 +16,7 @@ A research workbench on stratified spaces and Grothendieck's tame topology: fami
 | [WB-0147](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0147.md) | [A countable nonlattice has orthomodular interval logic: Jenča's conjecture via Harding's completion criterion](https://hexagonmath.org/2612.00411) | deposited, version 3 | [`work/WB-0147/v3`](work/WB-0147/v3/README.md) |
 | [WB-0148](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0148.md) | [Which diagrams of Grothendieck's tubes determine sheaves?](https://hexagonmath.org/2612.00412) | deposited, version 1 (version 2 cancelled before publication) | [`work/WB-0148/v1`](work/WB-0148/v1/README.md) |
 | [WB-0149](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0149.md) | [The space of collars in Grothendieck's Additif, after Lashof and Armstrong](https://hexagonmath.org/2612.00413) | deposited, version 1 | [`work/WB-0149/v1`](work/WB-0149/v1/README.md) |
+| [WB-0214](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0214.md) | [Negative definite three-leg Seifert plumbings determine the Weil representation of normalized SU(2) end defects without expanding $\widehat Z$](https://hexagonmath.org/2612.01900) | deposited, version 1 | [`work/WB-0214/v1`](work/WB-0214/v1/README.md) |
 
 ## How this repository works
 
