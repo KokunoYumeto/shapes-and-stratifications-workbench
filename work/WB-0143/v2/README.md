@@ -1,0 +1,9 @@
+# Definable and PL concordance groups of compact PL manifolds are weakly equivalent over real closed fields
+
+WB-0143, version 2: [hexagon:2612.00406v2](https://hexagonmath.org/2612.00406v2), deposited 15 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Fix an o-minimal expansion of a real closed field and a compact PL manifold B, possibly with boundary. We prove that the inclusion of the simplicial group of jointly PL concordances of B into that of continuous definable concordances is a weak equivalence; here a family is a homeomorphism of B×[0,1] over the parameter simplex that fixes B×0 ∪ ∂B×[0,1] pointwise and preserves B×1. Extension of the real closed field induces weak equivalences of the PL and of the semialgebraic concordance groups. Over a non-Archimedean real closed field, linear subdivisions of the original parameters do not suffice for the proof: a based nullhomotopic semialgebraic family of concordances of a point, parametrized by a triangle, oscillates by at least 1/16 on some simplex of every linear triangulation of the triangle.
+
+Version 2 (Hexagon's numbering): The title states the result and the abstract says only what is proved; the AI systems stand in the author line; source locators added; the proof of each step opens with a short account of it; a footnote records an indexing slip in the proof of Mnev's Lemma 11 (arXiv:0708.4039v3, p. 86), whose conclusion is unchanged. No statement or proof changed in substance: Example 8.1 now says the family is nullhomotopic relative to the boundary, the usual term for a family of maps, where version 1 said contractible.
+
+Files: the paper (`straightening_definable_families_of_concordances.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.
