@@ -1,0 +1,6 @@
+objects ('a', 'b', 'c', 'p', 'k', 'x', 'xp')
+figures 21 lieux ['a', 'b', 'c', 'p']
+At 1--8, At 9, At 10, At 9_Sigma (Sigma=empty or posets with top): PASS
+At D and At11prime for every compatible figure pair and every refining figure pair: PASS
+At 12 FAIL {'X': 'k', 'Y': 'x', 'Xp': 'k', 'Yp': 'xp', 'K': ['a', 'b', 'k'], 'Xp_K': ['a', 'b', 'k'], 'Yp_K': ['a', 'b']}
+seconds 0.005663499992806464

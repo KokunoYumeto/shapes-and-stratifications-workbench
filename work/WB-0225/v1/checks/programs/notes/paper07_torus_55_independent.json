@@ -1,0 +1,565 @@
+{
+  "created_utc": "2026-12-16T02:53:05.991590+00:00",
+  "scope": "One independently specified finite construction; no inherited certificate read.",
+  "construction": "3x3 periodic square grid, each square split along its increasing diagonal; formal top cell added.",
+  "counts_by_dimension": [
+    9,
+    27,
+    18,
+    1
+  ],
+  "total_unoriented_cells": 55,
+  "oriented_triangles": [
+    [
+      0,
+      3,
+      4
+    ],
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      1,
+      4,
+      5
+    ],
+    [
+      1,
+      5,
+      2
+    ],
+    [
+      2,
+      5,
+      3
+    ],
+    [
+      2,
+      3,
+      0
+    ],
+    [
+      3,
+      6,
+      7
+    ],
+    [
+      3,
+      7,
+      4
+    ],
+    [
+      4,
+      7,
+      8
+    ],
+    [
+      4,
+      8,
+      5
+    ],
+    [
+      5,
+      8,
+      6
+    ],
+    [
+      5,
+      6,
+      3
+    ],
+    [
+      6,
+      0,
+      1
+    ],
+    [
+      6,
+      1,
+      7
+    ],
+    [
+      7,
+      1,
+      2
+    ],
+    [
+      7,
+      2,
+      8
+    ],
+    [
+      8,
+      2,
+      0
+    ],
+    [
+      8,
+      0,
+      6
+    ]
+  ],
+  "boundary_matrix_ranks_over_Q": [
+    8,
+    17
+  ],
+  "torus_betti_numbers_over_Q": [
+    1,
+    2,
+    1
+  ],
+  "each_edge_has_two_oppositely_signed_triangles": true,
+  "signed_diamond_equations": true,
+  "boundaries_of_cells_in_dimensions_at_least_two_connected": true,
+  "all_order_complex_vertex_links_connected": true,
+  "link_checks": [
+    {
+      "cell": [
+        0
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        1
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        2
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        3
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        4
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        5
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        6
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        7
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        8
+      ],
+      "vertices_in_order_complex_link": 13,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        2
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        3
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        4
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        6
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        8
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        2
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        4
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        5
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        6
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        7
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        2,
+        3
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        2,
+        5
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        2,
+        7
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        2,
+        8
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        4
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        5
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        6
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        7
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        4,
+        5
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        4,
+        7
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        4,
+        8
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        5,
+        6
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        5,
+        8
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        6,
+        7
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        6,
+        8
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        7,
+        8
+      ],
+      "vertices_in_order_complex_link": 5,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        3,
+        4
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        1,
+        4
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        4,
+        5
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        2,
+        5
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        2,
+        3,
+        5
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        2,
+        3
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        6,
+        7
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        4,
+        7
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        4,
+        7,
+        8
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        4,
+        5,
+        8
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        5,
+        6,
+        8
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        3,
+        5,
+        6
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        1,
+        6
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        6,
+        7
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        1,
+        2,
+        7
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        2,
+        7,
+        8
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        2,
+        8
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": [
+        0,
+        6,
+        8
+      ],
+      "vertices_in_order_complex_link": 7,
+      "components": 1
+    },
+    {
+      "cell": "omega",
+      "vertices_in_order_complex_link": 54,
+      "components": 1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+M3: literal C1-C3, At1-At7, and atlas At1-At5+Mag1-4 PASS; bounded-join primeness FAIL
+M3: deployment(a join b)= [1, 2, 3] but union= [1, 2]
+two-point final At*1-At*5 literal list PASS; canonical subfigure membership FAIL
+156-8/16-17 literal data Mag1,Mag2,MogL1,div3,div4 PASS; internal transitivity and Mag3 hereditary FAIL
+open lieu sets= {'x': ['x'], 'y': ['y'], 'Z': ['x'], 'Xp': ['x', 'y'], 'X': ['y']}
+final Cont1--5, Fig1--4, Cont6, Cond7, prime At1--6 PASS; At7 FAIL; figures 8
+seconds 0.0021357000223360956

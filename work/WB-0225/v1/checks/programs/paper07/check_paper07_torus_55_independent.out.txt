@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-16T02:53:05.991590+00:00",
+  "scope": "One independently specified finite construction; no inherited certificate read.",
+  "construction": "3x3 periodic square grid, each square split along its increasing diagonal; formal top cell added.",
+  "counts_by_dimension": [
+    9,
+    27,
+    18,
+    1
+  ],
+  "total_unoriented_cells": 55,
+  "boundary_matrix_ranks_over_Q": [
+    8,
+    17
+  ],
+  "torus_betti_numbers_over_Q": [
+    1,
+    2,
+    1
+  ],
+  "each_edge_has_two_oppositely_signed_triangles": true,
+  "signed_diamond_equations": true,
+  "boundaries_of_cells_in_dimensions_at_least_two_connected": true,
+  "all_order_complex_vertex_links_connected": true
+}

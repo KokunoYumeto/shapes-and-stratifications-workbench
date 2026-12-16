@@ -1,0 +1,13 @@
+At1--At13, At14 and At14bis existence PASS; all finite gluing diagrams 12 extension diagrams 6
+At14bis uniqueness FAIL, even literal cross-order condition: [['a'], ['x']]
+Mag1--4, nonlocal four-object model {'L1': False, 'L2': False, 'L3': True, 'CL_spac': False, 'At13': False}
+Mag1--4, three-object absolute compatibility model {'L1': False, 'L2': True, 'L3': True, 'CL_spac': False, 'At13': True}
+weak Mag1'--4' PASS; two-strata Mag4 FAIL; principal deployment of t is not a figure
+negative-reading Mag1'--4' PASS on two-element chain; strong Mag4 FAIL
+weak Magdiv3 + divisibility PASS; principal deployment of t is not a figure
+Mag1--4 four-object extension countermodel PASS; At14 FAIL; figures 7 Gprime=a subdivides G=b, F=c has no extension
+Mag1--4 plus divisibility PASS; L2 and CL(spac) FAIL: {'L1': True, 'L2': False, 'L3': True, 'CL_spac': False, 'At13': False}
+Prime At1--7, L1,L2,CL(spac),D0,At11 PASS; AtD and L3 FAIL; gluing diagrams 26
+Strong local Mag plus At14bis existence does not imply typed Atspat3: two-object deployments coincide
+Typed Atspat1--3 two-element incidence chain PASS; reconstructed internal order identity; divisibility FAIL
+seconds 0.003135499980999157

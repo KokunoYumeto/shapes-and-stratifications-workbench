@@ -1,0 +1,8 @@
+C1-C4, prime generation, C5, literal C6(a,b,c), C7_0, C8_0 PASS
+At5 least-carrier axiom FAIL: a refines y and z in figure {d,y,z}, neither carrier least
+Final C8 full subdivision gluing FAIL: a subdivides y; z subdivides z; agree on d but incompatible
+Literal incident-source 156-7 At6, At4, compatible-refinement incidence and At7 PASS; intended external-carrier axiom FAIL
+figures= [[], ['d'], ['a', 'd'], ['d', 'y'], ['d', 'z'], ['d', 'y', 'z']]
+seconds 0.0004008999967481941
+two-stratum equality-subdivision chain: C1-C8 (including C4,C4bis,C6abc,C7_0,C8_0,gluing) PASS
+primitive subdivision != refinement plus equal cosupport: a refines x, equal cosupport, a does not subdivide x; gluing diagrams 8

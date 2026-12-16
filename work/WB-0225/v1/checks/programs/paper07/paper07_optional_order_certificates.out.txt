@@ -1,0 +1,397 @@
+{
+  "recorded_utc": "2026-12-16T02:53:06.156491+00:00",
+  "script_sha256": "bd943b4bafbdb0da74430db050749528e9bd88c7875c36a47ba75d8784e54728",
+  "method": "Boolean relation algebra; principal-downset closure; greatest lower bounds in the entire refinement order; grouping by restriction values and exact uniqueness of binary gluings.",
+  "scope": "Ten explicit finite models only. Infinite closure and all-size carrier implications require the written proofs. Exposure to source statements, proofs and original programs preceded this implementation.",
+  "models": [
+    {
+      "name": "comparable_only",
+      "status": {
+        "internal_transitive": true,
+        "hereditary": true,
+        "unique_factorization": true,
+        "exchange": true,
+        "principal_pairs": false,
+        "comparable_pairs": true,
+        "nonempty_open_loci": false
+      }
+    },
+    {
+      "name": "negative_comparable_reading",
+      "status": {
+        "internal_transitive": true,
+        "hereditary": true,
+        "unique_factorization": true,
+        "exchange": true,
+        "principal_pairs": false,
+        "comparable_pairs": false,
+        "nonempty_open_loci": false
+      }
+    },
+    {
+      "name": "comparable_only_with_open_loci",
+      "status": {
+        "internal_transitive": true,
+        "hereditary": true,
+        "unique_factorization": true,
+        "exchange": true,
+        "principal_pairs": false,
+        "comparable_pairs": true,
+        "nonempty_open_loci": true
+      }
+    },
+    {
+      "name": "nontransitive_internal",
+      "status": {
+        "internal_transitive": false,
+        "hereditary": false,
+        "unique_factorization": true,
+        "exchange": true,
+        "principal_pairs": true,
+        "comparable_pairs": true,
+        "nonempty_open_loci": true
+      },
+      "open_loci": {
+        "p": [
+          "p"
+        ],
+        "q": [
+          "q"
+        ],
+        "z": [
+          "p"
+        ],
+        "u": [
+          "p",
+          "q"
+        ],
+        "t": [
+          "q"
+        ]
+      }
+    },
+    {
+      "name": "nonempty_loci_fail_detection",
+      "figures": [
+        [],
+        [
+          "p"
+        ],
+        [
+          "q"
+        ],
+        [
+          "p",
+          "q"
+        ],
+        [
+          "x"
+        ],
+        [
+          "y"
+        ]
+      ],
+      "flags": {
+        "L1": true,
+        "L2": false,
+        "L3": true,
+        "CL": false,
+        "CLp": false,
+        "CD2": true,
+        "CD2p": true,
+        "Sigma": false,
+        "C": true,
+        "D": true,
+        "D0": true,
+        "matching": true,
+        "absorption": false,
+        "matching_binary_diagrams": 67,
+        "order_theoretic_restrictions": 24
+      }
+    },
+    {
+      "name": "two_chains_fail_detection",
+      "figures": [
+        [],
+        [
+          "a"
+        ],
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "y"
+        ]
+      ],
+      "flags": {
+        "L1": false,
+        "L2": false,
+        "L3": true,
+        "CL": false,
+        "CLp": false,
+        "CD2": true,
+        "CD2p": true,
+        "Sigma": false,
+        "C": true,
+        "D": true,
+        "D0": true,
+        "matching": true,
+        "absorption": false,
+        "matching_binary_diagrams": 79,
+        "order_theoretic_restrictions": 26
+      }
+    },
+    {
+      "name": "absolute_compatibility_failure",
+      "figures": [
+        [],
+        [
+          "a"
+        ],
+        [
+          "a",
+          "x"
+        ],
+        [
+          "a",
+          "y"
+        ]
+      ],
+      "flags": {
+        "L1": false,
+        "L2": true,
+        "L3": true,
+        "CL": false,
+        "CLp": false,
+        "CD2": false,
+        "CD2p": false,
+        "Sigma": false,
+        "C": true,
+        "D": true,
+        "D0": true,
+        "matching": true,
+        "absorption": true,
+        "matching_binary_diagrams": 37,
+        "order_theoretic_restrictions": 14
+      }
+    },
+    {
+      "name": "subdivision_extension_failure",
+      "figures": [
+        [],
+        [
+          "a"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "d"
+        ],
+        [
+          "a",
+          "d"
+        ],
+        [
+          "a",
+          "b",
+          "d"
+        ]
+      ],
+      "flags": {
+        "L1": false,
+        "L2": false,
+        "L3": true,
+        "CL": false,
+        "CLp": false,
+        "CD2": true,
+        "CD2p": true,
+        "Sigma": false,
+        "C": true,
+        "D": true,
+        "D0": true,
+        "matching": true,
+        "absorption": false,
+        "matching_binary_diagrams": 182,
+        "order_theoretic_restrictions": 43
+      }
+    },
+    {
+      "name": "gluing_without_relative_compatibility",
+      "figures": [
+        [],
+        [
+          "x"
+        ],
+        [
+          "q"
+        ],
+        [
+          "x",
+          "y"
+        ]
+      ],
+      "flags": {
+        "L1": true,
+        "L2": true,
+        "L3": false,
+        "CL": true,
+        "CLp": true,
+        "CD2": true,
+        "CD2p": true,
+        "Sigma": true,
+        "C": false,
+        "D": false,
+        "D0": true,
+        "matching": true,
+        "absorption": true,
+        "matching_binary_diagrams": 33,
+        "order_theoretic_restrictions": 14
+      }
+    },
+    {
+      "name": "seven_object_restricted_sigma",
+      "figures": [
+        [],
+        [
+          "a"
+        ],
+        [
+          "b"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "c"
+        ],
+        [
+          "a",
+          "c"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "b",
+          "c"
+        ],
+        [
+          "p"
+        ],
+        [
+          "a",
+          "p"
+        ],
+        [
+          "b",
+          "p"
+        ],
+        [
+          "a",
+          "b",
+          "p"
+        ],
+        [
+          "c",
+          "p"
+        ],
+        [
+          "a",
+          "c",
+          "p"
+        ],
+        [
+          "b",
+          "c",
+          "p"
+        ],
+        [
+          "a",
+          "b",
+          "c",
+          "p"
+        ],
+        [
+          "a",
+          "b",
+          "k"
+        ],
+        [
+          "a",
+          "b",
+          "p",
+          "k"
+        ],
+        [
+          "a",
+          "b",
+          "k",
+          "x"
+        ],
+        [
+          "a",
+          "b",
+          "xp"
+        ],
+        [
+          "a",
+          "b",
+          "c",
+          "xp"
+        ]
+      ],
+      "flags": {
+        "L1": true,
+        "L2": true,
+        "L3": true,
+        "CL": false,
+        "CLp": true,
+        "CD2": false,
+        "CD2p": true,
+        "Sigma": true,
+        "C": false,
+        "D": true,
+        "D0": true,
+        "matching": true,
+        "absorption": true,
+        "matching_binary_diagrams": 3766,
+        "order_theoretic_restrictions": 388
+      },
+      "witness": {
+        "parents": [
+          "k",
+          "x"
+        ],
+        "pieces": [
+          "k",
+          "xp"
+        ],
+        "restrictions": [
+          "a b k",
+          "a b"
+        ]
+      }
+    }
+  ],
+  "status": "PASS"
+}
+OPTIONAL FINITE ORDER CERTIFICATES PASSED

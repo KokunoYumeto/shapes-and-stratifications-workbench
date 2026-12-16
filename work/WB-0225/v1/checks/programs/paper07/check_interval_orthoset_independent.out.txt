@@ -1,0 +1,48 @@
+{
+  "all_checks": true,
+  "results": [
+    {
+      "order": 0,
+      "naturally_labelled_posets": 1,
+      "orthomodular": 1,
+      "boolean": 1,
+      "max_closed_sets": 1
+    },
+    {
+      "order": 1,
+      "naturally_labelled_posets": 1,
+      "orthomodular": 1,
+      "boolean": 1,
+      "max_closed_sets": 2
+    },
+    {
+      "order": 2,
+      "naturally_labelled_posets": 2,
+      "orthomodular": 2,
+      "boolean": 2,
+      "max_closed_sets": 8
+    },
+    {
+      "order": 3,
+      "naturally_labelled_posets": 7,
+      "orthomodular": 7,
+      "boolean": 5,
+      "max_closed_sets": 32
+    },
+    {
+      "order": 4,
+      "naturally_labelled_posets": 40,
+      "orthomodular": 39,
+      "boolean": 12,
+      "max_closed_sets": 128
+    },
+    {
+      "order": 5,
+      "naturally_labelled_posets": 357,
+      "orthomodular": 320,
+      "boolean": 27,
+      "max_closed_sets": 512
+    }
+  ],
+  "limits": "Exhaustive finite checks through order five; not a proof for arbitrary finite posets."
+}

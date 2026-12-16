@@ -1,0 +1,3 @@
+# Check records
+
+`run_records/` holds the writing run's records for this paper (the POLISH_TOPOLOGY_PERIODS run, GPT-6 Astra, ChatGPT Pro mode, checkpoint 26 of 24 November 2026): `PAPER7_CHECK_EVENTS.tsv`, its 91 check events on its paper 7, whose text is the main text here; `SA21_INHERITED_CHECK_EVENTS.tsv`, the 423 canonical check events of the earlier study of cote 156 (19 November 2026), whose statements are Appendices A and B and parts of the main text; and `PAPER7_CROSSWALK.tsv`, the run's table from that study's statements to the places of paper 7. The main text keeps paper 7's numbering outside Section 3, where the run's proof of Theorem 1.1 was replaced by a citation of hexagon:2612.00411v3. `programs/` holds the ten programs with their outputs and README.
